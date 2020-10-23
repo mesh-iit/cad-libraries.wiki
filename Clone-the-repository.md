@@ -1,7 +1,7 @@
 # Clone the repository - For Tortoise GIT
-- Browse to the repository that you want to clone
+- Browse to the repository that you want to clone. In the following example the [cad-libraries](https://github.com/icub-tech-iit/cad-libraries/) repository.
 
-![image](https://user-images.githubusercontent.com/8970230/97008326-f22d1e00-1542-11eb-8175-e1eb5b3db481.png)
+![image](https://user-images.githubusercontent.com/8970230/97008925-bc3c6980-1543-11eb-88f4-f774098dd020.png)
 
 - Select `Clone or download` and copy the `url`
 
