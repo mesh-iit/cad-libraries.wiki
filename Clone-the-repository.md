@@ -1,4 +1,4 @@
-The following procedure applies for a `git` repository, like the one we are using to manage CAD and electronics files.
+The following procedure applies for a `git` repository, like the ones that we are using to manage CAD and electronics files.
 The procedure explains how to clone the repository using the [TortoiseGit](https://tortoisegit.org/) software.
 
 - Browse to the repository that you want to clone. In the following example the [cad-libraries](https://github.com/icub-tech-iit/cad-libraries/) repository.
