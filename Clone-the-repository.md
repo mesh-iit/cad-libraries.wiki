@@ -1,5 +1,5 @@
 # Clone the repository - For Tortoise GIT
-- Browse to the [cad-mechanics](https://github.com/icub-tech-iit/cad-mechanics) repository
+- Browse to the repository that you want to clone
 
 ![image](https://user-images.githubusercontent.com/8970230/97008326-f22d1e00-1542-11eb-8175-e1eb5b3db481.png)
 
