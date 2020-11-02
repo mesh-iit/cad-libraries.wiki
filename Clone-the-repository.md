@@ -22,7 +22,7 @@ The procedure explains how to clone the repository using the [TortoiseGit](https
 ![image](https://user-images.githubusercontent.com/8970230/97008368-fe18e000-1542-11eb-8d07-453b8af07156.png)
 
 - Click OK
-  - The repository will be downloaded (might take a bit, ca 3 Gb). Wait for the 
+  - The repository will be downloaded (might take a bit, ca 3 Gb). Wait for the `Success` message in blue.
 
 
 ![image](https://user-images.githubusercontent.com/8970230/97008373-007b3a00-1543-11eb-9cda-47a131cf78d9.png)
