@@ -19,7 +19,7 @@ The following procedure explains how to clone the repository using the [Tortoise
   - Otherwise, digit or copy the url:`https://github.com/icub-tech-iit/cad-libraries.git`  
 **VERY IMPORTANT**: be sure to select the option **LFS**
 
-![image info](./pictures/clone.jpg)
+![image info](./pictures/clone.JPG)
 
 - Click OK
   - The repository will be downloaded (might take a bit, ca 3 Gb). Wait for the `Success` message in blue.
