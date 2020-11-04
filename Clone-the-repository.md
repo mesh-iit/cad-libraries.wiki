@@ -7,7 +7,7 @@ The procedure explains how to clone the repository using the [TortoiseGit](https
 
 - Select `Clone or download` and copy the `url`
 
-![image](https://user-images.githubusercontent.com/8970230/97008343-f6f1d200-1542-11eb-926a-59a29b81bc83.png)
+![image info](./pictures/address.jpg)
 
 
 - Chose a folder in your PC where you want to clone the repository
