@@ -1,4 +1,4 @@
-The following procedure how to clone the repository using the [TortoiseGit](https://tortoisegit.org/) software.
+The following procedure explains how to clone the repository using the [TortoiseGit](https://tortoisegit.org/) software.
 
 
 - Browse to the repository that you want to clone. In the following example the [cad-libraries](https://github.com/icub-tech-iit/cad-libraries/) repository.
