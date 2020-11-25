@@ -1,6 +1,6 @@
 Welcome to the cad-libraries wiki!
 
-# Guidelines
+# Generic Guidelines
 [[Clone the repository]]  
 [[Configure PTC Creo with cad-libraries]]
 
