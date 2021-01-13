@@ -1,0 +1,605 @@
+## CAD system
+The mechanical design and documentation of the projects of the iCub Facility shall be performed with Creo Parametric by PTC.
+
+## Component coding
+This section describes the mechanical CAD components coding standard for the iCub Facility projects.
+This coding scheme shall be used in all the design and development activities of the project as it is mandatory to maintain file traceability.
+The coding allows the definition of a unique alphanumeric code for each file produced in the design process from part files to assembly drawings.
+Proper coding is also mandatory to avoid issues with the department's ERP software (WinGST), which relies on the consistency of component coding.
+There are two types of items: custom components or assemblies and commercially available components.
+These two types of items require two types of coding that are described hereafter.
+
+## Code length
+The total length of the code must never exceed **33 characters**.
+
+## Commercial components coding standard
+The code for commercial components is composed as follows:
+
+`AAA_BBB`
+
+where `AAA` is the producer name (eventually shortened) and `BBB` is the producer code.
+
+Exceptions: Screws, Misumi components, bearings.
+
+### Components with long codes
+It is possible that the commercial code of the component to be codified is longer than the available part code characters (limited to 34 in Creo Parametric).
+In this case, the last four characters of the part code shall be replaced by with `_VCC`, where CC is a two-digit number indicating a specific variant of a given product.
+Further information regarding the product code shall be integrated into the part description, and/or within the ERP/PLM software being used for the production of components.
+
+examples:
+
+* `canon_dg16l-24-0242`
+* `igus_awmp_06_1000`
+* `faulhaber_2224u024sr_22ekv_v01` (long code component coding)
+
+## Custom parts and assemblies coding
+All custom components and assemblies shall be coded as follows:
+
+`AAA_BBB_C_DDD_EEE`
+
+where: 
+
+* `AAA` is a short (5 letters or less) acronym describing the project
+* `BBB` is an incremental number identifying the main assembly to which the part or assembly belongs
+* `CC` is a type identifier (that explains what the file is)
+* `DDD` is an incremental part or assembly group identification number
+* `EEE` is an optional string that is used to help identify main assemblies (see below).
+
+Some currently used project codes (`AAA` part of the code) are:
+
+* `ICUB3`
+* `CER`
+* `IC`
+* `IG`
+
+### Commons coding (`IC`)
+The commons coding shall be employed in the cases in which parts can be used on multiple projects (e.g. force-torque sensors, some electronic assemblies, and the iCub heads).
+In these cases, the component is common to multiple projects hence shall be codified with the commons coding style.
+The commons coding prefix is IC.
+
+### Gadgets coding (`IG`)
+There are cases in which custom parts and assemblies are not assembled on any robot, and only serve as a fixture or as a setup. In this case, these components are referred to as "gadgets" and are coded with the IG prefix.
+
+### Assembly identifier (`BBB`)
+The active codes and assemblies are listed in the main assemblies list page.
+Whenever a new project or setup is issued the code shall be added to the projects/setups list.
+
+### Model type identifier (`CC`)
+
+Currently used type identifiers (`CC` part of the code) are:
+
+* `P` for parts
+* `G` for sub-assemblies
+* `A` for top-level assemblies
+* `R` for reworked components (see section)
+* `SK` for skeleton models
+
+## Other guidelines
+Component codes shall be unique.
+Assigning the same code to a part and to an assembly, although possible within the Creo Parametric workflow shall never be done, as this creates failures when transferring the BOM to the ERP software.
+
+## CAD documentation standards
+This section presents the set of rules to be followed for the right definition of CAD files.
+The proper definition of CAD files is of the utmost importance for the production phase of the robot.
+Indeed, the production phase of the robot is partially automatic and automatic processes heavily rely on the correct definition of part and assembly information.
+
+Each 3D model file contains a series of additional data besides the geometric information.
+The additional data are stored in the default start parts, and are inherited automatically every time a new part or assembly is created from these:
+
+* [start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/start_part.prt.1)
+* [start assembly](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/start_asm.asm.1) 
+* [sheetmetal start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/sheetmetal_start_part.prt.1)
+* [reworked start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/reworked_start_part.prt.1)
+* [ECAD start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/start_asm_ecad.asm.1)
+
+## Standard part
+The standard part contains views, mass properties settings, and default parameters settings.
+The parameters of the start part are listed in the following table.
+
+|Symbolic constant|Default value|Type|Comments|
+|--- |--- |--- |--- |
+|TIPO|XXXX|String|Category of the part (see section)|
+|DESIGNED|XXX|String|Acronym of the group designing the part|
+|DRAWN|XXXXXXXXX|String|The name of the designer|
+|TREATMENT|-|String|The treatment (if any) to be applied to the part|
+|REV|0|String|Revision of the part (alphanumeric: A1, A2, A3, …)|
+|DESCRIPTION|XXXXXXXXXXXXXXXXX|String|Informative description of the part|
+|MATERIAL|ERGAL70|String|The material assigned to the part.|
+|DENOMINAZIONE|XXXXXXXXXXXXXXXXX|String|Additional parameter maintained for backward compatibility|
+|SUB_DESCRIPTION||String|(optional) sub-description of the part|
+|TOL_DIM_CLASS|m|String|Dimensional tolerance class|
+|TOL_GEOM_CLASS|K|String|Geometric tolerance class|
+
+The `DENOMINAZIONE` and `MATERIAL` parameters are compiled automatically by CreoParametric and are filled by the system at the first regeneration of the part.  
+The material of the start part is set to ERGAL70\. Standard materials can be loaded from the material [library folder](https://github.com/icub-tech-iit/cad-mechanics/tree/master/config/materials).
+
+**Note**: The part description and revision fields will be used for the preparation of the project BOM. It is of the utmost importance that the fields are filled properly and with meaningful content.
+
+### Part description
+
+The `DESCRIPTION` parameter shall be compiled as described in section 2.1 of the NASA GSFC X-673-64-1F, ENGINEERING DRAWING STANDARDS MANUAL.  
+Prescriptions are as follows:
+
+> <cite>**Drawing Title**  
+> General information for the selection or development of a drawing title is as  
+> follows:  
+> a. The title should be as brief as possible but should contain sufficient information to categorize the part properly and to distinguish it from other similar parts.  
+> b. The drawing title shall consist of the following:  
+>   1\. Identifying a noun or a noun phrase.  
+>   2\. The most significant modifier or modifying phrase.  
+>   3\. The next most significant modifier or modifying phrase.  
+>   The noun or noun phrase establishes a basic concept of an item. The modifiers serve to narrow the area of concept established by the basic name. A modifier is separated from the noun or noun phrase by a comma and from any preceding modifier by a comma. The type designator and/or any additional modifiers required to further identify an item are separated from the first part of the title by a dash. Where applicable, the word “ASSEMBLY” shall be used as the last word of the noun phrase.  
+>     EXAMPLES:  
+>       “Beam, Hoisting, Guided Missile”  
+>       “Cover, Protective, Rocket Motor—Forward Section”  
+>       “Cabinet, Electrical Equipment—CY-147”                
+>       “Transportation—Dolly Assembly, Earth Satellite”  
+> c. The noun, or noun phrase, is never abbreviated. Abbreviations are used in the modifiers only when space is limited. [...]  
+> d. When one drawing supersedes another, the new drawing, when practical, has the same title.  
+> e. Parentheses are not used to enclose any portion of the drawing title.  
+> [...]</cite>
+
+### Tolerance classes
+
+For filling the dimensional and geometric tolerance classes parameters refer to the "General ISO Geometrical Tolerances" standard ISO 2768.
+
+#### Dimensional tolerance classes
+
+The dimensional tolerance classes for linear dimensions are reported for reference in the following table.
+
+||f (fine)|m (medium)|c (coarse)|v (very coarse)|
+|--- |--- |--- |--- |--- |
+|0.5 up to 3|±0.05|±0.1|±0.2|-|
+|>3 up to 6|±0.05|±0.1|±0.3|±0.5|
+|>6 up to 30|±0.1|±0.2|±0.5|±1.0|
+|>30 up to 120|±0.15|±0.3|±0.8|±1.5|
+|>120 up to 400|±0.2|±0.5|±1.2|±2.5|
+|>400 up to 1000|±0.3|±0.8|±2.0|±4.0|
+|>1000 up to 2000|±0.5|±1.2|±3.0|±6.0|
+|>2000 up to 4000|-|±2.0|±4.0|±8.0|
+
+Permissible deviations in mm for ranges in nominal lengths for tolerance class designators.
+
+**Note**: these values shall be written in lower case.
+
+#### Geometric tolerance classes
+
+||H|K|L|
+|--- |--- |--- |--- |
+|<= 10|0.02|0.05|0.1|
+|>10 up to 30|0.05|0.1|0.2|
+|>30 up to 100|0.1|0.2|0.4|
+|>100 up to 300|0.2|0.4|0.8|
+|>300 up to 1000|0.3|0.6|1.2|
+|>1000 up to 3000|0.4|0.8|1.6|
+
+**Note**: these values shall be written in UPPER case.
+
+### Parameters for commercial components
+
+The `DESIGNED`, `DRAWN`, `TREATMENT`, `REV`, `SUB_DESCRIPTION`, `TOL_DIM_CLASS`, `TOL_GEOM_CLASS` shall be removed from commercial components.
+
+## Standard assembly
+
+The standard assembly contains views, mass properties settings, and default parameters settings.  
+The parameters of the start assembly are listed in the following table.
+
+|Symbolic constant|Current value|Properties|Comments|
+|--- |--- |--- |--- |
+|`DESCRIPTION`||String|Informative description of the part|
+|`SUB_DESCRIPTION`||String|(optional) sub-description of the assembly|
+|`DESIGNED`|`XXXX`|String|Acronym of the group designing the assembly|
+|`DRAWN`|`XXXXXXXX`|String|The name of the designer|
+|`REV`|`0`|String|Revision of the part (alphanumeric: A1, A2, A3, …)|
+|`DENOMINAZIONE`||String|Additional parameter maintained for backward compatibility|
+|`TIPO`|`ASM`|String|Category of the part (see section)|
+
+### Assembly description
+
+The `DESCRIPTION` parameter shall be compiled as described in section 2.1 of the NASA GSFC X-673-64-1F, ENGINEERING DRAWING STANDARDS MANUAL (see Standard Part section for details).
+
+## Other standard files
+
+Other standard parts are available for:
+
+*   the creation of simulation bodies for mechanisms
+
+## Possible categories
+
+The `TIPO` parameter contains important information regarding the category of the component. This property is recovered automatically from the BOM files, generally for managing the production process.  
+The list of possible categories is listed hereinafter:
+
+||CATEGORY|Description|Notes|
+|--- |--- |--- |--- |
+|1|FAST|Fasteners (screws, nuts, rings, washers, helicoils, etc.)|Part category|
+|2|MOTR|Electric motors|Part category|
+|3|TRAS|Mechanical transmissions (gearboxes, belts, Harmonic Drives)|Part category|
+|4|BEAR|Bearings (ball bearings, linear guides, balls screws, etc.)|Part category|
+|5|CUST|Custom mechanical parts (metal, polymers, etc.)|Part category / Assembly category|
+|6|PLAS|Freeform custom plastic parts (3D printing, molding)|Part category / Assembly category|
+|7|COMM|Generic commercial components|Part category|
+|8|SHTM|Sheet metal parts|Part category / Assembly category|
+|9|COVR|Covers (generally plastics)|Part category / Assembly category|
+|10|ELTR|Electronics and electric CAD placeholders|Placeholder category|
+|11|COSM|Cosmetic CAD placeholders|Placeholder category|
+|12|TEX|Textile components / sensitive covers|Placeholder category|
+|13|ASM|Assemblies|Assembly category|
+|14|REWK|Reworked components|Part category / Assembly category|
+
+The values defined in the previous convention were:
+
+*   `COMMERCIALE`: used for commercial components
+*   `NO_COMMERCIALE`: used for non-commercial components
+
+These values are to be considered obsolete and shall not be used.
+
+### Special cases and examples
+
+There are special cases when a single component is split into several parts in the CAD model. The following examples are shown as a reference to address these cases.
+
+#### Categories for custom components made by external companies
+
+Custom components mad by external companies shall have category equal to `CUST`.
+
+#### Categories for frame-less motors
+
+Motor Rotors: `COSM`  
+Motor Stators: `MOTR`
+
+#### Categories for strain wave (a.k.a. Harmonic Drive) speed reducers
+
+Circular-spline (A): `TRAS`  
+Wave generator (B): `COSM`  
+Flex-spline (C): `COSM`
+
+#### Categories for worm gear speed reducers
+
+Worm: `COSM`  
+Gear: `TRAS`
+
+#### Categories for lead screws and ball screws
+
+If the screw/nut combination is sold as a single item the following coding convention shall be employed.  
+Screw: `TRAS`  
+Nut: `COSM`
+
+## Reworked components
+
+Special care shall be taken for what concerns the assignment of categories to components to be reworked or modified.  
+In this case, a `REWK` assembly shall be created.  
+Some reference examples for common cases are reported hereafter. Some comments have been added to exemplify how these files can be treated in the production phase.
+
+Reworked assemblies shall be created with "material removal features" from the model of the original component (to preserve the fidelity of the mass properties, and to avoid corrupting the model of the base commercial component).
+
+**Note**: Family tables representations for reworked components shall be avoided because it corrupts the automatic BOM parsing procedure.
+
+#### Reworked commercial component
+
+The reworking operations shall be inserted at the assembly level, while the base component shall be a part of the sub-assembly.
+
+|**Code**|**Cat.**|**Production phase behaviour**|
+|--- |--- |--- |
+|`RC_IIT_023_R_014` (assembly)|`REWK`|Send drawings to the supplier|
+|> `HPC_ZPG_0-4_100` (commercial gear part)|`TRAS`|Order the commercial component|
+
+#### Simultaneous minor modification of a reworked component and custom parts
+
+The example below is particularly tricky and shown for reference.
+
+|**Code**|**Cat.**|**Production phase behaviour**|
+|--- |--- |--- |
+|`RC_IIT_007_G_054` (assembly)|`ASM`|Send drawings to the supplier|
+|> `1224N012S_30B20_10-1-256` (motor part)|`MOTR`|Order the commercial component|
+|> `RC_TLR_007_P_029` (custom part)|`CUST`|Order the custom component to supplier|
+|> `RC_TLR_010_R_027` (pin assembly)|`REWK`|Send the drawings to the supplier|
+|>> `DRILL_BIT_0-5` (commercial part)|`COMM`|Order the commercial component|
+
+#### Modification of a cast part
+
+The reworking operations shall be documented at the assembly level, while the base component shall be a part of the sub-assembly.
+
+|**Code**|**Cat.**|**Production phase behaviour**|
+|--- |--- |--- |
+|`RC_IIT_022_R_005` (assembly)|`REWK`|Send drawings to the supplier|
+|> `RC_IIT_022_P_005` (freeform part)|`PLAS`|Have the custom component manufactured|
+
+#### Sheet-metal assembly with commercial inserts (e.g. PEM)
+
+The drawings of the sheet-metal assembly are to be sent directly to the supplier.  
+Any commercial insert shall be purchased and added by the supplier. These shall have `FAST` category but shall be ignored.  
+All the internal parts shall have the `COSM` category in order to have them ignored. 
+The `REV`parameter of the `COSM` part and of the `SHTM` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. cosmetic part modification) leads to an increase in the revision of both of them.
+
+|Code|Cat.|Production phase behaviour|
+|--- |--- |--- |
+|RC_IIT_023_G_013 (assembly)|SHTM|Send drawings to the sheet-metal supplier|
+|> RC_IIT_023_P_004 (sheet-metal part)|COSM|Do not do anything|
+
+**Note:** the drawing shall be associated with the sheet-metal assembly (`CER_028_G_041` in the example above).
+
+#### Sheet-metal assembly with custom inserts
+
+The drawings of the sheet-metal assembly are to be sent directly to the supplier.  
+Any custom insert shall be added as an additional model to the assembly drawing.  
+All the internal parts shall have the `COSM` category in order to have them ignored.
+The `REV`parameter of the `COSM` part and of the `SHTM` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. cosmetic part modification) leads to an increase in the revision of both of them.
+
+|Code|Cat.|Production phase behaviour|
+|--- |--- |--- |
+|RC_IIT_023_G_013 (assembly)|SHTM|Send drawings to the sheet-metal supplier|
+|> RC_IIT_023_P_004 (sheet-metal part)|COSM|Do not do anything|
+
+
+**Note:** the drawing shall be associated with the sheet-metal assembly (`RC_IIT_023_G_013` in the example above).
+
+#### Cover with helicoils and threaded holes
+
+The drawings of the cover and its 3D model are to be sent to the supplier.  
+The modifications in the cover part can be done at the assembly level, thus sparing one additional level of assembly nesting.
+
+|**Code**|**Cat.**|**Production phase behaviour**|
+|--- |--- |--- |
+|`RC_IIT_017_G_013` (cover assembly)|`COVR`|Send drawings to the cover supplier|
+|> `RC_IIT_017_P_023` (cover part)|`COSM`|Order the cover to the supplier|
+|> `HELICOIL_M2_L1-5D` (insert part)|`FAST`|Do not do anything (the supplier will provide the fastener)|
+
+#### Plastic components with helicoils and threaded holes
+
+The drawings of the plastic component and its 3D model are to be sent to the supplier.  
+The modifications in the plastic component part can be done at the assembly level, thus sparing one additional level of assembly nesting.
+
+|**Code**|**Cat.**|**Production phase behaviour**|
+|--- |--- |--- |
+|`RC_IIT_001_G_360` (plastic assembly)|`COVR`|Send drawings to the cover supplier|
+|> `RC_IIT_001_P_360` (plastic part)|`COSM`|Order the cover to the supplier|
+|> `HELICOIL_M2-5_L1-5D` (insert part)|`FAST`|Do not do anything (the supplier will provide the fastener)|
+
+
+#### Modified commercial motor
+
+Motors that are modified after the purchase shall be represented as reworked components.  
+Modified motors shall not be represented with family table variants as this causes problems with the WinGST BOM parser.
+
+## Revision management
+
+As the parts and assemblies, everyone has to comply with the agreed revision management protocol.  
+Whenever a part or assembly is modified the revision index shall be incremented.  
+The revision index is an alphanumeric code composed by a capital letter (A-Z) and a natural number from 1 to 9.  
+The revision index sequence will therefore be something like A1, A2, A3, ..., A9, B1, B2, ... etc
+
+### New part code vs. advancing the part revision number
+
+Every part modification needs to be tracked, therefore when a part needs to be changed it will either change revision or code. It is impossible to formulate a general rule to decide when to recode a part or when to revise it. Therefore the heuristic described hereinafter shall be used. Most parts are produced by CNC milling machines that are specifically programmed to construct parts. If the part change can is minor (e.g. addition of a hole, change of a non-functional dimension) and that the part program can be recycled the part shall be given a new revision. If the part is revised the newest revision shall be backwards compatible with previous revisions. If on the other hand, the changes are more substantial the part shall be given a new code.
+
+### New assembly code vs. advancing the assembly revision number
+
+Every assembly modification needs to be tracked, therefore when an assembly needs to be changed it will either change revision or code. The general rule to be used is that an assembly is to be revised if its bill of materials changes; two cases can occur:
+
+*   one of the parts it comprises changes its code or,
+*   the number of components it comprises changes.
+
+In the case, a component of the assembly changes revision the assembly shall not be revised. If the assembly changes substantially in functionality it shall be given a new code.
+
+### Special cases revision management 
+
+There are some special cases that require a different revision management logic.
+* Sheet-metal assemblies with PEM and inserts
+* Plastic assemblies with helicoils and/or reworking actions
+* Cover assemblies with helicoils and/or reworking actions.
+
+Briefly, all the special "assemblies" containing a `COSM` part. In these specific cases, `REV` parameter of the `COSM` part and of the `SHTM`/`PLAS`/`COVR` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. part modification) leads to an increase in the revision of **both of them**.
+
+### Component without drawings' revision management 
+
+Not all components have an associated drawing: typically, these components are `PLAS` and `COVR` components without helicoils nor reworking actions.
+In this case, is really useful to add them an embossed text related to `REV` parameter to easily distinguish different revisions of the same component.
+
+<p align="center">
+<img height="350" src="https://user-images.githubusercontent.com/15085666/96892140-a5394100-1489-11eb-8e5c-fd1f93d63ddd.png">
+</p>
+
+<p align="center">
+<img height="350" src="https://user-images.githubusercontent.com/15085666/96892306-cf8afe80-1489-11eb-941b-3182169b14e8.png">
+</p>
+
+**Note**: This practice is really convenient and must be applied to `COVR`/`PLAS` components with an associated drawing too, embossing the text over the `COSM` part, because it has the same `REV` parameter of the `COVR`/`PLAS` assembly as previously established.
+
+## Production documentation
+
+Documents used for producing the robots must be properly maintained and kept up-to-date.  
+The types of files to be exported are specified hereinafter for all the admissible categories.  
+Special care shall be taken for sheet-metal assemblies.
+
+||Cat|Description|
+|--- |--- |--- |
+|1|FAST|No production files shall be stored|
+|2|MOTR|No production files shall be stored|
+|3|TRAS|No production files shall be stored|
+|4|BEAR|No production files shall be stored|
+|5|CUST|Creo .drw files shall be converted to .dxf files and archived. 3D models shall be exported as .stp if necessary.|
+|6|PLAS|3D models shall be exported as .stl|
+|7|SHTM|Creo .drw files shall be converted to .dxf files and archived. In the case of sheet metal assemblies comprising custom inserts the, drawing of the custom component shall be added to the drawing of the sheet metal assembly (> Drawing models > Add model option). 3D models shall be exported as .stp if necessary. In the case of sheet metal assemblies comprising custom inserts only 3D, model of the base sheet metal part shall be saved (unless differently, requested by the supplier). **Note**: It is assumed that custom inserts will be simple to produce and, will be taken care of directly by the sheet metal assembly supplier|
+|8|COMM|No production files shall be stored|
+|9|ELTR|No production files shall be stored|
+|10|COSM|No production files shall be stored|
+|11|ASM|Creo .drw files shall be converted to .dxf files and archived|
+|12|REWK|Creo .drw files shall be converted to .dxf files and archived|
+
+### Sharing documentation with external suppliers
+There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers).
+
+## Drawing conventions
+
+All drawings shall be compiled according to the ISO 128 standard on technical drawings.  
+All drawings shall employ the EU projection system.
+
+The code of a part/assembly and the code of its drawing shall be identical.
+
+### Drawings templates
+
+Templates for drawings (sizes A0 to A4) are stored in this [repository folder](https://github.com/icub-tech-iit/cad-mechanics/tree/master/config/proe_drawing_formats).  
+The drawing templates or "drawing formats" contain tables whose fields are updated automatically from part parameters.  
+All drawings shall thus employ the standard formats.
+
+Drawings for assemblies shall employ drawing templates whose name ends with `ass`.  
+Drawings for assemblies shall employ drawing templates whose name ends with `mech`.
+
+Open source parts and assemblies drawings shall employ drawing templates with the proper license indication.  
+These are the ones whose name starts with `robocub`.
+
+Closed source parts and assemblies drawings shall employ drawing templates without the open source license.  
+These are the ones whose name starts with `icub`.
+
+### Part drawings
+
+The main drawing table shall be compiled with all the necessary information.
+
+Required fields are listed hereafter.
+
+|**Parameter**|**meaning**|
+|--- |--- |
+|MATERIAL|material assigned to the part|
+|DWG_NAME|the name of the drawing file|
+|SCALE|scale value of the drawing|
+|SHEET|sheet number (i.e. for two sheets of the same drawing: 1/2, 2/2, …)|
+|DATE|drawing creation date|
+|MASS|mass value|
+|TREATMENT|treatment assigned to the part|
+|UNDIM. ROUNDS|undimensioned rounds in the part|
+|UNDIM CHAMFERS|undimensioned chamfers in the part|
+|ISSUED|the group abbreviation issuing the drawing (e.g. IIT for the iCub Facility)|
+|DRAWN|the name of the designer|
+|CHECKED|the name of the person checking the assembly|
+|APPROVED|the name of the person approving the design|
+|REV.|revision of the document (see the section on revisions)|
+|DIMENSIONAL TOLERANCE CLASS|Dimensional tolerance class|
+|GEOMETRIC TOLERANCE CLASS|Geometric tolerance class|
+|ROUGHNESS|Part roughness|
+|ASSEMBLY REF.|assembly in which the part is mounted (assembly code) - OPTIONAL|
+|DESCRIPTION|Description and eventually sub-description of the part|
+|DWG_NAME|the name of the drawing file|
+|SCALE|scale value of the drawing|
+|SHEET|sheet number (i.e. for two sheets of the same drawing: 1/2, 2/2, …)|
+|DATE|drawing creation date|
+|MASS|mass value|
+|ISSUED|the group abbreviation issuing the drawing (e.g. IIT for the iCub Facility)|
+|DRAWN|the name of the designer|
+|CHECKED|the name of the person checking the assembly|
+|APPROVED|the name of the person approving the design|
+|REV.|revision of the document (see the section on revisions)|
+|ASSEMBLY REF.|assembly in which the part is mounted (assembly code) - OPTIONAL|
+|DESCRIPTION|Description and eventually sub-description of the part|
+
+Most of the parameters (with the exception of `TREATMENT`, `UNDIM. ROUNDS`, `UNDIM CHAMFERS`, `ISSUED`, `DRAWN`, `CHECKED`, `APPROVED` and `REV.`) are filled automatically.
+
+### Assembly drawings
+
+The main drawing table shall be compiled with all the necessary information.
+
+Required fields are listed hereafter.
+
+|**Parameter**|**meaning**|
+|--- |--- |
+|DWG_NAME|the name of the drawing file|
+|SCALE|scale value of the drawing|
+|SHEET|sheet number (i.e. for two sheets of the same drawing: 1/2, 2/2, …)|
+|DATE|drawing creation date|
+|MASS|mass value| 
+|ISSUED|the group abbreviation issuing the drawing (e.g. IIT for the iCub Facility)|
+|DRAWN|the name of the designer|
+|CHECKED|the name of the person checking the assembly|
+|APPROVED|the name of the person approving the design|
+|REV.|revision of the document (see the section on revisions)|
+|ASSEMBLY REF.|assembly in which the part is mounted (assembly code) - OPTIONAL|
+|DESCRIPTION|Description and eventually sub-description of the part|
+
+Most of the parameters (with the exception of `ISSUED`, `DRAWN`, `CHECKED`, `APPROVED` and `REV.`) are filled automatically.
+
+Assembly drawings shall be completed by the addition of a BOM (Bill Of Material) table. The default “BOM_table” file is stored in the `./public/config/tables/` folder.  
+This table will be automatically filled by the system, reading information reported in parts (or sub-assemblies) parameters.  
+Part balloons shall be added to the part with the `quantity split circle` option.  
+An example of the result of this process is shown hereafter.
+
+![BOM image](https://user-images.githubusercontent.com/15085666/97003633-ff92da00-153b-11eb-9dd8-807f90cd74b6.png)
+
+### Revision tables
+
+In case of part revision, it is mandatory to update drawings and to add a revision table.  
+The revision table is stored in the `./public/config/tables/` folder.  
+The new revision table shall be positioned in the upper part of A4 drawings and in the upper-right corner of drawings in other formats.  
+The required parameters are the following (always of the string type).
+
+|**Parameter**|**meaning**|
+|--- |--- |
+|Reviewer|the group that creates the document revision|
+|Description|revision description|
+|Zone|(optional) the zone in the drawing where this revision is visible|
+|Date|the revision date|
+|Drawn|who draws the revision|
+|Checked|who checks the revised document|
+People reading the drawing shall be helped to quickly identify changed features.  
+For this purpose, in the drawing, the revision symbol shall be added close to the dimension or features that have changed.
+
+### Sheet metal components drawing conventions
+
+It is mandatory to:
+
+*   show main dimensions in bent views only (see "D" detail in the Fig.1)
+*   show a flat view must be shown in all parts with many bends ( created by a mandatory variant of the part called `xx_xxx_000_P_000_flat.prt`) (see "A" detail in the Fig.1 and Fig.2)
+*   show maximum dimensions inside brackets in flattened views
+*   show a 3D view in the case of bushes or rivets mounting (see "B" detail in the Fig.1) with balloons and BOM table
+*   set the parts name as default to show the correct material in the drawing format
+
+Holes dimensions can be represented in the flattened view; hole dimensions shall not be given with respect to features after bends.
+
+It is recommended to:
+
+*   indicate the rolling direction of the material to guarantee the strength of the bent part in the desired direction (see fig.5)
+*   add a standard note such as:
+    *   NOTES:  
+        - The flattened part view is only indicative.  
+        - FINISHING: Remove all burrs and sharp edges.  
+        - If not otherwise indicated the minimum bend radius is 0.8mm. The radius dimension shown is the maximum dimension admissible. :  
+        - In case the bushes are included, use PEM self-clinching or equivalent in accordance with the IIT technical office  
+             Repulse the bushes ref.xx according to supplier specification "</div>
+
+<p align="left">
+<img height="500" src="https://user-images.githubusercontent.com/15085666/97007302-7e3e4600-1541-11eb-8886-070a21225dad.png">
+</p>
+
+**Fig. 1**
+
+<p align="left">
+<img height="300" src="https://user-images.githubusercontent.com/15085666/97007321-86968100-1541-11eb-8de7-12e2fc72eeee.png">
+</p>
+
+**Fig. 2**
+
+<p align="left">
+<img height="500" src="https://user-images.githubusercontent.com/15085666/97007352-93b37000-1541-11eb-92f8-9554e56ed228.png">
+</p>
+
+**Fig. 3**
+
+<p align="left">
+<img height="300" src="https://user-images.githubusercontent.com/15085666/97007392-a037c880-1541-11eb-82cf-c171f52fafe5.png">
+</p>
+
+**Fig. 4**
+
+<p align="left">
+<img height="500" src="https://user-images.githubusercontent.com/15085666/97007433-aded4e00-1541-11eb-8283-4397162e53c4.png">
+</p>
+
+**Fig. 5**
+
+### Other drawing conventions
+
+...
+
+## Robot assembly coding
+
+Robot assembly coding shall be performed according to the robot assembly variants description.
+
+*   The iCub variants are described in the [[icub_hw:ICub_variants|iCub variants page]]
+*   The R1 variants are documented in the [[new-robot:R1_variants|R1 variants page]]
