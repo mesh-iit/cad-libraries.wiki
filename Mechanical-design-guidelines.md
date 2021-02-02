@@ -263,7 +263,7 @@ If the screw/nut combination is sold as a single item the following coding conve
 Screw: `TRAS`  
 Nut: `COSM`
 
-## Reworked components
+### Reworked components
 
 Special care shall be taken for what concerns the assignment of categories to components to be reworked or modified.  
 In this case, a `REWK` assembly shall be created.  
@@ -303,7 +303,7 @@ The reworking operations shall be documented at the assembly level, while the ba
 |`RC_IIT_022_R_005` (assembly)|`REWK`|Send drawings to the supplier|
 |> `RC_IIT_022_P_005` (freeform part)|`PLAS`|Have the custom component manufactured|
 
-#### Sheet-metal assembly with commercial inserts (e.g. PEM)
+### Sheet-metal assembly with commercial inserts (e.g. PEM)
 
 The drawings of the sheet-metal assembly are to be sent directly to the supplier.  
 Any commercial insert shall be purchased and added by the supplier. These shall have `FAST` category but shall be ignored.  
