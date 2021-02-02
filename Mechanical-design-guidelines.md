@@ -32,7 +32,7 @@ examples:
 * `igus_awmp_06_1000`
 * `faulhaber_2224u024sr_22ekv_v01` (long code component coding)
 
-## Custom parts and assemblies coding
+### Custom parts and assemblies coding
 All custom components and assemblies shall be coded as follows:
 
 `AAA_BBB_C_DDD_EEE`
