@@ -9,10 +9,10 @@ Proper coding is also mandatory to avoid issues with the department's ERP softwa
 There are two types of items: custom components or assemblies and commercially available components.
 These two types of items require two types of coding that are described hereafter.
 
-## Code length
+### Code length
 The total length of the code must never exceed **33 characters**.
 
-## Commercial components coding standard
+### Commercial components coding standard
 The code for commercial components is composed as follows:
 
 `AAA_BBB`
