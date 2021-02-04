@@ -78,7 +78,7 @@ Currently used type identifiers (`CC` part of the code) are:
 These last characters are occasionally used mainly to quickly identify the main robot sub-assemblies. They are useful but not mandatory and should be used only for really high-level functional sub-assemblies (head, lower body, upper body...).
 
 ## Other guidelines
-Component codes shall be unique.
+**Component codes shall be unique**.
 Assigning the same code to a part and to an assembly, although possible within the Creo Parametric workflow shall never be done, as this creates failures when transferring the BOM to the ERP software.
 
 ## CAD documentation standards
