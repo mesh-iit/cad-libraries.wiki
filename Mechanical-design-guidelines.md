@@ -95,9 +95,11 @@ The additional data are stored in the default start parts, and are inherited aut
 * [reworked start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/reworked_start_part.prt.1)
 * [ECAD start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/start_asm_ecad.asm.1)
 
-## Standard part
-The standard part contains views, mass properties settings, and default parameters settings.
-The parameters of the start part are listed in the following table.
+## Standard parts
+The standard parts contain views, mass properties settings, and default parameters settings.
+Sheet metal components need a start part on their own because they require a metal carpentry technological process, that is completely different from CNC and 3D printed components processes (material removal or additive printing techniques).
+
+The parameters of the start parts are listed in the following table.
 
 |Symbolic constant|Default value|Type|Comments|
 |--- |--- |--- |--- |
