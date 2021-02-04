@@ -566,5 +566,5 @@ It is recommended to:
 
 Robot assembly coding shall be performed according to the robot assembly variants description.
 
-*   The iCub variants are described in the [[icub_hw:ICub_variants|iCub variants page]]
-*   The R1 variants are documented in the [[new-robot:R1_variants|R1 variants page]]
+*   The iCub variants are described in the [iCub variants page](https://github.com/icub-tech-iit/cad-mechanics/tree/master/projects/icub)
+*   The R1 variants are documented in the [R1 variants page](https://github.com/icub-tech-iit/cad-mechanics/tree/master/projects/cer)
