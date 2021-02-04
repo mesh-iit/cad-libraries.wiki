@@ -1,7 +1,7 @@
-## CAD system
+# CAD system
 The mechanical design and documentation of the projects of the iCub Facility shall be performed with Creo Parametric by PTC.
 
-## Component coding
+# Component coding
 This section describes the mechanical CAD components coding standard for the iCub Facility projects.
 This coding scheme shall be used in all the design and development activities of the project as it is mandatory to maintain file traceability.
 The coding allows the definition of a unique alphanumeric code for each file produced in the design process from part files to assembly drawings.
@@ -81,7 +81,7 @@ These last characters are occasionally used mainly to quickly identify the main 
 **Component codes shall be unique**.
 Assigning the same code to a part and to an assembly, although possible within the Creo Parametric workflow shall never be done, as this creates failures when transferring the BOM to the ERP software.
 
-## CAD documentation standards
+# CAD documentation standards
 This section presents the set of rules to be followed for the right definition of CAD files.
 The proper definition of CAD files is of the utmost importance for the production phase of the robot.
 Indeed, the production phase of the robot is partially automatic and automatic processes heavily rely on the correct definition of part and assembly information.
@@ -210,7 +210,7 @@ Other standard parts are available for:
 
 *   the creation of simulation bodies for mechanisms
 
-## Possible categories
+# Possible categories
 
 The `TIPO` parameter contains important information regarding the category of the component. This property is recovered automatically from the BOM files, generally for managing the production process.  
 The list of possible categories is listed hereinafter:
@@ -338,7 +338,7 @@ The `REV`parameter of the `COSM` part and of the `SHTM` assembly must be the sam
 
 **Note:** the drawing shall be associated with the sheet-metal assembly (`RC_IIT_023_G_013` in the example above).
 
-#### Cover with helicoils and threaded holes
+### Cover with helicoils and threaded holes
 
 The drawings of the cover and its 3D model are to be sent to the supplier.  
 The modifications in the cover part can be done at the assembly level, thus sparing one additional level of assembly nesting.
@@ -349,7 +349,7 @@ The modifications in the cover part can be done at the assembly level, thus spar
 |> `RC_IIT_017_P_023` (cover part)|`COSM`|Order the cover to the supplier|
 |> `HELICOIL_M2_L1-5D` (insert part)|`FAST`|Do not do anything (the supplier will provide the fastener)|
 
-#### Plastic components with helicoils and threaded holes
+### Plastic components with helicoils and threaded holes
 
 The drawings of the plastic component and its 3D model are to be sent to the supplier.  
 The modifications in the plastic component part can be done at the assembly level, thus sparing one additional level of assembly nesting.
@@ -361,12 +361,12 @@ The modifications in the plastic component part can be done at the assembly leve
 |> `HELICOIL_M2-5_L1-5D` (insert part)|`FAST`|Do not do anything (the supplier will provide the fastener)|
 
 
-#### Modified commercial motor
+### Modified commercial motor
 
 Motors that are modified after the purchase shall be represented as reworked components.  
 Modified motors shall not be represented with family table variants as this causes problems with the WinGST BOM parser.
 
-## Revision management
+# Revision management
 
 As the parts and assemblies, everyone has to comply with the agreed revision management protocol.  
 Whenever a part or assembly is modified the revision index shall be incremented.  
@@ -410,7 +410,7 @@ In this case, is really useful to add them an embossed text related to `REV` par
 
 **Note**: This practice is really convenient and must be applied to `COVR`/`PLAS` components with an associated drawing too, embossing the text over the `COSM` part, because it has the same `REV` parameter of the `COVR`/`PLAS` assembly as previously established.
 
-## Production documentation
+# Production documentation
 
 Documents used for producing the robots must be properly maintained and kept up-to-date.  
 The types of files to be exported are specified hereinafter for all the admissible categories.  
@@ -434,7 +434,7 @@ Special care shall be taken for sheet-metal assemblies.
 ### Sharing documentation with external suppliers
 There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers).
 
-## Drawing conventions
+# Drawing conventions
 
 All drawings shall be compiled according to the ISO 128 standard on technical drawings.  
 All drawings shall employ the EU projection system.
@@ -550,10 +550,10 @@ For this purpose, in the drawing, the revision symbol shall be added close to th
 
 It is mandatory to:
 
-*   show main dimensions in bent views only (see "D" detail in the Fig.1)
-*   show a flat view must be shown in all parts with many bends ( created by a mandatory variant of the part called `xx_xxx_000_P_000_flat.prt`) (see "A" detail in the Fig.1 and Fig.2)
+*   show main dimensions in bent views only (see "D" detail in Fig.1)
+*   show a flat view must be shown in all parts with many bends ( created by a mandatory variant of the part called `xx_xxx_000_P_000_flat.prt`) (see "A" detail in Fig.1 and Fig.2)
 *   show maximum dimensions inside brackets in flattened views
-*   show a 3D view in the case of bushes or rivets mounting (see "B" detail in the Fig.1) with balloons and BOM table
+*   show a 3D view in the case of bushes or rivets mounting (see "B" detail in Fig.1) with balloons and BOM table
 *   set the parts name as default to show the correct material in the drawing format
 
 Holes dimensions can be represented in the flattened view; hole dimensions shall not be given with respect to features after bends.
@@ -603,7 +603,7 @@ It is recommended to:
 
 ...
 
-## Robot assembly coding
+# Robot assembly coding
 
 Robot assembly coding shall be performed according to the robot assembly variants description.
 
