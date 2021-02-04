@@ -81,7 +81,7 @@ These last characters are occasionally used mainly to quickly identify the main 
 **Component codes shall be unique**.
 Assigning the same code to a part and to an assembly, although possible within the Creo Parametric workflow shall never be done, as this creates failures when transferring the BOM to the ERP software.
 
-## CAD documentation standards
+# CAD documentation standards
 This section presents the set of rules to be followed for the right definition of CAD files.
 The proper definition of CAD files is of the utmost importance for the production phase of the robot.
 Indeed, the production phase of the robot is partially automatic and automatic processes heavily rely on the correct definition of part and assembly information.
