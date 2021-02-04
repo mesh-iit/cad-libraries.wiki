@@ -35,7 +35,7 @@ examples:
 ### Custom parts and assemblies coding
 All custom components and assemblies shall be coded as follows:
 
-`AAA_BBB_C_DDD_EEE`
+`AAA_BBB_CC_DDD_EEE`
 
 where: 
 
