@@ -401,7 +401,9 @@ Briefly, all the special "assemblies" containing a `COSM` part. In these specifi
 ### Component without drawings' revision management 
 
 Not all components have an associated drawing: typically, these components are `PLAS` and `COVR` components without helicoils nor reworking actions.
-In this case, is really useful to add them an embossed text related to `REV` parameter to easily distinguish different revisions of the same component.
+In this case, is really useful to add them an embossed text related to `REV` parameter to easily distinguish different revisions of the same component. 
+
+**Note:** Only `REV` parameter has to be embossed, other details (such as component code, WinGST code etc) must be omitted.
 
 <p align="center">
 <img height="350" src="https://user-images.githubusercontent.com/15085666/96892140-a5394100-1489-11eb-8e5c-fd1f93d63ddd.png">
