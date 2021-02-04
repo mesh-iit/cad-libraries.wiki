@@ -230,7 +230,7 @@ The list of possible categories is listed hereinafter:
 |11|COSM|Cosmetic CAD placeholders|Placeholder category|
 |12|TEX|Textile components / sensitive covers|Placeholder category|
 |13|ASM|Assemblies|Assembly category|
-|14|REWK|Reworked components|Part category / Assembly category|
+|14|REWK|Reworked components|Assembly category|
 
 The values defined in the previous convention were:
 
