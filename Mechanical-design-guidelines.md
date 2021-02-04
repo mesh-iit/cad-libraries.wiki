@@ -239,6 +239,10 @@ The values defined in the previous convention were:
 
 These values are to be considered obsolete and shall not be used.
 
+**Note:** the difference between `COVR` and `PLAS` components can be resumed hereafter:
+* `PLAS`: plastic assemblies (or parts) where the colour doesn't matter
+* `COVR`: painted plastic assemblies (or parts)
+
 ### Special cases and examples
 
 There are special cases when a single component is split into several parts in the CAD model. The following examples are shown as a reference to address these cases.
@@ -323,7 +327,7 @@ The `REV`parameter of the `COSM` part and of the `SHTM` assembly must be the sam
 
 **Note:** the drawing shall be associated with the sheet-metal assembly (`CER_028_G_041` in the example above).
 
-#### Sheet-metal assembly with custom inserts
+### Sheet-metal assembly with custom inserts
 
 The drawings of the sheet-metal assembly are to be sent directly to the supplier.  
 Any custom insert shall be added as an additional model to the assembly drawing.  
@@ -359,7 +363,6 @@ The modifications in the plastic component part can be done at the assembly leve
 |`RC_IIT_001_G_360` (plastic assembly)|`COVR`|Send drawings to the cover supplier|
 |> `RC_IIT_001_P_360` (plastic part)|`COSM`|Order the cover to the supplier|
 |> `HELICOIL_M2-5_L1-5D` (insert part)|`FAST`|Do not do anything (the supplier will provide the fastener)|
-
 
 ### Modified commercial motor
 
