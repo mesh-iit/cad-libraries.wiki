@@ -476,8 +476,8 @@ Required fields are listed hereafter.
 |DATE|drawing creation date|
 |MASS|mass value|
 |TREATMENT|treatment assigned to the part|
-|UNDIM. ROUNDS|undimensioned rounds in the part|
-|UNDIM CHAMFERS|undimensioned chamfers in the part|
+|UNDIM. ROUNDS|(optional) undimensioned rounds in the part |
+|UNDIM CHAMFERS| (optional) undimensioned chamfers in the part |
 |ISSUED|the group abbreviation issuing the drawing (e.g. IIT for the iCub Facility)|
 |DRAWN|the name of the designer|
 |CHECKED|the name of the person checking the assembly|
@@ -486,19 +486,6 @@ Required fields are listed hereafter.
 |DIMENSIONAL TOLERANCE CLASS|Dimensional tolerance class|
 |GEOMETRIC TOLERANCE CLASS|Geometric tolerance class|
 |ROUGHNESS|Part roughness|
-|ASSEMBLY REF.|assembly in which the part is mounted (assembly code) - OPTIONAL|
-|DESCRIPTION|Description and eventually sub-description of the part|
-|DWG_NAME|the name of the drawing file|
-|SCALE|scale value of the drawing|
-|SHEET|sheet number (i.e. for two sheets of the same drawing: 1/2, 2/2, …)|
-|DATE|drawing creation date|
-|MASS|mass value|
-|ISSUED|the group abbreviation issuing the drawing (e.g. IIT for the iCub Facility)|
-|DRAWN|the name of the designer|
-|CHECKED|the name of the person checking the assembly|
-|APPROVED|the name of the person approving the design|
-|REV.|revision of the document (see the section on revisions)|
-|ASSEMBLY REF.|assembly in which the part is mounted (assembly code) - OPTIONAL|
 |DESCRIPTION|Description and eventually sub-description of the part|
 
 Most of the parameters (with the exception of `TREATMENT`, `UNDIM. ROUNDS`, `UNDIM CHAMFERS`, `ISSUED`, `DRAWN`, `CHECKED`, `APPROVED` and `REV.`) are filled automatically.
