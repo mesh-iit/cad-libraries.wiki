@@ -503,36 +503,6 @@ Required fields are listed hereafter.
 
 Most of the parameters (with the exception of `TREATMENT`, `UNDIM. ROUNDS`, `UNDIM CHAMFERS`, `ISSUED`, `DRAWN`, `CHECKED`, `APPROVED` and `REV.`) are filled automatically.
 
-### Assembly drawings
-
-The main drawing table shall be compiled with all the necessary information.
-
-Required fields are listed hereafter.
-
-|**Parameter**|**meaning**|
-|--- |--- |
-|DWG_NAME|the name of the drawing file|
-|SCALE|scale value of the drawing|
-|SHEET|sheet number (i.e. for two sheets of the same drawing: 1/2, 2/2, …)|
-|DATE|drawing creation date|
-|MASS|mass value| 
-|ISSUED|the group abbreviation issuing the drawing (e.g. IIT for the iCub Facility)|
-|DRAWN|the name of the designer|
-|CHECKED|the name of the person checking the assembly|
-|APPROVED|the name of the person approving the design|
-|REV.|revision of the document (see the section on revisions)|
-|ASSEMBLY REF.|assembly in which the part is mounted (assembly code) - OPTIONAL|
-|DESCRIPTION|Description and eventually sub-description of the part|
-
-Most of the parameters (with the exception of `ISSUED`, `DRAWN`, `CHECKED`, `APPROVED` and `REV.`) are filled automatically.
-
-Assembly drawings shall be completed by the addition of a BOM (Bill Of Material) table. The default “BOM_table” file is stored in the `./public/config/tables/` folder.  
-This table will be automatically filled by the system, reading information reported in parts (or sub-assemblies) parameters.  
-Part balloons shall be added to the part with the `quantity split circle` option.  
-An example of the result of this process is shown hereafter.
-
-![BOM image](https://user-images.githubusercontent.com/15085666/97003633-ff92da00-153b-11eb-9dd8-807f90cd74b6.png)
-
 ### Revision tables
 
 In case of part revision, it is mandatory to update drawings and to add a revision table.  
