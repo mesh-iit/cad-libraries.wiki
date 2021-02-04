@@ -97,6 +97,7 @@ The additional data are stored in the default start parts, and are inherited aut
 
 ## Standard parts
 The standard parts contain views, mass properties settings, and default parameters settings.
+
 Sheet metal components need a start part on their own because they require a metal carpentry technological process, that is completely different from CNC and 3D printed components processes (material removal or additive printing techniques).
 
 The parameters of the start parts are listed in the following table.
