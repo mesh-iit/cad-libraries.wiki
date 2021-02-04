@@ -1,5 +1,3 @@
-[[CAD system]]
-
 # CAD system
 The mechanical design and documentation of the projects of the iCub Facility shall be performed with Creo Parametric by PTC.
 
