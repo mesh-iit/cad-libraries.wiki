@@ -518,8 +518,9 @@ The required parameters are the following (always of the string type).
 |Date|the revision date|
 |Drawn|who draws the revision|
 |Checked|who checks the revised document|
+
 People reading the drawing shall be helped to quickly identify changed features.  
-For this purpose, in the drawing, the revision symbol shall be added close to the dimension or features that have changed.
+For this purpose, in the drawing, the revision symbol shall be added close to the dimensions or the features that have changed.
 
 ### Sheet metal components drawing conventions
 
