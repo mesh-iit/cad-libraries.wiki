@@ -575,10 +575,6 @@ It is recommended to:
 
 **Fig. 5**
 
-### Other drawing conventions
-
-...
-
 # Robot assembly coding
 
 Robot assembly coding shall be performed according to the robot assembly variants description.
