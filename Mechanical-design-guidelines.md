@@ -418,23 +418,23 @@ In this case, is really useful to add them an embossed text related to `REV` par
 # Production documentation
 
 Documents used for producing the robots must be properly maintained and kept up-to-date.  
-The types of files to be exported are specified hereinafter for all the admissible categories.  
+The types of files to be exported are specified hereinafter for all the admissible categories. In some cases, it's necessary to realize components' drawings, in other cases 3D file is enough.
 Special care shall be taken for sheet-metal assemblies.
 
 ||Cat|Description|
 |--- |--- |--- |
-|1|FAST|No production files shall be stored|
-|2|MOTR|No production files shall be stored|
-|3|TRAS|No production files shall be stored|
-|4|BEAR|No production files shall be stored|
-|5|CUST|Creo .drw files shall be converted to .dxf files and archived. 3D models shall be exported as .stp if necessary.|
-|6|PLAS|3D models shall be exported as .stl|
-|7|SHTM|Creo .drw files shall be converted to .dxf files and archived. In the case of sheet metal assemblies comprising custom inserts the, drawing of the custom component shall be added to the drawing of the sheet metal assembly (> Drawing models > Add model option). 3D models shall be exported as .stp if necessary. In the case of sheet metal assemblies comprising custom inserts only 3D, model of the base sheet metal part shall be saved (unless differently, requested by the supplier). **Note**: It is assumed that custom inserts will be simple to produce and, will be taken care of directly by the sheet metal assembly supplier|
-|8|COMM|No production files shall be stored|
-|9|ELTR|No production files shall be stored|
-|10|COSM|No production files shall be stored|
-|11|ASM|Creo .drw files shall be converted to .dxf files and archived|
-|12|REWK|Creo .drw files shall be converted to .dxf files and archived|
+|1|FAST|No drawings|
+|2|MOTR|No drawings|
+|3|TRAS|No drawings|
+|4|BEAR|No drawings|
+|5|CUST|Drawings must be done|
+|6|PLAS|Drawings must be done only when the plastic component has helicoils|
+|7|SHTM|Drawings must be done|
+|8|COMM|No drawings|
+|9|ELTR|No drawings|
+|10|COSM|No drawings|
+|11|ASM|No drawings|
+|12|REWK|Drawings must be done|
 
 ### Sharing documentation with external suppliers
 There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers).
