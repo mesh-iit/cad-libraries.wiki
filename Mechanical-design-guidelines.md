@@ -5,11 +5,11 @@
     + [Commercial components coding standard](#commercial-components-coding-standard)
     + [Components with long codes](#components-with-long-codes)
     + [Custom parts and assemblies coding](#custom-parts-and-assemblies-coding)
-    + [Commons coding (`IC`)](#commons-coding---ic--)
-    + [Gadgets coding (`IG`)](#gadgets-coding---ig--)
-    + [Assembly identifier (`BBB`)](#assembly-identifier---bbb--)
-    + [Model type identifier (`CC`)](#model-type-identifier---cc--)
-    + [Optional string coding (`EEE`)](#optional-string-coding---eee--)
+      - [Commons coding (`IC`)](#commons-coding---ic--)
+      - [Gadgets coding (`IG`)](#gadgets-coding---ig--)
+      - [Assembly identifier (`BBB`)](#assembly-identifier---bbb--)
+      - [Model type identifier (`CC`)](#model-type-identifier---cc--)
+      - [Optional string coding (`EEE`)](#optional-string-coding---eee--)
   * [Other guidelines](#other-guidelines)
 - [CAD documentation standards](#cad-documentation-standards)
   * [Standard parts](#standard-parts)
@@ -105,19 +105,19 @@ Some currently used project codes (`AAA` part of the code) are:
 * `IC`
 * `IG`
 
-### Commons coding (`IC`)
+#### Commons coding (`IC`)
 The commons coding shall be employed in the cases in which parts can be used on multiple projects (e.g. force-torque sensors, some electronic assemblies, and the iCub heads).
 In these cases, the component is common to multiple projects hence shall be codified with the commons coding style.
 The commons coding prefix is IC.
 
-### Gadgets coding (`IG`)
+#### Gadgets coding (`IG`)
 There are cases in which custom parts and assemblies are not assembled on any robot, and only serve as a fixture or as a setup. In this case, these components are referred to as "gadgets" and are coded with the IG prefix.
 
-### Assembly identifier (`BBB`)
+#### Assembly identifier (`BBB`)
 The active codes and assemblies are listed in the main assemblies list page.
 Whenever a new project or setup is issued the code shall be added to the projects/setups list.
 
-### Model type identifier (`CC`)
+#### Model type identifier (`CC`)
 
 Currently used type identifiers (`CC` part of the code) are:
 
@@ -127,7 +127,7 @@ Currently used type identifiers (`CC` part of the code) are:
 * `R` for reworked components (see section)
 * `SK` for skeleton models
 
-### Optional string coding (`EEE`)
+#### Optional string coding (`EEE`)
 These last characters are occasionally used mainly to quickly identify the main robot sub-assemblies. They are useful but not mandatory and should be used only for really high-level functional sub-assemblies (head, lower body, upper body...).
 
 ## Other guidelines
