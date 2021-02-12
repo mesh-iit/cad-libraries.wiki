@@ -466,7 +466,7 @@ In this case, is really useful to add them an embossed text related to `REV` par
 <img height="350" src="https://user-images.githubusercontent.com/15085666/96892306-cf8afe80-1489-11eb-941b-3182169b14e8.png">
 </p>
 
-**Note**: This practice is really convenient and must be applied to `COVR`/`PLAS` components with an associated drawing too, embossing the text over the `COSM` part, because it has the same `REV` parameter of the `COVR`/`PLAS` assembly as previously established.
+This practice is really convenient and must be applied to `COVR`/`PLAS` components with an associated drawing too, embossing the text over the `COSM` part, because it has the same `REV` parameter of the `COVR`/`PLAS` assembly as previously established.
 
 # Production documentation
 
