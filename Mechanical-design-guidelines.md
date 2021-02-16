@@ -505,13 +505,12 @@ Templates for drawings (sizes A0 to A4) are stored in this [repository folder](h
 The drawing templates or "drawing formats" contain tables whose fields are updated automatically from part parameters.  
 All drawings shall thus employ the standard formats.
 
-Drawings for assemblies shall employ drawing templates whose name ends with `ass`.  
-Drawings for assemblies shall employ drawing templates whose name ends with `mech`.
+We choose **not** to realize assembly drawings, but **only** part drawings (with the exception of the above mentioned special cases).
 
-Open source parts and assemblies drawings shall employ drawing templates with the proper license indication.  
+Open source parts drawings shall employ drawing templates with the proper license indication.  
 These are the ones whose name starts with `robocub`.
 
-Closed source parts and assemblies drawings shall employ drawing templates without the open source license.  
+Closed source parts drawings shall employ drawing templates without the open source license.  
 These are the ones whose name starts with `icub`.
 
 ### Part drawings
