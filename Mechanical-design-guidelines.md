@@ -425,9 +425,9 @@ Modified motors shall not be represented with family table variants as this caus
 
 # Revision management
 
-As the parts and assemblies, everyone has to comply with the agreed revision management protocol.  
+As for the parts and assemblies, everyone has to comply with the agreed revision management protocol.  
 Whenever a part or assembly is modified the revision index shall be incremented.  
-The revision index is an alphanumeric code composed by a capital letter (A-Z) and a natural number from 1 to 9.  
+The revision index is an alphanumeric code composed of a capital letter (A-Z) and a natural number from 1 to 9.  
 The revision index sequence will therefore be something like A1, A2, A3, ..., A9, B1, B2, ... etc
 
 ### New part code vs. advancing the part revision number
@@ -455,7 +455,7 @@ Briefly, all the special "assemblies" containing a `COSM` part. In these specifi
 ### Component without drawings' revision management 
 
 Not all components have an associated drawing: typically, these components are `PLAS` and `COVR` components without helicoils nor reworking actions.
-In this case, is really useful to add them an embossed text related to `REV` parameter to easily distinguish different revisions of the same component. 
+In this case, is really useful to add an embossed text related to the `REV` parameter to easily distinguish different revisions of the same component. 
 
 **Note:** Only `REV` parameter has to be embossed, other details (such as component code, WinGST code etc) must be omitted.
 
@@ -491,7 +491,7 @@ Special care shall be taken for sheet-metal assemblies.
 |12|REWK|Drawings must be done|
 
 ### Sharing documentation with external suppliers and IIT mechanical workshop
-There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers).
+There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers-and-IIT-MWS).
 
 # Drawing conventions
 
