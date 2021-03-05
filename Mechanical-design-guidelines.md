@@ -490,7 +490,7 @@ Special care shall be taken for sheet-metal assemblies.
 |11|ASM|No drawings|
 |12|REWK|Drawings must be done|
 
-### Sharing documentation with external suppliers
+### Sharing documentation with external suppliers and IIT-MWS
 There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers).
 
 # Drawing conventions
