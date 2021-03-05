@@ -43,7 +43,7 @@
     + [Special cases revision management](#special-cases-revision-management)
     + [Component without drawings' revision management](#component-without-drawings--revision-management)
 - [Production documentation](#production-documentation)
-    + [Sharing documentation with external suppliers](#sharing-documentation-with-external-suppliers)
+    + [Sharing documentation with external suppliers and IIT mechanical workshop](#sharing-documentation-with-external-suppliers-and-IIT-mechanical-workshop)
 - [Drawing conventions](#drawing-conventions)
     + [Drawings templates](#drawings-templates)
     + [Part drawings](#part-drawings)
@@ -490,7 +490,7 @@ Special care shall be taken for sheet-metal assemblies.
 |11|ASM|No drawings|
 |12|REWK|Drawings must be done|
 
-### Sharing documentation with external suppliers and IIT-MWS
+### Sharing documentation with external suppliers and IIT mechanical workshop
 There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers).
 
 # Drawing conventions
