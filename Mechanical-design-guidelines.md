@@ -293,8 +293,8 @@ The values defined in the previous convention were:
 These values are to be considered obsolete and shall not be used.
 
 **Note:** the difference between `COVR` and `PLAS` components can be resumed hereafter:
-* `PLAS`: plastic assemblies (or parts) where the colour doesn't matter
-* `COVR`: painted plastic assemblies (or parts)
+* `PLAS`: plastic assemblies (or parts) where the colour doesn't matter;
+* `COVR`: painted plastic assemblies (or parts), with various associated colour variants.
 
 ### Special cases and examples
 
@@ -302,7 +302,7 @@ There are special cases when a single component is split into several parts in t
 
 #### Categories for custom components made by external companies
 
-Custom components mad by external companies shall have category equal to `CUST`.
+Custom components mad by external companies shall have a category equal to `CUST`.
 
 #### Categories for frame-less motors
 
