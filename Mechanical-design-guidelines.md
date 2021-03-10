@@ -72,7 +72,7 @@ The code for commercial components is composed as follows:
 
 where `AAA` is the producer name (eventually shortened) and `BBB` is the producer code.
 
-Exceptions: Screws, Misumi components, bearings.
+Exceptions: Screws and fasteners, Misumi components, bearings.
 
 ### Components with long codes
 It is possible that the commercial code of the component to be codified is longer than the available part code characters (limited to 34 in Creo Parametric).
