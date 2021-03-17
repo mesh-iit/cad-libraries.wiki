@@ -90,7 +90,7 @@ All custom components and assemblies shall be coded as follows:
 
 `AAA_BBB_CC_DDD_EEE`
 
-where: 
+where:
 
 * `AAA` is a short (5 letters or less) acronym describing the project
 * `BBB` is an incremental number identifying the main assembly to which the part or assembly belongs
@@ -143,7 +143,7 @@ Each 3D model file contains a series of additional data besides the geometric in
 The additional data are stored in the default start parts, and are inherited automatically every time a new part or assembly is created from these:
 
 * [start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/start_part.prt.1)
-* [start assembly](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/start_asm.asm.1) 
+* [start assembly](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/start_asm.asm.1)
 * [sheetmetal start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/sheetmetal_start_part.prt.1)
 * [reworked start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/reworked_start_part.prt.1)
 * [ECAD start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/start_asm_ecad.asm.1)
@@ -334,7 +334,7 @@ Some reference examples for common cases are reported hereafter. Some comments h
 
 Reworked assemblies shall be created with "material removal features" from the model of the original component (to preserve the fidelity of the mass properties, and to avoid corrupting the model of the base commercial component).
 
-**Note 1**: Family tables representations for reworked components shall be avoided because it corrupts the automatic BOM parsing procedure. 
+**Note 1**: Family tables representations for reworked components shall be avoided because it corrupts the automatic BOM parsing procedure.
 **Note 2**: The automatic BOM parsing procedure is also corrupted by the case of having a reworked assembly containing a part with the same "alias", even if the files have obviously a different extension (I.E. `CER_010_R_003.asm` rework assembly containing a `CER_010_R_003.prt` reworked component). **This case must be avoided**.
 
 #### Reworked commercial component
@@ -371,7 +371,7 @@ The reworking operations shall be documented at the assembly level, while the ba
 
 The drawings of the sheet-metal assembly are to be sent directly to the supplier.  
 Any commercial insert shall be purchased and added by the supplier. These shall have `FAST` category but shall be ignored.  
-All the internal parts shall have the `COSM` category in order to have them ignored. 
+All the internal parts shall have the `COSM` category in order to have them ignored.
 The `REV`parameter of the `COSM` part and of the `SHTM` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. cosmetic part modification) leads to an increase in the revision of both of them.
 
 |Code|Cat.|Production phase behaviour|
@@ -443,7 +443,7 @@ Every assembly modification needs to be tracked, therefore when an assembly need
 
 In the case, a component of the assembly changes revision the assembly shall not be revised. If the assembly changes substantially in functionality it shall be given a new code.
 
-### Special cases revision management 
+### Special cases revision management
 
 There are some special cases that require a different revision management logic.
 * Sheet-metal assemblies with PEM and inserts
@@ -452,10 +452,10 @@ There are some special cases that require a different revision management logic.
 
 Briefly, all the special "assemblies" containing a `COSM` part. In these specific cases, `REV` parameter of the `COSM` part and of the `SHTM`/`PLAS`/`COVR` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. part modification) leads to an increase in the revision of **both of them**.
 
-### Component without drawings' revision management 
+### Component without drawings' revision management
 
 Not all components have an associated drawing: typically, these components are `PLAS` and `COVR` components without helicoils nor reworking actions.
-In this case, is really useful to add an embossed text related to the `REV` parameter to easily distinguish different revisions of the same component. 
+In this case, is really useful to add an embossed text related to the `REV` parameter to easily distinguish different revisions of the same component.
 
 **Note:** Only `REV` parameter has to be embossed, other details (such as component code, WinGST code etc) must be omitted.
 
@@ -492,6 +492,8 @@ Special care shall be taken for sheet-metal assemblies.
 
 ### Sharing documentation with external suppliers and IIT mechanical workshop
 There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers-and-IIT-MWS).
+
+For IIT MWS we must use the standard Excel table `BOMforMMWS.xlsx` stored in [this SharePoint folder](https://istitutoitalianotecnologia.sharepoint.com/sites/icub-facility/Documenti%20condivisi/Silo%20Mechanics/data).
 
 # Drawing conventions
 
