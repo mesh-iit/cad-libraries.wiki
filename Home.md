@@ -4,7 +4,7 @@ Welcome to the cad-libraries wiki!
 [[Clone the repository]]  
 [[Configure PTC Creo with cad-libraries]]  
 [[Mechanical Design Guidelines]]  
-[[Using the scripts]]
+[[Using the scripts]]  
 [[Prepare CREO Mechanism for URDF]]
 
 # libraries ECAD parts guidelines
