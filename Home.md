@@ -5,7 +5,7 @@ Welcome to the cad-libraries wiki!
 [[Configure PTC Creo with cad-libraries]]  
 [[Mechanical Design Guidelines]]  
 [[Using the scripts]]  
-[[Prepare CREO Mechanism for URDF]]
+[[Prepare PTC Creo Mechanism for URDF]]
 
 # libraries ECAD parts guidelines
 [[Plug Connectors mating list]]
