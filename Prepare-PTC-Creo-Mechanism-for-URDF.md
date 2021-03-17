@@ -31,16 +31,15 @@ In the following sections, we define the guidelines to generate a Mechanism mode
 ## Simplified Representations
 The first part of the process consists of generating link geometries. This is done by **grouping together parts that move together** into single geometries.
 
-![](http://wiki.icub.org/images/2/24/RobotAsmsVsLins.png)
+![image info](./pictures/687474703a2f2f77696b692e696375622e6f72672f696d616765732f322f32342f526f626f7441736d7356734c696e732e706e67.png)
 
 To do this, the Creo Parametric feature of simplified representations is employed. In particular, every link will be represented by a corresponding simplified representation.
 
 In selecting components, pay attention to not forget any part belonging to the link. As detailed in the following procedure, a best practice is to **include all the assemblies** containing at least one link part, and subsequently **exclude all the parts** not belonging to the link.
 
 There are some components whose corresponding parts contain a joint within. As for example, the bearings and the harmonic drives.
-<p align="center">
-<img height="300" src="https://user-images.githubusercontent.com/15085666/77440664-d9ac2800-6de8-11ea-8779-9cf96196d9fd.JPG">
-</p>
+![image info](./pictures/77440664-d9ac2800-6de8-11ea-8779-9cf96196d9fd.JPG)
+
 
 In this particular case, we decided **as a standard** that
 - the whole bearing must be included in the link containing the outer ring.
@@ -102,23 +101,17 @@ Before proceeding, it is necessary to perform some preliminary operations:
 1. Check the robot mass, verify the correctness of density and material parameters of all the sub-components and possibly main sub-assemblies;
 1. Prepare a document that describes link and joints naming. As an example, these are the standards already defined for the iCub robot in [iCub_Model_naming_conventions](http://wiki.icub.org/wiki/ICub_Model_naming_conventions).
 1. Identify all the links that contain six-axis force-torque sensors. These links shall be split at the sensor measurement frame in two parts and shall be assembled in the Creo Mechanism model using a fixed joint. As an example, the following picture shows the location of the sensor measurement frame and the resulting link division.
-<p align="center">
-<img height="350" src="https://user-images.githubusercontent.com/8970230/79969936-78807e80-8492-11ea-9da5-b8aaa9f1591e.jpg">
-</p>
+![image info](./pictures/79969936-78807e80-8492-11ea-9da5-b8aaa9f1591e.jpg)
 4. Prepare a document that describes the name and location of all the additional sensors.
 
 ## Define the Simplified Representations
 1. Open the **top-level assembly** and create a new simplified representation (Simp Rep) to group parts.  Name the simplified representation as: `SIM` _ `robot name` _ `name of the link that it represents`.
 
-<p align="center">
-<img height="350" src="https://user-images.githubusercontent.com/15085666/79769880-f62a7a00-832c-11ea-91b8-c09e7c3ec0ff.JPG">
-</p>
+![image info](./pictures/79769880-f62a7a00-832c-11ea-91b8-c09e7c3ec0ff.JPG)
 
 2. Set the main assembly in "master rep" state, to ensure not to forget any of the parts.
 
-<p align="center">
-<img height="350" src="https://user-images.githubusercontent.com/15085666/79768968-cd55b500-832b-11ea-9584-3883e05289cf.JPG">
-</p>
+![image info](./pictures/79768968-cd55b500-832b-11ea-9584-3883e05289cf.JPG)
 
 3. In the `Model Graphics` window set as "visible" all components in the "active" state.
 4. Select all the components that belong to the link, and exclude all the parts that do not belong to the link.
@@ -144,9 +137,7 @@ Possible `sensor name`s:
 - `ACC` - accelerometer
 - `SKIN` - skin triangle center. In this case, each coordinate frame shall be oriented with the z axis normal to the skin surface (pointing outward) and x oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
 
-<p align="center">
-<img height="210" src="https://user-images.githubusercontent.com/15085666/79837617-05074000-83b2-11ea-86fa-44320997dad6.JPG">
-</p>
+![image info](./pictures/79837617-05074000-83b2-11ea-86fa-44320997dad6.JPG)
 
 ## Generate the ShrinkWrap
 Here below the steps that are necessary to complete the task:
@@ -158,16 +149,12 @@ Here below the steps that are necessary to complete the task:
 1. Select the **references** (e.g. axis, planes, ...) (see [the rules](https://github.com/dic-iit/element_ironcub-design/wiki/ShrinkWrap-&-Creo-Mechanism-Rules) in the joints that have been decided and defined in the aforementioned passages with the "Include Datum References" > "Select Datum" option to assemble the robot mechanism afterwards.
 1. Give it the same name of the SimpRep
 
-<p align="center">
-<img height="600" src="https://user-images.githubusercontent.com/15085666/77480275-ad60cd80-6e21-11ea-9a43-643b4153130c.jpg">
-</p>
+![image info](./pictures/77480275-ad60cd80-6e21-11ea-9a43-643b4153130c.jpg)
 
 8. To include the correct datum references is really useful the "find" tool, after having properly named frames and references as previously described.
 Hereafter we can see an example
 
-<p align="center">
-<img height="300" src="https://user-images.githubusercontent.com/15085666/78881720-7c0a1380-7a57-11ea-83a1-25dfc9873e49.JPG">
-</p>
+![image info](./pictures/78881720-7c0a1380-7a57-11ea-83a1-25dfc9873e49.JPG)
 
 We want to include in the shrinkwrap the frames of the MTB boards.
    - select "Datum references" [1]
@@ -175,21 +162,15 @@ We want to include in the shrinkwrap the frames of the MTB boards.
    - define a query and what kind of references you are searching for if necessary use asterisks [3]
    - select the references and include them in your shrinkwrap. [4]
 
-<p align="center">
-<img height="350" src="https://user-images.githubusercontent.com/15085666/81268811-b8299780-9048-11ea-8c54-e7bd9caf91ef.jpg">
-</p>
+![image info](./pictures/81268811-b8299780-9048-11ea-8c54-e7bd9caf91ef.jpg)
 
 9. Check the "Assign mass properties" checkbox
 10. Uncheck the "Use default template" checkbox and select the correct **template**
 
-<p align="center">
-  <img height="600" src="https://user-images.githubusercontent.com/38210073/59039791-c2aa4280-8875-11e9-8a85-b7e2fa106e9f.png">
-</p>
+![image info](./pictures/59039791-c2aa4280-8875-11e9-8a85-b7e2fa106e9f.png)
 
 11. Browse the **sim_start_part.prt** file
-<p align="center">
-  <img height="600" src="https://user-images.githubusercontent.com/38210073/63421406-d2fba380-c408-11e9-8b43-bbd1e86fab55.png">
-</p>
+![image info](./pictures/63421406-d2fba380-c408-11e9-8b43-bbd1e86fab55.png)
 
 12. Select the **accuracy** (suggested value is fine).
 12. Save it in `cad-mechanics\projects\simulation_model`
@@ -226,19 +207,13 @@ Follow [this guide](https://it.mathworks.com/help/physmod/smlink/ug/installing-a
 1. Open the **CREO Mechanism**
 
 1. Go to Tools\Simscape Multibody link\Settings
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/38210073/63421866-9bd9c200-c409-11e9-9c66-92d04db2f469.png">
-</p>
+![image info](./pictures/63421866-9bd9c200-c409-11e9-9c66-92d04db2f469.png)
 
 3. Select the **settings**
-<p align="center">
-  <img height="400" src="https://user-images.githubusercontent.com/38210073/61544296-71c96480-aa45-11e9-8863-0b68da2d4ffd.png">
-</p>
+![image info](./pictures/61544296-71c96480-aa45-11e9-8863-0b68da2d4ffd.png)
 
 4. **Export** the model selecting Tools\Simscape Multibody link\Export\Simscape Multibody First Generation (1G)
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/38210073/63422090-04c13a00-c40a-11e9-9d1f-70f2546a18d1.png">
-</p>
+![image info](./pictures/63422090-04c13a00-c40a-11e9-9d1f-70f2546a18d1.png)
 
 ## Decrease the size of the meshes
 If the weight of the meshes is relevant, it's possible to reduce their size using [MeshLab](http://www.meshlab.net/). [Here](http://www.meshlab.net/)\
@@ -246,17 +221,13 @@ If the weight of the meshes is relevant, it's possible to reduce their size usin
 1. Import the single mesh
 1. Select Remeshing, Simplification and Reconstruction\Simplification: Quadratic Edge Collapse Decimation
 
-<p align="center">
-  <img height="400" src="https://user-images.githubusercontent.com/38210073/63425160-3937f480-c410-11e9-9483-0e8e3e5b425d.png">
-</p>
+![image info](./pictures/63425160-3937f480-c410-11e9-9483-0e8e3e5b425d.png)
 
-1. Press apply and the number of faces will be reduced to one half
+3. Press apply and the number of faces will be reduced to one half
 
-<p align="center">
-  <img height="400" src="https://user-images.githubusercontent.com/38210073/63425357-9d5ab880-c410-11e9-8f9b-d366766fecef.png">
-</p>
+![image info](./pictures/63425357-9d5ab880-c410-11e9-8f9b-d366766fecef.png)
 
-1. When the desired reduction is achieved, save the new mesh
+4. When the desired reduction is achieved, save the new mesh
 
 ## Generate the URDF
 To convert from the SimMechanics XML model to the URDF model we exploit the tool [simmechanics-to-urdf](https://github.com/robotology-playground/simmechanics-to-urdf), authored by Silvio Traversaro.
