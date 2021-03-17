@@ -7,5 +7,5 @@ Welcome to the cad-libraries wiki!
 [[Using the scripts]]  
 [[Prepare PTC Creo Mechanism for URDF]]
 
-# libraries ECAD parts guidelines
-[[Plug Connectors mating list]]
+# Lists
+[[ECAD - Plug-connectors combination]]
