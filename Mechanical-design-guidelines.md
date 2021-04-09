@@ -275,7 +275,7 @@ The list of possible categories is listed hereinafter:
 |3|TRAS|Mechanical transmissions (gearboxes, belts, Harmonic Drives)|Part category|
 |4|BEAR|Bearings (ball bearings, linear guides, balls screws, etc.)|Part category|
 |5|CUST|Custom mechanical parts (metal, polymers, etc.)|Part category / Assembly category|
-|6|PLAS|Freeform custom plastic parts (3D printing, molding)|Part category / Assembly category|
+|6|PLAS|Freeform custom plastic parts (3D printing, moulding)|Part category / Assembly category|
 |7|COMM|Generic commercial components|Part category|
 |8|SHTM|Sheet metal parts|Part category / Assembly category|
 |9|COVR|Covers (generally plastics)|Part category / Assembly category|
@@ -302,7 +302,7 @@ There are special cases when a single component is split into several parts in t
 
 #### Categories for custom components made by external companies
 
-Custom components mad by external companies shall have a category equal to `CUST`.
+Custom components made by external companies shall have a category equal to `CUST`.
 
 #### Categories for frame-less motors
 
