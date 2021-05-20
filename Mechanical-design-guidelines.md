@@ -49,6 +49,7 @@
     + [Part drawings](#part-drawings)
     + [Revision tables](#revision-tables)
     + [Sheet metal components drawing conventions](#sheet-metal-components-drawing-conventions)
+    + [Drawing conventions for mirrored parts](#drawing-conventions-for-mirrored-parts)
 - [Robot assembly coding](#robot-assembly-coding)
 
 # CAD system
@@ -616,6 +617,17 @@ It is recommended to:
 </p>
 
 **Fig. 5**
+
+### Drawing conventions for mirrored parts
+
+In cases when the mirrored parts are sent for production along with the original parts, a separate drawing file for the mirrored part is not strictly necessary.
+However, it is important to specify that the production of the mirror symmetric part should be followed referring to the drawing of the original part by:
+- creating a text note in the drawing file of the original part (see figure below for example)
+- adding a note in the production documentation (`BOMforMWS.xlsx` or other related documents)  
+
+The designer shall prepare separate drawings for mirrored parts only for cases when deemed useful by the designer. 
+
+![image info](./pictures/mirrordrawing.png)
 
 # Robot assembly coding
 
