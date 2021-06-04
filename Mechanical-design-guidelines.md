@@ -548,7 +548,7 @@ Most of the parameters (with the exception of `TREATMENT`, `UNDIM. ROUNDS`, `UND
 
 ### Revision tables
 
-In case of part revision, it is mandatory to update drawings and to add a revision table.  
+In the case of part revision, it is mandatory to update drawings and to add a revision table.  
 The revision table is stored in the `./public/config/tables/` folder.  
 The new revision table shall be positioned in the upper part of A4 drawings and in the upper-right corner of drawings in other formats.  
 The required parameters are the following (always of the string type).
@@ -579,7 +579,7 @@ Holes dimensions can be represented in the flattened view; hole dimensions shall
 
 It is recommended to:
 
-*   indicate the rolling direction of the material to guarantee the strength of the bent part in the desired direction (see fig.5)
+*   indicate the rolling direction of the material to guarantee the strength of the bended part in the desired direction (see fig.5)
 *   add a standard note such as:
     *   NOTES:  
         - The flattened part view is only indicative.  
@@ -621,7 +621,7 @@ It is recommended to:
 ### Drawing conventions for mirrored parts
 
 In cases when the mirrored parts are sent for production along with the original parts, a separate drawing file for the mirrored part is not strictly necessary.
-However, it is important to specify that the production of the mirror symmetric part should be followed referring to the drawing of the original part by:
+However, it is important to specify that the production of the mirror-symmetric part should be followed referring to the drawing of the original part by:
 - creating a text note in the drawing file of the original part (see figure below for example)
 - adding a note in the production documentation (`BOMforMWS.xlsx` or other related documents)  
 
