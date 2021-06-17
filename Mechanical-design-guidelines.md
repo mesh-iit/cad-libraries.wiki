@@ -239,6 +239,16 @@ Permissible deviations in mm for ranges in nominal lengths for tolerance class d
 
 The `DESIGNED`, `DRAWN`, `TREATMENT`, `REV`, `SUB_DESCRIPTION`, `TOL_DIM_CLASS`, `TOL_GEOM_CLASS` shall be removed from commercial components.
 
+#### Mass properties of commercial parts
+Usually for commercial parts we follow this procedure:
+- take the mass from the datasheet
+- compute the volume of the Creo part
+- calculate an `average density` as mass/volume
+- remove all the materials assigned to the part
+- set the mass properties calculation mode as `Geometry and Parameters`
+- assign the `average density` to the part
+
+
 ## Standard assembly
 
 The standard assembly contains views, mass properties settings, and default parameters settings.  
