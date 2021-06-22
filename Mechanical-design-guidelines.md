@@ -241,7 +241,7 @@ Permissible deviations in mm for ranges in nominal lengths for tolerance class d
 The `DESIGNED`, `DRAWN`, `TREATMENT`, `REV`, `SUB_DESCRIPTION`, `TOL_DIM_CLASS`, `TOL_GEOM_CLASS` shall be removed from commercial components.
 
 #### Mass properties of commercial parts
-Usually for commercial parts we follow this procedure:
+Usually, for commercial parts, we follow this procedure:
 - take the mass from the datasheet
 - compute the volume of the Creo part
 - calculate an `average density` as mass/volume
@@ -382,7 +382,7 @@ The reworking operations shall be documented at the assembly level, while the ba
 
 ### Sheet-metal assembly with commercial inserts (e.g. PEM)
 
-The drawings of the sheet-metal assembly are to be sent directly to the supplier.  
+The drawings of the sheet metal assembly are to be sent directly to the supplier.  
 Any commercial insert shall be purchased and added by the supplier. These shall have `FAST` category but shall be ignored.  
 All the internal parts shall have the `COSM` category in order to have them ignored.
 The `REV`parameter of the `COSM` part and of the `SHTM` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. cosmetic part modification) leads to an increase in the revision of both of them.
@@ -396,7 +396,7 @@ The `REV`parameter of the `COSM` part and of the `SHTM` assembly must be the sam
 
 ### Sheet-metal assembly with custom inserts
 
-The drawings of the sheet-metal assembly are to be sent directly to the supplier.  
+The drawings of the sheet metal assembly are to be sent directly to the supplier.  
 Any custom insert shall be added as an additional model to the assembly drawing.  
 All the internal parts shall have the `COSM` category in order to have them ignored.
 The `REV`parameter of the `COSM` part and of the `SHTM` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. cosmetic part modification) leads to an increase in the revision of both of them.
@@ -511,7 +511,7 @@ For IIT MWS we must use the standard Excel table `BOMforMMWS01.xlsx` stored in [
 The yellow fields evidenced in the following picture are **optional**.
 
 <p align="center">
-<img height="350" src="https://user-images.githubusercontent.com/8970230/109136848-da67df80-7758-11eb-8a1a-a1f2b2954122.png">
+<img height="420" src="https://user-images.githubusercontent.com/8970230/109136848-da67df80-7758-11eb-8a1a-a1f2b2954122.png">
 </p>
 
 NOTE: For really small workshop jobs, if only 1 or 2 pieces for 3D printed objects are required, we can avoid using the Excel table.
@@ -599,7 +599,7 @@ Holes dimensions can be represented in the flattened view; hole dimensions shall
 
 It is recommended to:
 
-*   indicate the rolling direction of the material to guarantee the strength of the bended part in the desired direction (see fig.5)
+*   indicate the rolling direction of the material to guarantee the strength of the bent part in the desired direction (see fig.5)
 *   add a standard note such as:
     *   NOTES:  
         - The flattened part view is only indicative.  
