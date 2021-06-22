@@ -247,6 +247,7 @@ Usually for commercial parts we follow this procedure:
 - remove all the materials assigned to the part
 - set the mass properties calculation mode as `Geometry and Parameters`
 - assign the `average density` to the part
+- -> **finally check that the mass of the Creo part is correct**
 
 
 ## Standard assembly
