@@ -18,6 +18,7 @@
       - [Dimensional tolerance classes](#dimensional-tolerance-classes)
       - [Geometric tolerance classes](#geometric-tolerance-classes)
     + [Parameters for commercial components](#parameters-for-commercial-components)
+      - [Mass properties of commercial parts](#mass-properties-of-commercial-parts)
   * [Standard assembly](#standard-assembly)
     + [Assembly description](#assembly-description)
   * [Other standard files](#other-standard-files)
