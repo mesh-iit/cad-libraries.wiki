@@ -484,7 +484,7 @@ This practice is really convenient and must be applied to `COVR`/`PLAS` componen
 
 # Production documentation
 
-Documents used for producing the robots must be properly maintained and kept up-to-date.  
+Documents used for producing the robots must be properly maintained and kept up to date.  
 The types of files to be exported are specified hereinafter for all the admissible categories. In some cases, it's necessary to realize components' drawings, in other cases 3D file is enough.
 Special care shall be taken for sheet-metal assemblies.
 
@@ -506,7 +506,15 @@ Special care shall be taken for sheet-metal assemblies.
 ### Sharing documentation with external suppliers and IIT mechanical workshop
 There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers-and-IIT-MWS).
 
-For IIT MWS we must use the standard Excel table `BOMforMMWS.xlsx` stored in [this SharePoint folder](https://istitutoitalianotecnologia.sharepoint.com/sites/icub-facility/Documenti%20condivisi/Silo%20Mechanics/data).
+For IIT MWS we must use the standard Excel table `BOMforMMWS01.xlsx` stored in [this SharePoint folder](https://istitutoitalianotecnologia.sharepoint.com/sites/icub-facility/Documenti%20condivisi/Silo%20Mechanics/data).
+
+The yellow fields evidenced in the following picture are **optional**.
+
+<p align="center">
+<img height="350" src="https://user-images.githubusercontent.com/8970230/109136848-da67df80-7758-11eb-8a1a-a1f2b2954122.png">
+</p>
+
+NOTE: For really small workshop jobs, if only 1 or 2 pieces for 3D printed objects are required, we can avoid using the Excel table.
 
 # Drawing conventions
 
