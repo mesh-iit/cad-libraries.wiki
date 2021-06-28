@@ -506,7 +506,7 @@ Special care shall be taken for sheet-metal assemblies.
 ### Sharing documentation with external suppliers and IIT mechanical workshop
 There is a proper procedure, that can be found at the following [link](https://github.com/icub-tech-iit/procedures/wiki/Sharing-documentation-with-external-suppliers-and-IIT-MWS).
 
-For IIT MWS we must use the standard Excel table `BOMforMMWS01.xlsx` stored in [this folder](https://github.com/icub-tech-iit/cad-libraries/tree/master/production_BOM).
+For IIT MWS we must use the standard Excel table `BOMforMMWS01.xlsx` stored in the directory [`production_BOM`](../../tree/master/production_BOM).
 
 The yellow fields evidenced in the following picture are **optional**.
 
