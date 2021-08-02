@@ -186,6 +186,10 @@ Create a new simulation mechanism and assemble the robot using the shrunk parts.
 * assembly name is like `sim_icub3_upperbody.asm` sim_icub3.asm` `sim_head`.
 * it has to be stored in `cad-mechanics\projects\simulation_model`
 
+## Check the mass properties of the final assembly
+Refer to [this page](https://github.com/icub-tech-iit/cad-libraries/wiki/PTC-Creo-Guidelines#assigned-vs-computed-mass-properties) to correctly check the mass properties of each part and of the final assembly.
+Consider using the correct parameter also when computing the mass properties during the shrinkwrap generation.
+
 # From CREO Mechanism to URDF
 After having obtained the CAD assembly file, we need to follow these steps:
 
