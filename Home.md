@@ -5,7 +5,7 @@ Welcome to the cad-libraries wiki!
 [[Configure PTC Creo with cad-libraries]]  
 [[Mechanical Design Guidelines]]  
 [[Using the scripts]]  
-[[Prepare PTC Creo Mechanism for URDF]]
+[[Prepare PTC Creo Mechanism for URDF]]  
 [[PTC Creo Guidelines]]
 
 # Lists
