@@ -17,7 +17,7 @@
     + [Tolerance classes](#tolerance-classes)
       - [Dimensional tolerance classes](#dimensional-tolerance-classes)
       - [Geometric tolerance classes](#geometric-tolerance-classes)
-    + [Parameters for commercial components](#parameters-for-commercial-components)
+    + [Standard part for commercial components](#standard-part-for-commercial-components)
       - [Mass properties of commercial parts](#mass-properties-of-commercial-parts)
   * [Standard assembly](#standard-assembly)
     + [Assembly description](#assembly-description)
@@ -141,6 +141,7 @@ This section presents the set of rules to be followed for the right definition o
 The proper definition of CAD files is of the utmost importance for the production phase of the robot.
 Indeed, the production phase of the robot is partially automatic and automatic processes heavily rely on the correct definition of part and assembly information.
 
+## Standard parts
 Each 3D model file contains a series of additional data besides the geometric information.
 The additional data are stored in the default start parts, and are inherited automatically every time a new part or assembly is created from these:
 
@@ -149,13 +150,13 @@ The additional data are stored in the default start parts, and are inherited aut
 * [sheetmetal start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/sheetmetal_start_part.prt.1)
 * [reworked start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/reworked_start_part.prt.1)
 * [ECAD start part](https://github.com/icub-tech-iit/cad-mechanics/blob/master/config/standard_files/start_asm_ecad.asm.1)
+* [start part commercial](https://github.com/icub-tech-iit/cad-libraries/blob/master/config/standard_files/start_part_commercial.prt.1).
 
-## Standard parts
 The standard parts contain views, mass properties settings, and default parameters settings.
 
 Sheet metal components need a start part on their own because they require a metal carpentry technological process, that is completely different from CNC and 3D printed components processes (material removal or additive printing techniques).
 
-The parameters of the start parts are listed in the following table.
+The complete list of parameters of the start parts is listed in the following table (some start part have less parameters).
 
 |Symbolic constant|Default value|Type|Comments|
 |--- |--- |--- |--- |
@@ -236,20 +237,32 @@ Permissible deviations in mm for ranges in nominal lengths for tolerance class d
 
 **Note**: these values shall be written in UPPER case.
 
-### Parameters for commercial components
+### Standard part for commercial components
 
-The `DESIGNED`, `DRAWN`, `TREATMENT`, `REV`, `SUB_DESCRIPTION`, `TOL_DIM_CLASS`, `TOL_GEOM_CLASS` shall be removed from commercial components.
+The commercial components must be imported (or designed) using the dedicated start part [start_part_commercial.prt](https://github.com/icub-tech-iit/cad-libraries/blob/master/config/standard_files/start_part_commercial.prt.1).
+In this part we must fill the parameters `DESIGNED`, `DRAWN`, `DESCRIPTION` and `TIPO`. Refer to the section `Standard parts` for a description.
 
 #### Mass properties of commercial parts
-Usually, for commercial parts, we follow this procedure:
+
+For commercial parts the mass properties are defined adopting the following procedure:
 - take the mass from the datasheet
 - compute the volume of the Creo part
 - calculate an `average density` as mass/volume
-- remove all the materials assigned to the part
-- set the mass properties calculation mode as `Geometry and Parameters`
-- assign the `average density` to the part
-- -> **finally check that the mass of the Creo part is correct**
+- if necessary, remove all the materials assigned to the part
+- assign the `average density` to the material `PTC_SYSTEM_MTRL_PROPS`
+![image](https://user-images.githubusercontent.com/8970230/128321970-caba5247-eb14-4b21-9477-aff26c7dc6d4.png)
 
+- check that the mass properties calculation is defined by `Geometry`
+![image](https://user-images.githubusercontent.com/8970230/128322336-b9dfd3fb-c3bc-4c69-b850-0d493cb2548d.png)
+
+- -> **finally check that the mass of the Creo part is correct**
+- NOTE: check that the radio buttons `Computed` or `Assigned` are not available
+
+![image](https://user-images.githubusercontent.com/8970230/128323158-2a975bb0-b498-4675-ba67-3af0e743dce4.png)
+
+![image](https://user-images.githubusercontent.com/8970230/128323250-af6b15df-70f8-4e71-8806-d00cf3058779.png)
+
+- **NOTE: it is forbidden to assign any material to the part, unless the precise material code is defined in the component datasheet**.
 
 ## Standard assembly
 
@@ -645,7 +658,7 @@ However, it is important to specify that the production of the mirror-symmetric 
 - creating a text note in the drawing file of the original part (see figure below for example)
 - adding a note in the production documentation (`BOMforMWS.xlsx` or other related documents)  
 
-The designer shall prepare separate drawings for mirrored parts only for cases when deemed useful by the designer. 
+The designer shall prepare separate drawings for mirrored parts only for cases when deemed useful by the designer.
 
 ![image info](./pictures/mirrordrawing.png)
 
