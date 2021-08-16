@@ -8,3 +8,15 @@ If the assembly contains **at least one part** that has `Assigned` mass properti
 ![image info](./pictures/assigned-computed-mass.JPG)
 
 > **In our assemblies sometimes we use components that have `Assigned` mass properties (e.g. shrinkwaps), because of this it is important to select the button 'Assigned' when computing the mass properties for this kind of assemblies.**
+
+# Save file with Commercial license
+
+Sometimes to work with non-educational partners we have to save our files with the commercial license. For this purpose follow these simple steps.
+
+![image](https://user-images.githubusercontent.com/53296021/129540091-26627ad1-6cfa-417a-baa6-dacb09e89b5a.png)
+
+![image](https://user-images.githubusercontent.com/53296021/129540219-ab29c985-8850-4c97-b031-38eb09924500.png)
+
+![image](https://user-images.githubusercontent.com/53296021/129542292-e498badb-ecb5-4b14-be6a-0df127ffc9c6.png)
+
+Now save the part and remember to un-check the license `EDU_Com Convert`.
