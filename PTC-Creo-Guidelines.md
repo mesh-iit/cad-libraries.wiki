@@ -13,7 +13,7 @@ If the assembly contains **at least one part** that has `Assigned` mass properti
 
 Sometimes to work with non-educational partners we have to save our files with the commercial license. For this purpose follow these simple steps.
 
-![image](https://user-images.githubusercontent.com/53296021/129540091-26627ad1-6cfa-417a-baa6-dacb09e89b5a.png)
+![image](https://user-images.githubusercontent.com/53296021/129549076-d330ce52-198a-46c1-9219-217a056a868e.png)
 
 ![image](https://user-images.githubusercontent.com/53296021/129540219-ab29c985-8850-4c97-b031-38eb09924500.png)
 
