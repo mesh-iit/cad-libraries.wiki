@@ -52,6 +52,7 @@
     + [Sheet metal components drawing conventions](#sheet-metal-components-drawing-conventions)
     + [Drawing conventions for mirrored parts](#drawing-conventions-for-mirrored-parts)
 - [Robot assembly coding](#robot-assembly-coding)
+- [External Collaborations](#external-collaborations)
 
 # CAD system
 The mechanical design and documentation of the projects of the iCub Facility shall be performed with Creo Parametric by PTC.
