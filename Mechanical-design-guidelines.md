@@ -76,6 +76,9 @@ where `AAA` is the producer name (eventually shortened) and `BBB` is the produce
 
 Exceptions: Screws and fasteners, Misumi components, bearings.
 
+Any spacing within the producer code `BBB` shall be replaced by a `-` (hyphen). If it contains a `.` (dot), then it shall be replaced by an `_` (underscore).
+Example: `M 2.5` should be `M-2_5`.
+
 ### Components with long codes
 It is possible that the commercial code of the component to be codified is longer than the available part code characters (limited to 34 in Creo Parametric).
 In this case, the last four characters of the part code shall be replaced by with `_VCC`, where CC is a two-digit number indicating a specific variant of a given product.
@@ -282,6 +285,8 @@ The parameters of the start assembly are listed in the following table.
 ### Assembly description
 
 The `DESCRIPTION` parameter shall be compiled as described in section 2.1 of the NASA GSFC X-673-64-1F, ENGINEERING DRAWING STANDARDS MANUAL (see Standard Part section for details).
+
+> **NOTE: It is forbidden to commit assembly files with hidden parts**.
 
 ## Other standard files
 
@@ -668,3 +673,9 @@ Robot assembly coding shall be performed according to the robot assembly variant
 
 *   The iCub variants are described in the [iCub variants page](https://github.com/icub-tech-iit/cad-mechanics/tree/master/projects/icub)
 *   The R1 variants are documented in the [R1 variants page](https://github.com/icub-tech-iit/cad-mechanics/tree/master/projects/cer)
+
+# External Collaborations
+
+While working with external collaborators, especially with surface-based 3D models like covers, receive the following files from external designers:
+- Surface-based 3D models defining the maximum volume (i.e. the internal skin) of the robot parts. The internal designers shall then design solid covers based on these surfaces as required.  
+- Solid 3D models that define the desired results for reference.  
