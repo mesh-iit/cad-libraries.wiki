@@ -679,4 +679,4 @@ Robot assembly coding shall be performed according to the robot assembly variant
 
 While working with external collaborators, especially with surface-based 3D models like covers, receive the following files from external designers:
 - Surface-based 3D models defining the maximum volume (i.e. the internal skin) of the robot parts. The internal designers shall then design solid covers based on these surfaces as required.  
-- Solid 3D models that define the desired results for reference.  
+- `OPTIONAL`: Solid 3D models that define the desired results for reference.  
