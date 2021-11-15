@@ -10,6 +10,10 @@ Welcome to the cad-libraries wiki!
 
 # Favorite commercial parts for design
 [[favorite screws]]  
+Favorite hexagon nuts
+Favorite washer
+Favorite set-screws
+Favorite insert for plastic
 
 # Lists
 [[ECAD - Plug-connectors combination]]
