@@ -9,7 +9,7 @@ Welcome to the cad-libraries wiki!
 [[PTC Creo Guidelines]]
 
 # Favorite commercial parts for design
-[[favorite screws]]  
+[[Favorite screws]]  
 Favorite hexagon nuts <br>
 Favorite washer <br>
 Favorite set-screws <br>
