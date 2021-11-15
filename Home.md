@@ -8,5 +8,11 @@ Welcome to the cad-libraries wiki!
 [[Prepare PTC Creo Mechanism for URDF]]  
 [[PTC Creo Guidelines]]
 
+# Favorite commercial parts for design
+[[Screws]]
+[[washers]] 
+[[Bushes]]
+[[standoff]] 
+
 # Lists
 [[ECAD - Plug-connectors combination]]
