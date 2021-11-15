@@ -9,6 +9,7 @@ Welcome to the cad-libraries wiki!
 [[PTC Creo Guidelines]]
 
 # Favorite commercial parts for design
+[[favorite screws]]  
 
 # Lists
 [[ECAD - Plug-connectors combination]]
