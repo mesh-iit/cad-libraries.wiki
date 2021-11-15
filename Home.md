@@ -9,10 +9,6 @@ Welcome to the cad-libraries wiki!
 [[PTC Creo Guidelines]]
 
 # Favorite commercial parts for design
-[[Screws]]
-[[washers]] 
-[[Bushes]]
-[[standoff]] 
 
 # Lists
 [[ECAD - Plug-connectors combination]]
