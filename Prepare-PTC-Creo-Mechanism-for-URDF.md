@@ -43,7 +43,7 @@ There are some components whose corresponding parts contain a joint within. As f
 
 In this particular case, we decided **as a standard** that
 - the whole bearing must be included in the link containing the outer ring.
-- the harmonic drive has to be included in the link where it's main part belongs. Nevertheless, if it is possible to differentiate between its components, it is better to make the wave generator jointed to the motor shaft.
+- the harmonic drive has to be included in the link where its main part belongs. Nevertheless, if it is possible to differentiate between its components, it is better to make the wave generator linked to the motor shaft.
 
 Finally, it is of fundamental importance that the mass of the Simplified Representation is equivalent to the mass of the real link.
 
