@@ -135,7 +135,7 @@ Possible `sensor name`s:
 - `DEPTH` - depth sensor
 - `RGB` - classical RGB camera
 - `ACC` - accelerometer
-- `SKIN` - skin triangle center. In this case, each coordinate frame shall be oriented with the z-axis normal to the skin surface (pointing outward) and x oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
+- `SKIN` - skin triangle centre. In this case, each coordinate frame shall be oriented with the z-axis normal to the skin surface (pointing outward) and x oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
 
 ![image info](./pictures/79837617-05074000-83b2-11ea-86fa-44320997dad6.JPG)
 
@@ -178,10 +178,10 @@ We want to include in the shrinkwrap the frames of the MTB boards.
 14. Avoid using mirror geometry but double-check that symmetric assemblies (left forearm and right forearm as for example) have same masses and inertial values!
 
 ## Create the Creo  Mechanism model
-Create a new simulation mechanism and assemble the robot using the shrunk parts. Pay attention to assemble it as the original one.
+Create a new simulation mechanism and assemble the robot using the shrunk parts. Pay attention to assembling it as the original one.
 * root link has to be the first part in the assembly.
 * link should be assembled using the datums we created (axis, transition plane, reference plane).
-* joints has to be set in zero position.
+* joints have to be set in zero position.
 * FT sensors have to be considered as joints, the FT sensor as a whole belongs to one of the links and is connected to the other with a frame-frame `User defined` - `Fully constrained` joint.
 * assembly name is like `sim_icub3_upperbody.asm` sim_icub3.asm` `sim_head`.
 * it has to be stored in `cad-mechanics\projects\simulation_model`
