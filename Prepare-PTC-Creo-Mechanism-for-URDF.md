@@ -183,7 +183,7 @@ Create a new simulation mechanism and assemble the robot using the shrunk parts.
 * link should be assembled using the datums we created (axis, transition plane, reference plane).
 * joints have to be set in zero position.
 * FT sensors have to be considered as joints, the FT sensor as a whole belongs to one of the links and is connected to the other with a frame-frame `User defined` - `Fully constrained` joint.
-* assembly name is like `sim_icub3_upperbody.asm` sim_icub3.asm` `sim_head`.
+* assembly name is like `sim_icub3_upperbody.asm` - `sim_icub3.asm` - `sim_head`.
 * it has to be stored in `cad-mechanics\projects\simulation_model`
 
 ## Check the mass properties of the final assembly
