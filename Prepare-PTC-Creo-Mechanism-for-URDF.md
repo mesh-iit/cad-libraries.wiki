@@ -50,22 +50,22 @@ Finally, it is of fundamental importance that the mass of the Simplified Represe
 ## Additional datums
 The CAD model shall be updated to contain also a series of datum geometries (axis, planes, frames) that will be used to generate the URDF model. Specifically, we have to create geometries that will be used to assemble the Mechanism model and define the corresponding joints and geometries that will be used to define the location of specific sensors of the robot.
 
-These datums have to be created in the smallest assembly that "represent" the joint:
+These datums have to be created in the smallest assembly that "represents" the joint:
 
 * a joint axis `joint_name_AXIS`
 * a joint translation plane `joint_name_TR_PLANE` (perpendicular to the axis, it indicates at which point of the axis the two links has to be)
 * a joint reference plane `joint_name_RF_PLANE`  (trough the axis, moving with the joint it indicates how many degrees the joint rotates)
 * a link frame `SCSYS_link_name` defined as follow:
-     - X axis pointing forward
-     - Z axis pointing up
-     - Y axis to complete the right-handed triplet
+     - X-axis pointing forward
+     - Z-axis pointing up
+     - Y-axis to complete the right-handed triplet
      - one of the axes has to be coincident with the parent joint axis
 
 when it's not applicable:
 
-    - Z axis is the one pointing upwards at the most
-    - X axis pointing forward at the most
-    - Y axis to complete the right-handed triplet
+    - Z-axis is the one pointing upwards at the most
+    - X-axis pointing forward at the most
+    - Y-axis to complete the right-handed triplet
     - one of the axes has to be coincident with the parent joint axis
 
 N.B.
@@ -73,7 +73,7 @@ N.B.
 link frames could be created at e "local top-level" (i.e. upper body, right arm, legs....)
 
 ### Modular approach
-Since there are anatomical parts that can belong to different robots ( e.g. the head) we can treat them as a stand-alone robot.  For example, lets consider the head:
+Since there are anatomical parts that can belong to different robots ( e.g. the head) we can consider them as a stand-alone robot.  For example, lets consider the head:
 * Has its own `root_link` from which it starts its own model tree
 * Simp rep for head's sub-links are in the head assembly (not in the whole robot assembly)
 * Both the parts contain a frame named `parentlink_childlink_interface_csys` (e.g. CHEST_NECK_INTERFACE_CSYS)
