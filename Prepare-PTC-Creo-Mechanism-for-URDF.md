@@ -70,7 +70,7 @@ when it's not applicable:
 
 N.B.
 
-link frames could be created at e "local top-level" (i.e. upper body, right arm, legs....)
+link frames could be created at the "local top-level" (i.e. upper body, right arm, legs....)
 
 ### Modular approach
 Since there are anatomical parts that can belong to different robots ( e.g. the head) we can consider them as a stand-alone robot.  For example, lets consider the head:
