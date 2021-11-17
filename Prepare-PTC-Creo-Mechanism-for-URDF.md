@@ -211,12 +211,15 @@ Follow [this guide](https://it.mathworks.com/help/physmod/smlink/ug/installing-a
 1. Open the **CREO Mechanism**
 
 1. Go to Tools\Simscape Multibody link\Settings
+
 ![image info](./pictures/63421866-9bd9c200-c409-11e9-9c66-92d04db2f469.png)
 
 3. Select the **settings**
+
 ![image info](./pictures/61544296-71c96480-aa45-11e9-8863-0b68da2d4ffd.png)
 
 4. **Export** the model selecting Tools\Simscape Multibody link\Export\Simscape Multibody First Generation (1G)
+
 ![image info](./pictures/63422090-04c13a00-c40a-11e9-9d1f-70f2546a18d1.png)
 
 ## Decrease the size of the meshes
