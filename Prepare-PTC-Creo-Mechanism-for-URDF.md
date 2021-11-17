@@ -50,10 +50,10 @@ Finally, it is of fundamental importance that the mass of the Simplified Represe
 ## Additional datums
 The CAD model shall be updated to contain also a series of datum geometries (axis, planes, frames) that will be used to generate the URDF model. Specifically, we have to create geometries that will be used to assemble the Mechanism model and define the corresponding joints and geometries that will be used to define the location of specific sensors of the robot.
 
-These datums has to be created in the smallest assembly that "represent" the joint:
+These datums have to be created in the smallest assembly that "represent" the joint:
 
 * a joint axis `joint_name_AXIS`
-* a joint translation plane `joint_name_TR_PLANE` (perpendicular to the axis, it indicates in wich point of the axis the two links has to be)
+* a joint translation plane `joint_name_TR_PLANE` (perpendicular to the axis, it indicates at which point of the axis the two links has to be)
 * a joint reference plane `joint_name_RF_PLANE`  (trough the axis, moving with the joint it indicates how many degrees the joint rotates)
 * a link frame `SCSYS_link_name` defined as follow:
      - X axis pointing forward
@@ -70,12 +70,12 @@ when it's not applicable:
 
 N.B.
 
-link frames could be created at e "local top level" (i.e. upperbody, right arm, legs....)
+link frames could be created at e "local top-level" (i.e. upper body, right arm, legs....)
 
 ### Modular approach
-Since there are anatomical parts that can belongs to different robots ( e.g. the head) we can treat them as a stand alone robot.  For example lets consider the head:
-* Has its own `root_link` from which it starts it's own model tree
-* Simp rep for head's sub-links are in the head assembly (not in the whole robot assambly)
+Since there are anatomical parts that can belong to different robots ( e.g. the head) we can treat them as a stand-alone robot.  For example, lets consider the head:
+* Has its own `root_link` from which it starts its own model tree
+* Simp rep for head's sub-links are in the head assembly (not in the whole robot assembly)
 * Both the parts contain a frame named `parentlink_childlink_interface_csys` (e.g. CHEST_NECK_INTERFACE_CSYS)
 * They will be mounted in the mechanism with a frame-frame `User defined` - `Fully constrained` joint
 
@@ -90,7 +90,7 @@ Concerning the frames used to define the sensors position and orientation we can
 These SF must be created at the _sensor lowest possible level_ to avoid duplicated names. This is fundamental because when we'll generate the SimMechanics model Creo needs to know which frame to export. The _sensor lowest possible level_ is defined as follows:
 > it is the lowest possible level that allows avoiding to have duplicated values.
 
-Eventually, it is really important to define a proper nomenclature for the SF, in order to easily retrieve them during the Shrinkwrap generation step (see below in "How To Generate a Shrinkwrap" section).
+Eventually, it is really important to define a proper nomenclature for the SF, in order to easily retrieve them during the Shrinkwrap generation step (see below in the "How To Generate a Shrinkwrap" section).
 
 # Procedure
 Let's see from an operative point of view all necessary steps to create the Creo Mechanism model and to generate the SimMechanics model.
@@ -121,13 +121,13 @@ Pay attention to include all the parts, including screws!
 ### Add datums
 1. Open the main assembly.
 1. Open the proper simplified representation to add datums. Remember, they are related to **joints**.
-1. Add datums we created [here](https://github.com/icub-tech-iit/cad-mechanics-public/wiki/Creo-mechanism-to-URDF#additional-datums) related to parent joint, child(ren) joint(s) and the link frame
+1. Add datums we created [here](https://github.com/icub-tech-iit/cad-mechanics-public/wiki/Creo-mechanism-to-URDF#additional-datums) related to the parent joint, child(ren) joint(s) and the link frame
 
 ### Add Sensor Frames
 1. Open the main assembly.
 1. Open the proper simplified representation to add frames. Remember, they are related to **links**.
 1. Add frames with the proper nomenclature by adding a prefix related to the frame.
-For the electronic boards and sensors frames, we decided the following standard:
+For the electronic boards and sensors frames, we decided on the following standard:
   `SCSYS _ link name _ sensor name`.  
 Possible `sensor name`s:
 - `FT` - Force Torque sensor (either 45 or 58)
@@ -135,7 +135,7 @@ Possible `sensor name`s:
 - `DEPTH` - depth sensor
 - `RGB` - classical RGB camera
 - `ACC` - accelerometer
-- `SKIN` - skin triangle center. In this case, each coordinate frame shall be oriented with the z axis normal to the skin surface (pointing outward) and x oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
+- `SKIN` - skin triangle center. In this case, each coordinate frame shall be oriented with the z-axis normal to the skin surface (pointing outward) and x oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
 
 ![image info](./pictures/79837617-05074000-83b2-11ea-86fa-44320997dad6.JPG)
 
@@ -147,7 +147,7 @@ Here below the steps that are necessary to complete the task:
 1. Select the creation method (Faceted Solid).
 1. Select the **quality** (6-9) (if the meshes are not well generated, try to decrease the quality)
 1. Select the **references** (e.g. axis, planes, ...) (see [the rules](https://github.com/dic-iit/element_ironcub-design/wiki/ShrinkWrap-&-Creo-Mechanism-Rules) in the joints that have been decided and defined in the aforementioned passages with the "Include Datum References" > "Select Datum" option to assemble the robot mechanism afterwards.
-1. Give it the same name of the SimpRep
+1. Give it the same name as the SimpRep
 
 ![image info](./pictures/77480275-ad60cd80-6e21-11ea-9a43-643b4153130c.jpg)
 
@@ -180,9 +180,9 @@ We want to include in the shrinkwrap the frames of the MTB boards.
 ## Create the Creo  Mechanism model
 Create a new simulation mechanism and assemble the robot using the shrunk parts. Pay attention to assemble it as the original one.
 * root link has to be the first part in the assembly.
-* link sholud be assembled using the datums we created (axis, transition plane, reference plane).
+* link should be assembled using the datums we created (axis, transition plane, reference plane).
 * joints has to be set in zero position.
-* FT sensors have to be considered as joints, the FTsensor as a whole belongs to one of the links and is connected tu the other with a frame-frame `User defined` - `Fully constrained` joint.
+* FT sensors have to be considered as joints, the FT sensor as a whole belongs to one of the links and is connected to the other with a frame-frame `User defined` - `Fully constrained` joint.
 * assembly name is like `sim_icub3_upperbody.asm` sim_icub3.asm` `sim_head`.
 * it has to be stored in `cad-mechanics\projects\simulation_model`
 
@@ -203,7 +203,7 @@ After having obtained the CAD assembly file, we need to follow these steps:
 
 ### Dependencies
 - Matlab [version <= 2017a]
-The version is important because from version 2017b the first generation CAD exportation has been deprecated
+The version is important because from version 2017b the first-generation CAD exportation has been deprecated
 - Simscape Multibody Link Plug-In [version <= 5.0]
 Follow [this guide](https://it.mathworks.com/help/physmod/smlink/ug/installing-and-linking-simmechanics-link-software.html) for the installation
 
