@@ -63,10 +63,10 @@ These datums have to be created in the smallest assembly that "represents" the j
 
 when it's not applicable:
 
-    * Z-axis is the one pointing upwards at the most
-    * X-axis pointing forward at the most
-    * Y-axis to complete the right-handed triplet
-    * one of the axes has to be coincident with the parent joint axis
+   * Z-axis is the one pointing upwards at the most
+   * X-axis pointing forward at the most
+   * Y-axis to complete the right-handed triplet
+   * one of the axes has to be coincident with the parent joint axis
 
 N.B.
 
