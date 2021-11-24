@@ -330,7 +330,9 @@ These values are to be considered obsolete and shall not be used.
 
 ### Special cases and examples
 
-There are special cases when a single component is split into several parts in the CAD model. The following examples are shown as a reference to address these cases.
+There are special cases when a single component is split into several parts in the CAD model. In these cases, a primary component shall be assigned the respective part category (like `MOTR`, `TRAS`, etc.) whereas all other components shall be assigned a placeholder category (like `COSM`). The following examples below are shown as a reference to address these cases.
+
+- **NOTE EXCEPTION**: For commercial components, if the suppliers have distinct codes for split parts and they are bought separately, then all the individual parts should be assigned the respective part category (like `MOTR`, `TRAS`, etc.).
 
 #### Categories for custom components made by external companies
 
@@ -341,16 +343,22 @@ Custom components made by external companies shall have a category equal to `CUS
 Motor Rotors: `COSM`  
 Motor Stators: `MOTR`
 
+**NOTE**: For distinct supplier codes, use `MOTR` for both stator and rotor.
+
 #### Categories for strain wave (a.k.a. Harmonic Drive) speed reducers
 
 Circular-spline (A): `TRAS`  
 Wave generator (B): `COSM`  
 Flex-spline (C): `COSM`
 
+**NOTE**: For distinct supplier codes, use `TRAS` for all components.
+
 #### Categories for worm gear speed reducers
 
 Worm: `COSM`  
 Gear: `TRAS`
+
+**NOTE**: For distinct supplier codes, use `TRAS` for both components.
 
 #### Categories for lead screws and ball screws
 
