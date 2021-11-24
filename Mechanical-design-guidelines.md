@@ -366,6 +366,8 @@ If the screw/nut combination is sold as a single item the following coding conve
 Screw: `TRAS`  
 Nut: `COSM`
 
+**NOTE**: For distinct supplier codes, use `TRAS` for all components.
+
 ### Reworked components
 
 Special care shall be taken for what concerns the assignment of categories to components to be reworked or modified.  
