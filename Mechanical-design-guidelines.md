@@ -39,6 +39,7 @@
     + [Cover with helicoils and threaded holes](#cover-with-helicoils-and-threaded-holes)
     + [Plastic components with helicoils and threaded holes](#plastic-components-with-helicoils-and-threaded-holes)
     + [Modified commercial motor](#modified-commercial-motor)
+- [Materials](#materials)
 - [Revision management](#revision-management)
     + [New part code vs. advancing the part revision number](#new-part-code-vs-advancing-the-part-revision-number)
     + [New assembly code vs. advancing the assembly revision number](#new-assembly-code-vs-advancing-the-assembly-revision-number)
