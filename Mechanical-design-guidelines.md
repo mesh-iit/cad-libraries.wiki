@@ -79,11 +79,11 @@ where `AAA` is the producer name (eventually shortened) and `BBB` is the produce
 
 Exceptions: Screws and fasteners, Misumi components, bearings.
 
-#### Technical standards
-For standard commercial components and fasteners we use the `ISO` standard, when not available we use the `DIN` standard.  
-
 Any spacing within the producer code `BBB` shall be replaced by a `-` (hyphen). If it contains a `.` (dot), then it shall be replaced by an `_` (underscore).
 Example: `M 2.5` should be `M-2_5`.
+
+#### Technical standards
+For standard commercial components and fasteners we use the `ISO` standard, when not available we use the `DIN` standard.
 
 ### Components with long codes
 It is possible that the commercial code of the component to be codified is longer than the available part code characters (limited to 34 in Creo Parametric).
