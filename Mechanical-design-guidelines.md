@@ -3,6 +3,7 @@
 - [Component coding](#component-coding)
     + [Code length](#code-length)
     + [Commercial components coding standard](#commercial-components-coding-standard)
+      - [Technical standards](#technical-standards)
     + [Components with long codes](#components-with-long-codes)
     + [Custom parts and assemblies coding](#custom-parts-and-assemblies-coding)
       - [Commons coding (`IC`)](#commons-coding---ic--)
