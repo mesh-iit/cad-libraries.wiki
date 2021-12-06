@@ -469,6 +469,11 @@ The modifications in the plastic component part can be done at the assembly leve
 Motors that are modified after the purchase shall be represented as reworked components.  
 Modified motors shall not be represented with family table variants as this causes problems with the WinGST BOM parser.
 
+# Materials
+For materials we use the following standards:
+- For steel we use the `AISI` standard
+- For aluminum we use the `wrought aluminum` standard.
+
 # Revision management
 
 As for the parts and assemblies, everyone has to comply with the agreed revision management protocol.  
