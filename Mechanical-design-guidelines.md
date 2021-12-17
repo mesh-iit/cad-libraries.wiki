@@ -472,8 +472,8 @@ Modified motors shall not be represented with family table variants as this caus
 
 # Materials
 For materials we use the following standards:
-- For steel we use the `AISI` standard
-- For aluminum we use the `wrought aluminum` standard.
+- For steel we use the `AISI` standard.
+- For aluminum we use the `ANSI/AA` standard and the `ISO2107` for the temper designations.
 
 # Revision management
 
