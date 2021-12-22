@@ -91,12 +91,10 @@ In this case, there are two options:
 - The last four characters of the part code are replaced by with `_VCC`, where CC is a two-digit number indicating a specific variant of a given product.
   - example: `faulhaber_2224u024sr_22ekv_v01`
 - We use a short name for the manufacturer.
-  - List of shorted manufacturer
+  - List of shorted manufacturer:
     - Harmonic Drive -> `H-DRIVE`
 
 Further information regarding the product code shall be integrated into the part description, and/or within the ERP/PLM software being used for the production of components.
-
-
 
 ### Custom parts and assemblies coding
 All custom components and assemblies shall be coded as follows:
