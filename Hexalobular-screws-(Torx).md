@@ -35,7 +35,7 @@ material : Stainless steel
 type and class : A2-70
 
 ## Hexalobular socket countersunk flat head screw, fully threaded
-![image](https://user-images.githubusercontent.com/53296021/148742792-cc07b8ea-7e9d-4c3d-a3e4-ada2baebcecc.png)
+![image](https://user-images.githubusercontent.com/53296021/148742897-b69e01d9-1f5b-444c-a2d8-e2d716c29698.png)
 
 |   UNI  |   ISO  |  DIN  |        file CAD        | Notes             |
 |:------:|:------:|:------|:-----------------------|:------------------|
