@@ -9,7 +9,8 @@ Welcome to the cad-libraries wiki!
 [[PTC Creo Guidelines]]
 
 # Favorite commercial parts for design
-[[Favorite screws]]  
+[Favorite screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Favorite-Screws)  <br>
+[Hexalobular screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Hexalobular-screws-(Torx)) <br>
 Favorite hexagon nuts <br>
 Favorite washer <br>
 Favorite set-screws <br>
