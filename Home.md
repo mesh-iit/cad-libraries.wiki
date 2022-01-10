@@ -10,7 +10,8 @@ Welcome to the cad-libraries wiki!
 
 # Favorite commercial parts for design
 [Favorite screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Favorite-Screws)  <br>
-[Hexalobular screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Hexalobular-screws-(Torx)) <br>
+[Favorite Hexalobular screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Hexalobular-screws-(Torx)) - 
+[( Exalobular screws dimensions )](https://github.com/icub-tech-iit/cad-libraries/wiki/Hexalobular-screws-dimensions) <br>
 Favorite hexagon nuts <br>
 Favorite washer <br>
 Favorite set-screws <br>
