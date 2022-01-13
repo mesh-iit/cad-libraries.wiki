@@ -21,7 +21,8 @@
 |     M12    |     18        |     12       |     X55          |     5.21     |     11.35    |
 
 ## ISO 14580 - Hexalobular (6 Lobe) socket head cap screws
-![image](https://user-images.githubusercontent.com/53296021/148745183-3e99c5e9-3315-466d-b4b3-de24e212946c.png)
+![image](https://user-images.githubusercontent.com/53296021/149380651-be46f4e7-7b90-48f5-ae92-6f7a4f9f70d0.png)
+
 
 |     d1    |     d2 max    |     k max    |     Torx type    |     t max    |     A       |
 |-----------|---------------|--------------|------------------|--------------|-------------|
