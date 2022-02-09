@@ -129,7 +129,8 @@ Some parts and assemblies are optional add-ons for the robot and, as such, are n
 These are custom parts and assemblies that help mount and dismount robot components, test or debug solutions as a setup, prepare or mechanically transform other parts. They are not typically part of the robot assembly and should not be accounted for in the BOM.
 
 #### Assembly identifier (`BBB`)
-The active codes and assemblies are listed in the main assemblies list page. Whenever a new project or setup is issued the code shall be added to the projects/setups list. In the case of the tools (`IT`), this is the tool family - see `README.md` in the proper tool folder for further info.
+The active codes and assemblies are listed in the main assemblies list page. Whenever a new project or setup is issued the code shall be added to the projects/setups list.  
+In the case of the tools (`IT`), this is the tool family - see `README.md` in the proper tool folder for further info.
 
 #### Model type identifier (`CC`)
 Currently used type identifiers (`CC` part of the code) are:
