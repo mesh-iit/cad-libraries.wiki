@@ -216,7 +216,7 @@ Prescriptions are as follows:
 In the case of tools (`IT`) this structure shall be used, instead:  
 > `tool_tag`, `tool_target`, `additional notes`
 - `tool_tag` can assume the values `tool cust` or `tool comm`, depending on the target object being custom or commercial.
-- `tool_target` is the main object for which the tool is tailored. It is the drawing alias, in case of `tool cust`. It is the manufacturer (shortened) + P/N in case of `tool comm`.
+- `tool_target` is the main object for which the tool is tailored. It is the drawing alias, in case of `tool cust`. It is the manufacturer (shortened) + P/N, in case of `tool comm`.
 - `additional notes` are left free to the user to better define the tool. It is recommended to keep them brief.
 
 Here is an example:  
