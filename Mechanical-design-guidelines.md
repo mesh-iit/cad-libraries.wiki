@@ -125,7 +125,7 @@ The commons coding prefix is IC.
 #### Gadgets coding (`IG`)
 Some parts and assemblies are optional add-ons for the robot and, as such, are not placed inside the full-featured robot assembly. These components are referred to as "gadgets" and are coded with the IG prefix.
 
-### Tools coding (`IT`)
+#### Tools coding (`IT`)
 These are custom parts and assemblies that help mount and dismount robot components, test or debug solutions as a setup, prepare or mechanically transform other parts. They are not typically part of the robot assembly and should not be accounted for in the BOM.
 
 #### Assembly identifier (`BBB`)
