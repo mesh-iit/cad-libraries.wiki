@@ -115,6 +115,7 @@ Some currently used project codes (`AAA` part of the code) are:
 * `CER`
 * `IC`
 * `IG`
+* `IT`
 
 #### Commons coding (`IC`)
 The commons coding shall be employed in the cases in which parts can be used on multiple projects (e.g. force-torque sensors, some electronic assemblies, and the iCub heads).
@@ -122,14 +123,15 @@ In these cases, the component is common to multiple projects hence shall be codi
 The commons coding prefix is IC.
 
 #### Gadgets coding (`IG`)
-There are cases in which custom parts and assemblies are not assembled on any robot, and only serve as a fixture or as a setup. In this case, these components are referred to as "gadgets" and are coded with the IG prefix.
+Some parts and assemblies are optional add-ons for the robot and, as such, are not placed inside the full-featured robot assembly. These components are referred to as "gadgets" and are coded with the IG prefix.
+
+### Tools coding (`IT`)
+These are custom parts and assemblies that help mount and dismount robot components, test or debug solutions as a setup, prepare or mechanically transform other parts. They are not typically part of the robot assembly and should not be accounted for in the BOM.
 
 #### Assembly identifier (`BBB`)
-The active codes and assemblies are listed in the main assemblies list page.
-Whenever a new project or setup is issued the code shall be added to the projects/setups list.
+The active codes and assemblies are listed in the main assemblies list page. Whenever a new project or setup is issued the code shall be added to the projects/setups list. In the case of the tools (`IT`), this is the tool family - see `README.md` in the proper tool folder for further info.
 
 #### Model type identifier (`CC`)
-
 Currently used type identifiers (`CC` part of the code) are:
 
 * `P` for parts
