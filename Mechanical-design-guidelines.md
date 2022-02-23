@@ -393,7 +393,7 @@ Some reference examples for common cases are reported hereafter. Some comments h
 
 Reworked assemblies shall be created with "material removal features" from the model of the original component (to preserve the fidelity of the mass properties, and to avoid corrupting the model of the base commercial component).
 
-**Note 1**: Family tables representations for reworked components shall be avoided because it corrupts the automatic BOM parsing procedure.
+**Note 1**: Family tables representations for reworked components shall be avoided because it corrupts the automatic BOM parsing procedure.  
 **Note 2**: The automatic BOM parsing procedure is also corrupted by the case of having a reworked assembly containing a part with the same "alias", even if the files have obviously a different extension (I.E. `CER_010_R_003.asm` rework assembly containing a `CER_010_R_003.prt` reworked component). **This case must be avoided**.
 
 #### Reworked commercial component
