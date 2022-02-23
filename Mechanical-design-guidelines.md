@@ -691,7 +691,7 @@ It is recommended to:
 
 ### Drawing conventions for mirrored parts
 
-In cases when the mirrored parts are sent for production along with the original parts, a separate drawing file for the mirrored part is not strictly necessary.
+In cases where the mirrored parts are sent for production along with the original parts, a separate drawing file for the mirrored part is not strictly necessary.
 However, it is important to specify that the production of the mirror-symmetric part should be followed referring to the drawing of the original part by:
 - creating a text note in the drawing file of the original part (see figure below for example)
 - adding a note in the production documentation (`BOMforMWS.xlsx` or other related documents)  
