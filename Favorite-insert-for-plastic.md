@@ -30,3 +30,9 @@ Link : [PSM Celada - Sonic-Lok](https://psmcelada.it/en/products/sonic-lok/)
 
 ![image](https://user-images.githubusercontent.com/53296021/156372399-cf5bb67d-887a-46a5-8fc0-8cf37b502771.png)
 
+|     Thread    |     A     |     D      |     P      |     Hole     -0.0/+0.1    |     Min thk wall    |     IIT-Code    |     Alias                    |
+|---------------|-----------|------------|------------|---------------------------|---------------------|-----------------|------------------------------|
+|     M1.6      |     3     |     2.5    |     2.1    |     2.15                  |     0.8             |     14686       |     MINI-TECH_MTEC-B-M1_6    |
+ 
+material : Brass <br>
+Link : [PSM Celada - Mini-Tech](https://psmcelada.it/en/products/mini-tech/)                   
