@@ -15,7 +15,7 @@ Welcome to the cad-libraries wiki!
 Favorite hexagon nuts <br>
 Favorite washer <br>
 Favorite set-screws <br>
-Favorite insert for plastic <br>
+[[Favorite insert for plastic]] <br>
 
 # Lists
 [[ECAD - Plug-connectors combination]]
