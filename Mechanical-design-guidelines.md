@@ -709,6 +709,8 @@ Robot assembly coding shall be performed according to the robot assembly variant
 
 # External Collaborations
 
-While working with external collaborators, especially with surface-based 3D models like covers, receive the following files from external designers:
-- Surface-based 3D models defining the maximum volume (i.e. the internal skin) of the robot parts. The internal designers shall then design solid covers based on these surfaces as required.  
-- `OPTIONAL`: Solid 3D models that define the desired results for reference.  
+When working with external collaborators, especially with surface-based 3D models like covers, we prefer to receive the following files from external designers:
+- Surface-based 3D models defining the maximum volume (i.e. the internal skin) of the robot covers.  
+- `OPTIONAL`: Solid 3D models that define the desired results (only for reference).  
+
+The IIT internal designers shall then design solid covers based on the provided surfaces.  
