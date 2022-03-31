@@ -562,7 +562,7 @@ It is more clear by seeing a practical example:
 - From this sub-assembly, the skin can be modelled by copying the appropriate surfaces from the cover components. Once copied the geometry is, its update can be set to the `No Dependency` state.
 
 <p align="center">
-<img height="420" src="(https://user-images.githubusercontent.com/15085666/159466557-5a5fd99b-a4c6-411b-b3be-759327bb6eae.png">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/159466557-5a5fd99b-a4c6-411b-b3be-759327bb6eae.png">
 </p>
 
 <p align="center">
