@@ -8,6 +8,7 @@
     + [Custom parts and assemblies coding](#custom-parts-and-assemblies-coding)
       - [Commons coding (`IC`)](#commons-coding---ic--)
       - [Gadgets coding (`IG`)](#gadgets-coding---ig--)
+      - [Tools coding (`IT`)](#tools-coding---it--)
       - [Assembly identifier (`BBB`)](#assembly-identifier---bbb--)
       - [Model type identifier (`CC`)](#model-type-identifier---cc--)
       - [Optional string coding (`EEE`)](#optional-string-coding---eee--)
@@ -45,8 +46,9 @@
     + [New assembly code vs. advancing the assembly revision number](#new-assembly-code-vs-advancing-the-assembly-revision-number)
     + [Special cases revision management](#special-cases-revision-management)
     + [Component without drawings' revision management](#component-without-drawings--revision-management)
+- [Skin patches generation procedure](#skin-patches-generation-procedure)
 - [Production documentation](#production-documentation)
-    + [Sharing documentation with external suppliers and IIT mechanical workshop](#sharing-documentation-with-external-suppliers-and-IIT-mechanical-workshop)
+    + [Sharing documentation with external suppliers and IIT mechanical workshop](#sharing-documentation-with-external-suppliers-and-iit-mechanical-workshop)
 - [Drawing conventions](#drawing-conventions)
     + [Drawings templates](#drawings-templates)
     + [Part drawings](#part-drawings)
@@ -83,15 +85,15 @@ Any spacing within the producer code `BBB` shall be replaced by a `-` (hyphen). 
 Example: `M 2.5` should be `M-2_5`.
 
 #### Technical standards
-For standard commercial components and fasteners we use the `ISO` standard, when not available we use the `DIN` standard.
+For standard commercial components and fasteners we use the `ISO standard, when not available we use the `DIN` standard.
 
 ### Components with long codes
 It is possible that the commercial code of the component to be codified is longer than the available part code characters (limited to 34 in Creo Parametric).
 In this case, there are two options:
-- The last four characters of the part code are replaced by with `_VCC`, where CC is a two-digit number indicating a specific variant of a given product.
+- The last four characters of the part code are replaced by `_VCC`, where CC is a two-digit number indicating a specific variant of a given product.
   - example: `faulhaber_2224u024sr_22ekv_v01`
 - We use a short name for the manufacturer.
-  - List of shorted manufacturer:
+  - List of shorted manufacturers:
     - Harmonic Drive -> `H-DRIVE`
 
 Further information regarding the product code shall be integrated into the part description, and/or within the ERP/PLM software being used for the production of components.
@@ -129,7 +131,7 @@ Some parts and assemblies are optional add-ons for the robot and, as such, are n
 These are custom parts and assemblies that help mount and dismount robot components, test or debug solutions as a setup, prepare or mechanically transform other parts. They are not typically part of the robot assembly and should not be accounted for in the BOM. See also the notes on tool in the sections [`Assembly identifier`](https://github.com/icub-tech-iit/cad-libraries/wiki/Mechanical-design-guidelines#assembly-identifier-bbb) and [`Part description`](https://github.com/icub-tech-iit/cad-libraries/wiki/Mechanical-design-guidelines#part-description).
 
 #### Assembly identifier (`BBB`)
-The active codes and assemblies are listed in the main assemblies list page. Whenever a new project or setup is issued the code shall be added to the projects/setups list.  
+The active codes and assemblies are listed on the main assemblies list page. Whenever a new project or setup is issued the code shall be added to the projects/setups list.  
 In the case of the tools (`IT`), this is the tool family - see `README.md` in the proper tool folder for further info.
 
 #### Model type identifier (`CC`)
@@ -168,7 +170,7 @@ The standard parts contain views, mass properties settings, and default paramete
 
 Sheet metal components need a start part on their own because they require a metal carpentry technological process, that is completely different from CNC and 3D printed components processes (material removal or additive printing techniques).
 
-The complete list of parameters of the start parts is listed in the following table (some start part have less parameters).
+The complete list of parameters of the start parts is listed in the following table (some start parts have fewer parameters).
 
 |Symbolic constant|Default value|Type|Comments|
 |--- |--- |--- |--- |
@@ -216,7 +218,7 @@ Prescriptions are as follows:
 In the case of tools (`IT`) this structure shall be used, instead:  
 > `tool_tag`, `tool_target`, `additional notes`
 - `tool_tag` can assume the values `tool cust` or `tool comm`, depending on the target object being custom or commercial.
-- `tool_target` is the main object for which the tool is tailored. It is the drawing alias, in case of `tool cust`. It is the manufacturer (shortened) + P/N, in case of `tool comm`.
+- `tool_target` is the main object for which the tool is tailored. It is the drawing alias, in the case of `tool cust`. It is the manufacturer (shortened) + P/N, in case of `tool comm`.
 - `additional notes` are left free to the user to better define the tool. It is recommended to keep them brief.
 
 Here is an example:  
@@ -256,16 +258,16 @@ Permissible deviations in mm for ranges in nominal lengths for tolerance class d
 |>300 up to 1000|0.3|0.6|1.2|
 |>1000 up to 3000|0.4|0.8|1.6|
 
-**Note**: these values shall be written in UPPER case.
+**Note**: these values shall be written in the UPPER case.
 
 ### Standard part for commercial components
 
 The commercial components must be imported (or designed) using the dedicated start part [start_part_commercial.prt](https://github.com/icub-tech-iit/cad-libraries/blob/master/config/standard_files/start_part_commercial.prt.1).
-In this part we must fill the parameters `DESIGNED`, `DRAWN`, `DESCRIPTION` and `TIPO`. Refer to the section `Standard parts` for a description.
+In this part, we must fill the parameters `DESIGNED`, `DRAWN`, `DESCRIPTION` and `TIPO`. Refer to the section `Standard parts` for a description.
 
 #### Mass properties of commercial parts
 
-For commercial parts the mass properties are defined adopting the following procedure:
+For commercial parts the mass properties are defined by adopting the following procedure:
 - take the mass from the datasheet
 - compute the volume of the Creo part
 - calculate an `average density` as mass/volume
@@ -283,7 +285,7 @@ For commercial parts the mass properties are defined adopting the following proc
 
 ![image](https://user-images.githubusercontent.com/8970230/128323250-af6b15df-70f8-4e71-8806-d00cf3058779.png)
 
-- **NOTE: it is forbidden to assign any material to the part, unless the precise material code is defined in the component datasheet**.
+- **NOTE: it is forbidden to assign any material to the part unless the precise material code is defined in the component datasheet**.
 
 ## Standard assembly
 
@@ -407,7 +409,7 @@ The reworking operations shall be inserted at the assembly level, while the base
 
 #### Simultaneous minor modification of a reworked component and custom parts
 
-The example below is particularly tricky and shown for reference.
+The example below is particularly tricky and is shown for reference.
 
 |**Code**|**Cat.**|**Production phase behaviour**|
 |--- |--- |--- |
@@ -429,7 +431,7 @@ The reworking operations shall be documented at the assembly level, while the ba
 ### Sheet-metal assembly with commercial inserts (e.g. PEM)
 
 The drawings of the sheet metal assembly are to be sent directly to the supplier.  
-Any commercial insert shall be purchased and added by the supplier. These shall have `FAST` category but shall be ignored.  
+Any commercial insert shall be purchased and added by the supplier. These shall have the `FAST` category but shall be ignored.  
 All the internal parts shall have the `COSM` category in order to have them ignored.
 The `REV`parameter of the `COSM` part and of the `SHTM` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. cosmetic part modification) leads to an increase in the revision of both of them.
 
@@ -484,8 +486,8 @@ Modified motors shall not be represented with family table variants as this caus
 
 # Materials
 For materials we use the following standards:
-- For steel we use the `AISI` standard.
-- For aluminum we use the `ANSI/AA` standard and the `ISO2107` for the temper designations.
+- For steel, we use the `AISI` standard.
+- For aluminium, we use the `ANSI/AA` standard and the `ISO2107` for the temper designations.
 
 # Revision management
 
@@ -496,7 +498,7 @@ The revision index sequence will therefore be something like A1, A2, A3, ..., A9
 
 ### New part code vs. advancing the part revision number
 
-Every part modification needs to be tracked, therefore when a part needs to be changed it will either change revision or code. It is impossible to formulate a general rule to decide when to recode a part or when to revise it. Therefore the heuristic described hereinafter shall be used. Most parts are produced by CNC milling machines that are specifically programmed to construct parts. If the part change can is minor (e.g. addition of a hole, change of a non-functional dimension) and that the part program can be recycled the part shall be given a new revision. If the part is revised the newest revision shall be backwards compatible with previous revisions. If on the other hand, the changes are more substantial the part shall be given a new code.
+Every part modification needs to be tracked, therefore when a part needs to be changed it will either change revision or code. It is impossible to formulate a general rule to decide when to recode a part or when to revise it. Therefore the heuristic described hereinafter shall be used. Most parts are produced by CNC milling machines that are specifically programmed to construct parts. If the part change can is minor (e.g. addition of a hole, change of a non-functional dimension) and the part program can be recycled the part shall be given a new revision. If the part is revised the newest revision shall be backwards compatible with previous revisions. If on the other hand, the changes are more substantial the part shall be given a new code.
 
 ### New assembly code vs. advancing the assembly revision number
 
@@ -514,7 +516,7 @@ There are some special cases that require a different revision management logic.
 * Plastic assemblies with helicoils and/or reworking actions
 * Cover assemblies with helicoils and/or reworking actions.
 
-Briefly, all the special "assemblies" containing a `COSM` part. In these specific cases, `REV` parameter of the `COSM` part and of the `SHTM`/`PLAS`/`COVR` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. part modification) leads to an increase in the revision of **both of them**.
+Briefly, all the special "assemblies" contain a `COSM` part. In these specific cases, `REV` parameter of the `COSM` part and of the `SHTM`/`PLAS`/`COVR` assembly must be the same, every modification both at the assembly level (E.G. PEM replacement) or at the part level (E.G. part modification) leads to an increase in the revision of **both of them**.
 
 ### Component without drawings' revision management
 
@@ -532,6 +534,72 @@ In this case, is really useful to add an embossed text related to the `REV` para
 </p>
 
 This practice is really convenient and must be applied to `COVR`/`PLAS` components with an associated drawing too, embossing the text over the `COSM` part, because it has the same `REV` parameter of the `COVR`/`PLAS` assembly as previously established.
+
+# Skin patches generation procedure
+
+- The skin patches are components of the TEX (textile) category representing the dielectric compressible and the conductive layers of the robot. They are obviously different for each robot model, in this case, the procedure is referred to as **iCub 2.9**. They are included in the CAD in such a way to have consistency both with the BOM and with the real dimensions, weight and shape of the robot, but they are not meant to be used to create the production flatten quilt: the manufacturer shall design the patches by himself.
+- They are modelled by inheriting the geometry from the plastic cover shells, and subsequently placing them inside the assemblies following the same logic as any other part.
+- The name convention follows the same standard as any other part.
+
+It is more clear by seeing a practical example:
+
+- The textile skin patch for the left forearm is generated from the cover assembly of the left forearm, where at the moment we have an assembly that contains the two plastic covers shells and is "free-floating".
+
+<p align="center">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/158838641-8ffaaa87-514a-4cb9-8fab-480ef1a966c8.png">
+</p>
+
+- The component `RC_IIT_031_P_005` is the left forearm skin patch: it is generated in assembly and is placed inside the assembly using the “default” constraint.
+
+<p align="center">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/159462259-a48bb465-87f8-44c6-8421-aeb3d67c958e.png">
+</p>
+
+<p align="center">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/161021649-b2d058ca-6529-4be6-b3a6-ead45a7826c1.png">
+</p>
+
+- From this sub-assembly, the skin can be modelled by copying the appropriate surfaces from the cover components. Once copied the geometry is, its update can be set to the `No Dependency` state.
+
+<p align="center">
+<img height="420" src="(https://user-images.githubusercontent.com/15085666/159466557-5a5fd99b-a4c6-411b-b3be-759327bb6eae.png">
+</p>
+
+<p align="center">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/158838932-a56b4ab9-c6f8-469c-8866-911cc26d672a.png">
+</p>
+
+- The copied surface can now be thickened to the desired value, 3 mm in this case.
+
+<p align="center">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/158839370-6cc2532a-1111-4a8a-a5fe-6688a82d970a.png">
+</p>
+
+<p align="center">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/159466720-8d971292-9ae2-479c-bef0-fb46ec6fa822.png">
+</p>
+
+- The material must be assigned to the part to inherit the mass properties, the default one is `generic_textile_material`.
+
+<p align="center">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/159464956-33ea0403-ec62-4900-b6d7-347a307f793d.png">
+</p>
+
+This is the final result:
+
+<p align="center">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/159466123-1d84198c-88a2-4ce1-94c3-223fda6e62b4.png">
+</p>
+
+- Every set of skin patches has its colour variants, but they are not managed at a CAD level. They are directly managed by the production department, via WinGST management software.
+
+<p align="center">
+<img height="420" src="https://user-images.githubusercontent.com/15085666/159472481-d924294e-f0d0-4a54-8b42-31448112bcfe.png">
+</p>
+
+- The detailed documentation has to be produced by the suppliers after IIT will have sent them the STEP files of the covers where the skin patch will be installed.
+
+
 
 # Production documentation
 
@@ -619,7 +687,7 @@ Most of the parameters (with the exception of `TREATMENT`, `UNDIM. ROUNDS`, `UND
 
 ### Revision tables
 
-In the case of part revision, it is mandatory to update drawings and to add a revision table.  
+In the case of part revision, it is mandatory to update drawings and add a revision table.  
 The revision table is stored in the `./public/config/tables/` folder.  
 The new revision table shall be positioned in the upper part of A4 drawings and in the upper-right corner of drawings in other formats.  
 The required parameters are the following (always of the string type).
@@ -692,9 +760,9 @@ It is recommended to:
 ### Drawing conventions for mirrored parts
 
 In cases where the mirrored parts are sent for production along with the original parts, a separate drawing file for the mirrored part is not strictly necessary.
-However, it is important to specify that the production of the mirror-symmetric part should be followed referring to the drawing of the original part by:
+However, it is important to specify that the production of the mirror-symmetric part should be followed by referring to the drawing of the original part by:
 - creating a text note in the drawing file of the original part (see figure below for example)
-- adding a note in the production documentation (`BOMforMWS.xlsx` or other related documents)  
+- adding a note in the product documentation (`BOMforMWS.xlsx` or other related documents)  
 
 The designer shall prepare separate drawings for mirrored parts only for cases when deemed useful by the designer.
 
@@ -710,7 +778,7 @@ Robot assembly coding shall be performed according to the robot assembly variant
 # External Collaborations
 
 When working with external collaborators, especially with surface-based 3D models like covers, we prefer to receive the following files from external designers:
-- Surface-based 3D models defining the maximum volume (i.e. the internal skin) of the robot covers.  
+- Surface-based 3D models define the maximum volume (i.e. the internal skin) of the robot covers.  
 - `OPTIONAL`: Solid 3D models that define the desired results (only for reference).  
 
 The IIT internal designers shall then design solid covers based on the provided surfaces.  
