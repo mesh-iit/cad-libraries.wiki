@@ -6,9 +6,7 @@
       - [Technical standards](#technical-standards)
     + [Components with long codes](#components-with-long-codes)
     + [Custom parts and assemblies coding](#custom-parts-and-assemblies-coding)
-      - [Commons coding (`IC`)](#commons-coding-ic)
-      - [Gadgets coding (`IG`)](#gadgets-coding-ig)
-      - [Tools coding (`IT`)](#tools-coding-it)
+      - [Project identifier](#project-identifier-aaa)
       - [Assembly identifier (`BBB`)](#assembly-identifier-bbb)
       - [Model type identifier (`CC`)](#model-type-identifier-cc)
       - [Optional string coding (`EEE`)](#optional-string-coding-eee)
@@ -111,23 +109,20 @@ where:
 * `DDD` is an incremental part or assembly group identification number
 * `EEE` is an optional string that is used to help identify main assemblies (see below).
 
-Some currently used project codes (`AAA` part of the code) are:
-
+#### Project identifier (`AAA`)  
+Some currently used project codes are:
 * `ICUB3`
 * `CER`
-* `IC`
-* `IG`
-* `IT`
+* `ECUB`
 
-#### Commons coding (`IC`)
+Furthermore specific identifiers are used for the following special cases:
+* `IC` - Commons coding  
 The commons coding shall be employed in the cases in which parts can be used on multiple projects (e.g. force-torque sensors, some electronic assemblies, and the iCub heads).
 In these cases, the component is common to multiple projects hence shall be codified with the commons coding style.
 The commons coding prefix is IC.
-
-#### Gadgets coding (`IG`)
+* `IG` - Gadgets coding  
 Some parts and assemblies are optional add-ons for the robot and, as such, are not placed inside the full-featured robot assembly. These components are referred to as "gadgets" and are coded with the IG prefix.
-
-#### Tools coding (`IT`)
+* `IT` - Tools coding  
 These are custom parts and assemblies that help mount and dismount robot components, test or debug solutions as a setup, prepare or mechanically transform other parts. They are not typically part of the robot assembly and should not be accounted for in the BOM.
 
 #### Assembly identifier (`BBB`)
