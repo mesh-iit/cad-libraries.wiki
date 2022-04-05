@@ -45,6 +45,7 @@
     + [Special cases revision management](#special-cases-revision-management)
     + [Component without drawings' revision management](#component-without-drawings--revision-management)
 - [Skin patches generation procedure](#skin-patches-generation-procedure)
+- [Tools creation procedure]()
 - [Production documentation](#production-documentation)
     + [Sharing documentation with external suppliers and IIT mechanical workshop](#sharing-documentation-with-external-suppliers-and-iit-mechanical-workshop)
 - [Drawing conventions](#drawing-conventions)
