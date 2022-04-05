@@ -8,7 +8,7 @@
     + [Custom parts and assemblies coding](#custom-parts-and-assemblies-coding)
       - [Commons coding (`IC`)](#commons-coding---ic--)
       - [Gadgets coding (`IG`)](#gadgets-coding---ig--)
-      - [Tools coding (`IT`)](#tools-coding---it--)
+      - [Tools coding (`IT`)](#tools-coding-it)
       - [Assembly identifier (`BBB`)](#assembly-identifier---bbb--)
       - [Model type identifier (`CC`)](#model-type-identifier---cc--)
       - [Optional string coding (`EEE`)](#optional-string-coding---eee--)
