@@ -585,7 +585,35 @@ This is the final result:
 
 - The detailed documentation has to be produced by the suppliers after IIT will have sent them the STEP files of the covers where the skin patch will be installed.
 
+# Tools creation procedure
+`IT IS STRICTLY FORBIDDEN TO ASSEMBLE THE TOOLS IN THE ASSEMBLY WHERE ARE USED`
 
+In order to create a tool follow this procedure.
+1. Before creating a tool, check if the assembly identified (i.e. `BBB`) belongs to one of the families defined in the tool folder [README](https://github.com/icub-tech-iit/cad-mechanics/blob/master/projects/tools/README.md).
+ - If you need to create a new family, first send a message on the Teams `Silo Mechanics` channel.
+2. Create the tool as a standard part.
+1. Fill the part parameters as usual, paying particular attention to the following points.
+- The description follows this structure:  
+> `tool_tag`, `tool_target`, `additional notes`
+- `tool_tag` can assume the values `tool cust` or `tool comm`, depending on the target object being custom or commercial.
+- `tool_target` is the main object for which the tool is tailored. It is the drawing alias, in the case of `tool cust`. It is the manufacturer (shortened) + P/N, in case of `tool comm`.
+- `additional notes` are left free to the user to better define the tool. It is recommended to keep them brief.
+
+Here is an example:  
+_tool comm, SKF 618/4, outer ring interf._
+
+- The tool category (i.e. TIPO) follows the standard rules (CUST, PLAS, etc).
+
+4. Check the material and mass properties of the tool.
+1. Add a reference to the tool in the assembly where it is used, following the `Assembling Notes` guidelines.
+1. Prepare the tool production documentation.
+1. Add a label to the tool.
+	- For 3D printed tools it is mandatory to add the Alias on the part itself (and revision).
+	- For other parts a printed label is sufficient.
+1. Add the tool to WINGST.
+
+NOTES:
+- For tools composed by more than one part it is mandatory to create an assembly that contains all the components. In this case, the assembly Alias becomes the tool tag to be added in the assembly where the tool is used.
 
 # Production documentation
 
