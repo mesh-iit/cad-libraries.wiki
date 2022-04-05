@@ -610,6 +610,7 @@ _tool comm, SKF 618/4, outer ring interf._
 1. Add a label to the tool.
 	- For 3D printed tools it is mandatory to add the Alias on the part itself (and revision).
 	- For other parts a printed label is sufficient.
+1. Save the tool in the dedicated [tools folder](https://github.com/icub-tech-iit/cad-mechanics/tree/master/projects/tools).
 1. Add the tool to WINGST.
 
 NOTES:
