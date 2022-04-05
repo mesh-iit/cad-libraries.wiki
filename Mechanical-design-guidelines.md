@@ -128,11 +128,10 @@ The commons coding prefix is IC.
 Some parts and assemblies are optional add-ons for the robot and, as such, are not placed inside the full-featured robot assembly. These components are referred to as "gadgets" and are coded with the IG prefix.
 
 #### Tools coding (`IT`)
-These are custom parts and assemblies that help mount and dismount robot components, test or debug solutions as a setup, prepare or mechanically transform other parts. They are not typically part of the robot assembly and should not be accounted for in the BOM. See also the notes on tool in the sections [`Assembly identifier`](https://github.com/icub-tech-iit/cad-libraries/wiki/Mechanical-design-guidelines#assembly-identifier-bbb) and [`Part description`](https://github.com/icub-tech-iit/cad-libraries/wiki/Mechanical-design-guidelines#part-description).
+These are custom parts and assemblies that help mount and dismount robot components, test or debug solutions as a setup, prepare or mechanically transform other parts. They are not typically part of the robot assembly and should not be accounted for in the BOM.
 
 #### Assembly identifier (`BBB`)
 The active codes and assemblies are listed on the main assemblies list page. Whenever a new project or setup is issued the code shall be added to the projects/setups list.  
-In the case of the tools (`IT`), this is the tool family - see `README.md` in the proper tool folder for further info.
 
 #### Model type identifier (`CC`)
 Currently used type identifiers (`CC` part of the code) are:
@@ -214,15 +213,6 @@ Prescriptions are as follows:
 > d. When one drawing supersedes another, the new drawing, when practical, has the same title.  
 > e. Parentheses are not used to enclose any portion of the drawing title.  
 > [...]</cite>
-
-In the case of tools (`IT`) this structure shall be used, instead:  
-> `tool_tag`, `tool_target`, `additional notes`
-- `tool_tag` can assume the values `tool cust` or `tool comm`, depending on the target object being custom or commercial.
-- `tool_target` is the main object for which the tool is tailored. It is the drawing alias, in the case of `tool cust`. It is the manufacturer (shortened) + P/N, in case of `tool comm`.
-- `additional notes` are left free to the user to better define the tool. It is recommended to keep them brief.
-
-Here is an example:  
-_tool comm, SKF 618/4, outer ring interf._
 
 ### Tolerance classes
 
