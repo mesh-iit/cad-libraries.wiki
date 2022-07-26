@@ -45,6 +45,7 @@
     + [Special cases revision management](#special-cases-revision-management)
     + [Component without drawings' revision management](#component-without-drawings--revision-management)
 - [Skin patches generation procedure](#skin-patches-generation-procedure)
+- [Annotation feature creation procedure](#annotation-feature-creation-procedure)
 - [Tools creation procedure](#tools-creation-procedure)
 - [Production documentation](#production-documentation)
     + [Sharing documentation with external suppliers and IIT mechanical workshop](#sharing-documentation-with-external-suppliers-and-iit-mechanical-workshop)
@@ -585,8 +586,48 @@ This is the final result:
 
 - The detailed documentation has to be produced by the suppliers after IIT will have sent them the STEP files of the covers where the skin patch will be installed.
 
+# Annotation feature creation procedure
+Annotation features are a useful way to add text information to an assembly while having it as an element of the Model Tree. Some examples of prescriptions that can be given with these features: _use thread locker, use IT_xxx_P_yyy tool to assemble, glue with &lt;insert-glue-name-here&gt;_, etc.
+
+In order to create an annotation feature:
+1. Check that all the automatically generated annotations for threads are **hidden**. Those hinder all the other useful information when annotations are displayed. If not hidden, follow these brief steps; toggle `Annotation Display` on.
+
+   <p align="center">
+   <img height="350" src="./pictures/thread-annotations.png">
+   </p>
+
+   Switch the selection filter to `Annotation`, enclose all the annotations in a selection rectangle. right clic, `Hide`.
+
+   <p align="center">
+   <img height="350" src="./pictures/hide-annotations.png">
+   </p>
+   
+   Remember to `Save Status` afterwards.
+
+1. Choose a plane to be used for annotations under the tab `Annotate`. Use the `Annotation Plane Manager` to edit, create or delete annotation planes. Use the command `Active Annotation Plane` to orient the view for the best placement of the next note.
+
+<p align="center">
+<img  src="./pictures/annotate-tab.png">
+</p>
+
+1. Use the command `Annotation Feature` (tab `Annotate`), then select the type of note that will be hosted inside the annotation feature. Most of the times, you will want to use a standard leader note.
+
+<p align="center">
+<img src="./pictures/standard-leader-note.png">
+</p>
+
+1. Insert your text.
+<p align="center">
+<img height="350" src="./pictures/note-example.png">
+</p>
+
+> **Notes:**
+> -  Since annotation features are elements of the Model Tree, they must be placed according to the assembly sequence.  
+> -  It is recommended to rename each feature with a meaningful label, e.g. *USE_THREAD_LOCKER_1*.
+> -  Each annotation feature can potentially host multiple notes, however it is advisable to use just one note per annotation feature for most cases.
+
 # Tools creation procedure
-`IT IS STRICTLY FORBIDDEN TO ASSEMBLE THE TOOLS IN THE ASSEMBLY WHERE ARE USED`
+`IT IS STRICTLY FORBIDDEN TO ASSEMBLE THE TOOLS IN THE ASSEMBLY WHERE ARE USED.`
 
 In order to create a tool follow this procedure.
 1. Before creating a tool, check if the assembly identified (i.e. `BBB`) belongs to one of the families defined in the tool folder [README](https://github.com/icub-tech-iit/cad-mechanics/blob/master/projects/tools/README.md).
