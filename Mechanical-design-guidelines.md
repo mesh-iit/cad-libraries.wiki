@@ -606,20 +606,21 @@ In order to create an annotation feature:
 
 1. Choose a plane to be used for annotations under the tab `Annotate`. Use the `Annotation Plane Manager` to edit, create or delete annotation planes. Use the command `Active Annotation Plane` to orient the view for the best placement of the next note.
 
-<p align="center">
-<img  src="./pictures/annotate-tab.png">
-</p>
+    <p align="center">
+    <img  src="./pictures/annotate-tab.png">
+    </p>
 
 1. Use the command `Annotation Feature` (tab `Annotate`), then select the type of note that will be hosted inside the annotation feature. Most of the times, you will want to use a standard leader note.
 
-<p align="center">
-<img src="./pictures/standard-leader-note.png">
-</p>
+    <p align="center">
+    <img src="./pictures/standard-leader-note.png">
+    </p>
 
 1. Insert your text.
-<p align="center">
-<img height="350" src="./pictures/note-example.png">
-</p>
+
+    <p align="center">
+    <img height="350" src="./pictures/note-example.png">
+    </p>
 
 > **Notes:**
 > -  Since annotation features are elements of the Model Tree, they must be placed according to the assembly sequence.  
