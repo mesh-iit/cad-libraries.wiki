@@ -604,7 +604,7 @@ In order to create an annotation feature:
    
    Remember to `Save Status` afterwards.
 
-1. Choose a plane to be used for annotations under the tab `Annotate`. Use the `Annotation Plane Manager` to edit, create or delete annotation planes. Use the command `Active Annotation Plane` to orient the view for the best placement of the next note.
+1. Choose a plane to be used for the next annotation under the tab `Annotate`. Use the `Annotation Plane Manager` to edit, create or delete annotation planes. Use the command `Active Annotation Plane` to orient the view according to the current annotation plane.
 
     <p align="center">
     <img  src="./pictures/annotate-tab.png">
