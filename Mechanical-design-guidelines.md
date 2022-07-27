@@ -616,7 +616,7 @@ In order to create an annotation feature:
     <img src="./pictures/standard-leader-note.png">
     </p>
 
-1. Insert your text.
+1. Insert your text. Begin the sentence with a verb in imperative form, if possible.
 
     <p align="center">
     <img height="350" src="./pictures/note-example.png">
