@@ -85,7 +85,7 @@ Any spacing within the producer code `BBB` shall be replaced by a `-` (hyphen). 
 Example: `M 2.5` should be `M-2_5`.
 
 #### Technical standards
-For standard commercial components and fasteners we use the `ISO standard, when not available we use the `DIN` standard.
+For standard commercial components and fasteners we use the `ISO` standard, when not available we use the `DIN` standard.
 
 ### Components with long codes
 It is possible that the commercial code of the component to be codified is longer than the available part code characters (limited to 34 in Creo Parametric).
