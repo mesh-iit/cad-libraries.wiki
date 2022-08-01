@@ -54,6 +54,7 @@
     + [Part drawings](#part-drawings)
     + [Revision tables](#revision-tables)
     + [Sheet metal components drawing conventions](#sheet-metal-components-drawing-conventions)
+    + [Drawing conventions for reworked components](#drawing-conventions-for-reworked-components)
     + [Drawing conventions for mirrored parts](#drawing-conventions-for-mirrored-parts)
 - [Robot assembly coding](#robot-assembly-coding)
 - [External Collaborations](#external-collaborations)
@@ -813,6 +814,11 @@ It is recommended to:
 </p>
 
 **Fig. 5**
+
+### Drawing conventions for reworked components
+It is mandatory to add a general note in the drawing which declares the _manufacturer_ and the _part number_ the custom piece is reworked from.
+For example:
+> - Rework from commercial bar: SIT, HTD BAR14-3M/AL
 
 ### Drawing conventions for mirrored parts
 
