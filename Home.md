@@ -14,7 +14,8 @@ Welcome to the cad-libraries wiki!
 
 ### Electronic board design
 [[Mechatronic design cheat sheet]] <br>
-[[ECAD Naming convention]]
+[[ECAD Naming convention]] <br>
+[[PCA design in Creo]] <br>
 
 # Favorite commercial parts for design
 [Favorite screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Favorite-Screws)  <br>
