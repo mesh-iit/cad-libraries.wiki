@@ -13,7 +13,8 @@ Welcome to the cad-libraries wiki!
 [[PTC Creo Guidelines]]
 
 ### Electronic board design
-see [Mechatronics](https://github.com/icub-tech-iit/mechatronics/wiki)
+work in progress , for now see [Mechatronics](https://github.com/icub-tech-iit/mechatronics/wiki)
+[[ECAD Naming convention]]
 
 # Favorite commercial parts for design
 [Favorite screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Favorite-Screws)  <br>
