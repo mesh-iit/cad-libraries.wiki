@@ -20,6 +20,7 @@ Welcome to the cad-libraries wiki!
 [[Where save the ECAD models and idx files]] <br>
 [[ECAD‑MCAD collaboration]] <br>
 [[Final ECAD part to assembly]] <br>
+[[Create a ECAD component in CREO]] <br>
 
 # Favorite commercial parts for design
 [Favorite screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Favorite-Screws)  <br>
