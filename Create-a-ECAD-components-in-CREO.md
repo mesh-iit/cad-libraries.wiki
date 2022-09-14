@@ -29,7 +29,7 @@ As an example:
 
 ![comp01](https://user-images.githubusercontent.com/53296021/190193674-1d07cf8f-f20c-4c32-84d0-7f278df1bf7e.png)
 
-1. Make sure the ***origin*** of the component matches the one chosen by the electronic team. _Example:_
+3. Make sure the ***origin*** of the component matches the one chosen by the electronic team. _Example:_
 
 ![comp02](https://user-images.githubusercontent.com/53296021/190193784-5bd5d95b-9719-4f32-bbc1-ecbb31087184.png)
 
@@ -41,40 +41,40 @@ As an example:
 
 ![comp03](https://user-images.githubusercontent.com/53296021/190193878-ad96e617-1cf7-4e8b-b1ef-1b111dda6fe8.png)
 
-1. Select the correct plane to start modeling. The base of the component must be the `xy-plane`:
+4. Select the correct plane to start modeling. The base of the component must be the `xy-plane`:
 
 ![comp04](https://user-images.githubusercontent.com/53296021/190193976-564d76fc-3659-44d3-bb49-b42c26e7ca61.png)
 
 ![comp05](https://user-images.githubusercontent.com/53296021/190193989-40ba919c-3ed0-4bb9-84c8-04a2252b5e96.png)
     
-1. Search for the footprint drawing in the component datasheet.  
+5. Search for the footprint drawing in the component datasheet.  
 
 ![comp06](https://user-images.githubusercontent.com/53296021/190194079-aeadf3a9-cae6-457d-a3ce-0bc4895e9a76.png)
 
-1. Create a sketch to define the component footprint.
+6. Create a sketch to define the component footprint.
 Pay attention to compare the origin of the electrical component with the coordinate system of your model during the sketch of the footprint.  
 
 ![comp07](https://user-images.githubusercontent.com/53296021/190194154-1b2173e5-1b0f-409b-ae9d-8a3531ffaa75.png)
 
-1. Import the model from the internet or draw it from scratch. See the section _Model your part or download the 3D model_ below.
+7. Import the model from the internet or draw it from scratch. See the section _Model your part or download the 3D model_ below.
 
     >**TIP:** it is a good practice to create a middle plane to ease the assembling of the mate plug connector, unless one of the starting planes is already in the middle of the component.
 
 ![comp08](https://user-images.githubusercontent.com/53296021/190194229-316398ee-5d6d-4d9e-9a41-72062cdb9fd6.png)
 
-1. Check that the component units are correct.
+8. Check that the component units are correct.
 
 ![comp09](https://user-images.githubusercontent.com/53296021/190195137-70fedb9f-ef8e-4ec2-a47b-40ceb6d8f055.png)
 
-1. Color the `pin 1` in red.
+9. Color the `pin 1` in red.
 
 ![comp10](https://user-images.githubusercontent.com/53296021/190195074-6ad5609c-2327-4126-9eb3-c6c45212c988.png)
 
-1. Fill in the following parameters:
+10. Fill in the following parameters:
     - `TIPO` = ELTR.
     - `DESCRIPTION` =  same as Wingst.
     - Set `ELTR_COMP_MAT` as the material for the model. The `MATERIAL` parameter will be updated automatically.
-1. Save the model in the right subfolder of [cad‑libraries/libraries/electronics](https://github.com/icub-tech-iit/cad-libraries/tree/master/libraries/electronics).
+11. Save the model in the right subfolder of [cad‑libraries/libraries/electronics](https://github.com/icub-tech-iit/cad-libraries/tree/master/libraries/electronics).
 
 ## Mandatory coordinate system for plug components
 When generating a plug component, it is mandatory to add a coordinate system called `MATE_CONN` with proper origin and orientation in both the plug component itself and its respective PCA connector. This will simplify the placement using Creo constraints.
