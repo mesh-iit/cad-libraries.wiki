@@ -23,6 +23,9 @@ Welcome to the cad-libraries wiki!
 [[Create a ECAD component in CREO]] <br>
 
 ### Tips and tricks
+[[How to search a component in Wingst]] <br>
+[ ECAD parts in PADS ,how are created from elect. team](https://github.com/icub-tech-iit/electronics-legacy/wiki/How-to-create-a-new-PART)
+
 
 
 # Favorite commercial parts for design
