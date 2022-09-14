@@ -103,3 +103,4 @@ rename the features of the copy with plug_"filename"
 Create a layer called "PLUG," add the plug surfaces and keep them hidden as defaults.
 
 ![copygeom8](https://user-images.githubusercontent.com/53296021/190202013-032865ca-39a8-4d7e-99b5-d38ec58eb14c.JPG)
+![image](https://user-images.githubusercontent.com/53296021/190202896-ec0cb749-4ad0-432d-ad0f-85dede464315.png)
