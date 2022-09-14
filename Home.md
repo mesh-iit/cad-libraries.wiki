@@ -3,14 +3,15 @@ Welcome to the cad-libraries wiki!
 # Guidelines
 
 ### General
-[[Clone the repository]]  
-[[Configure PTC Creo with cad-libraries]] 
+[[Clone the repository]] <br>  
+[[Configure PTC Creo with cad-libraries]] <br>
+[[Download PTC tools]] <br>
 
 ### Mechanical Design 
-[[Mechanical Design Guidelines]]  
-[[Using the scripts]]  
-[[Prepare PTC Creo Mechanism for URDF]]  
-[[PTC Creo Guidelines]]
+[[Mechanical Design Guidelines]] <br> 
+[[Using the scripts]] <br> 
+[[Prepare PTC Creo Mechanism for URDF]] <br> 
+[[PTC Creo Guidelines]] <br>
 
 ### Electronic board design
 [[Mechatronic design cheat sheet]] <br>
