@@ -78,14 +78,28 @@ Pay attention to compare the origin of the electrical component with the coordin
 
 ## Mandatory coordinate system for plug components
 When generating a plug component, it is mandatory to add a coordinate system called `MATE_CONN` with proper origin and orientation in both the plug component itself and its respective PCA connector. This will simplify the placement using Creo constraints.
-<p align="center">
-  <img  src=    "./img/smd-component.png"
-        title= "smd-component.png"
-        width=  "625">
-</p>
 
-<p align="center">
-  <img  src=    "./img/plug-component.png"
-        title= "plug-component.png"
-        width=  "625">
-</p>
+![comp-15](https://user-images.githubusercontent.com/53296021/190198942-1743f1f3-1801-44b5-92e0-560eaccaa82a.png)
+![comp16](https://user-images.githubusercontent.com/53296021/190198954-6c30afa1-1376-4bf1-9c78-e84883124ea0.png)
+
+With regard to the "on board" component, it is good practice to include a cosmetic of the plug component footprint as follows:
+
+Create a copy geometry inside the components of the corrispettive plug component:
+
+![copygeom2](https://user-images.githubusercontent.com/53296021/190201137-0ba37c25-cc23-4405-bfa7-a056be5ee9f1.JPG)
+
+Use the sys MATE_CONN to fix the geometry
+
+![copygeom3](https://user-images.githubusercontent.com/53296021/190201255-873d049b-6b32-4688-bcef-d2c8ac5fb863.JPG)
+
+Copy all surfaces of the plug ( you can select a surface and keeping pressed SHIFT select an an adjacent surface, use CTRL to add other surfaces)
+
+![copygeom4](https://user-images.githubusercontent.com/53296021/190201660-78b7a344-c4b9-4d67-bb34-6be919502105.JPG)
+
+rename the features of the copy with plug_"filename"
+
+![copygeom6](https://user-images.githubusercontent.com/53296021/190201848-ccc13379-9ad5-4539-8f90-5b977a078c99.JPG)
+
+Create a layer called "PLUG," add the plug surfaces and keep them hidden as defaults.
+
+![copygeom8](https://user-images.githubusercontent.com/53296021/190202013-032865ca-39a8-4d7e-99b5-d38ec58eb14c.JPG)
