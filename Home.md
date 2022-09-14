@@ -22,6 +22,9 @@ Welcome to the cad-libraries wiki!
 [[Final ECAD part to assembly]] <br>
 [[Create a ECAD component in CREO]] <br>
 
+### Tips and tricks
+
+
 # Favorite commercial parts for design
 [Favorite screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Favorite-Screws)  <br>
 [Favorite Hexalobular screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Hexalobular-screws-(Torx)) - 
