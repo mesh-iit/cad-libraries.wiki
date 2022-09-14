@@ -6,7 +6,7 @@ The following details should be available before starting the design of a new li
 - The datasheet with the [footprint](https://en.wikipedia.org/wiki/Footprint_(electronics)) of the component (usually this datasheet can be found in [Wingst](http://wingst.icub.iit.local/magazzino.php)).
 - The 3D model or the datasheet with the dimensions of the component.
 - The position of the origin of the component in the electronics library counterpart.
-- How to use search a component in Wingst (see: [How to search a component in Wingst](https://github.com/icub-tech-iit/mechatronics/wiki/How-to-search-a-component-in-Wingst)).
+- How to use search a component in Wingst (see: [How to search a component in Wingst](https://github.com/icub-tech-iit/cad-libraries/wiki/How-to-search-a-component-in-Wingst)).
 
 The file name must be decided in accordance with the electronic team.
 
