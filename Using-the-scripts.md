@@ -19,7 +19,7 @@ First of all, it's necessary to enable the execution of PowerShell scripts on th
 The scripts are in a subfolder inside [cad-libraries](https://github.com/icub-tech-iit/cad-libraries) called `scripts`. Typically, the workflow starts from a list of required components whose production files (both .pdf and .step) are requested. Inside the folder there is a .txt file called `input_codes.txt`.
 
 
-![image info](./pictures/89540118-ec098a00-d7fc-11ea-8fa6-ffa048512428.png)
+![image](https://user-images.githubusercontent.com/79802725/190155792-cf236da3-7eff-4af1-b6f4-5879ebc1d085.png)
 
 This file must be compiled, writing the names of the required files, excluding the extension.
 
@@ -56,7 +56,8 @@ In this case, the subfolder has been created the 6th of August 2020, at 16:22 an
 1. Open Creo and click on "Play Trail File" button
 1. Locate `auto_trail.txt` inside the aforementioned subfolder
 
-![image info](./pictures/89546074-6f7aa980-d804-11ea-8ba0-d3d9f8bf8154.png)
+![Foto1](https://user-images.githubusercontent.com/79802725/190155844-25046b07-ad73-43b1-b800-d9970bffc59a.png)
+
 
 3. The trail file will run and inside the aforementioned subfolder will generate required .step and .pdf files.
 
