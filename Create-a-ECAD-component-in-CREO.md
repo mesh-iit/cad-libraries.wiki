@@ -56,7 +56,7 @@ Pay attention to compare the origin of the electrical component with the coordin
 
 ![comp07](https://user-images.githubusercontent.com/53296021/190194154-1b2173e5-1b0f-409b-ae9d-8a3531ffaa75.png)
 
-7. Import the model from the internet or draw it from scratch. See the section _Model your part or download the 3D model_ below.
+7. Import the model from the internet ( see [HERE](https://github.com/icub-tech-iit/cad-libraries/wiki/Download-ECAD-part-and-use-it) for more details ) or draw it from scratch. See the section _Model your part or download the 3D model_ below.
 
     >**TIP:** it is a good practice to create a middle plane to ease the assembling of the mate plug connector, unless one of the starting planes is already in the middle of the component.
 
