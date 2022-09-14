@@ -1,12 +1,19 @@
 Welcome to the cad-libraries wiki!
 
 # Guidelines
+
+### General
 [[Clone the repository]]  
-[[Configure PTC Creo with cad-libraries]]  
+[[Configure PTC Creo with cad-libraries]] 
+
+### Mechanical Design 
 [[Mechanical Design Guidelines]]  
 [[Using the scripts]]  
 [[Prepare PTC Creo Mechanism for URDF]]  
 [[PTC Creo Guidelines]]
+
+### Electronic board design
+see [Mechatronics](https://github.com/icub-tech-iit/mechatronics/wiki)
 
 # Favorite commercial parts for design
 [Favorite screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Favorite-Screws)  <br>
