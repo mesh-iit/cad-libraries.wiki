@@ -13,6 +13,7 @@ Welcome to the cad-libraries wiki!
 [[PTC Creo Guidelines]]
 
 ### Electronic board design
+[[Mechatronic design cheat sheet]]
 [[ECAD Naming convention]]
 
 # Favorite commercial parts for design
