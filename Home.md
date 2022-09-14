@@ -3,7 +3,7 @@ Welcome to the cad-libraries wiki!
 # Guidelines
 
 ### General
-[[Clone the repository]] <br>  
+[[Clone the repository]] <br>
 [[Configure PTC Creo with cad-libraries]] <br>
 [[Download PTC tools]] <br>
 
