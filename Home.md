@@ -16,6 +16,7 @@ Welcome to the cad-libraries wiki!
 [[Mechatronic design cheat sheet]] <br>
 [[ECAD Naming convention]] <br>
 [[PCA design in Creo]] <br>
+[[Where save the ECAD models and idx files]] <br>
 
 # Favorite commercial parts for design
 [Favorite screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Favorite-Screws)  <br>
