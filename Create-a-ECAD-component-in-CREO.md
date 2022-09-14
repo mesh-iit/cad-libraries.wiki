@@ -76,6 +76,14 @@ Pay attention to compare the origin of the electrical component with the coordin
     - Set `ELTR_COMP_MAT` as the material for the model. The `MATERIAL` parameter will be updated automatically.
 11. Save the model in the right subfolder of [cad‑libraries/libraries/electronics](https://github.com/icub-tech-iit/cad-libraries/tree/master/libraries/electronics).
 
+## ATTENTION!!!
+TO create resistor or capacitor read the follow page:
+
+[How to create capacitors and resistor using a family table](https://github.com/icub-tech-iit/cad-libraries/wiki/How-to-create-capacitors-and-electrical-resistors)
+
+
+
+
 ## Mandatory coordinate system for plug components
 When generating a plug component, it is mandatory to add a coordinate system called `MATE_CONN` with proper origin and orientation in both the plug component itself and its respective PCA connector. This will simplify the placement using Creo constraints.
 
