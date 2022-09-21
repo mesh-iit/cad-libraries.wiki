@@ -29,7 +29,7 @@ If the assembly contains **at least one part** that has `Assigned` mass properti
           title=  "new-material.png"
           width=  "">
     </p>
-1. Fill in the required info. _Name_, _Description_, _Density_, _Poisson's Ratio_, _Young's Modulus_ are **mandatory** fields. The `Name` must respect _{a naming convention TBD}_, it must contain only alphanumeric characters, hyphens or underscores (like standard Creo files). Please **use lower case letters only** to help with alphabetic sorting. The `Description` must be filled in with a link to the material database or commercial datasheet which the other parameters have been copied from. [MatWeb](https://www.matweb.com/) is a recommended material database, in case you need one. Please **check the unit of measurement** of the numeric fields. Once ready, click `Save to Library`.
+1. Fill in the required info. _Name_, _Description_, _Density_, _Poisson's Ratio_, _Young's Modulus_ are **mandatory** fields. The `Name` must respect _{a naming convention TBD}_, it must contain only alphanumeric characters, hyphens or underscores (like standard Creo files). Please **use lower case letters only** to help with alphabetic sorting. The `Description` must be filled in with a link to the material database or commercial datasheet which the other parameters have been copied from. [MatWeb](https://www.matweb.com/) is a recommended material database, in case you need one. Please **check the unit of measurement** of the numeric fields. Optionally, the Appearance section can be adjusted to give a realistic color and texture to the material. Once ready, click `Save to Library`.
     <p align="center">
     <img  src=    "./pictures/material-definition.png"
           title=  "material-definition.png"
