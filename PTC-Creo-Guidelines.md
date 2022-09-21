@@ -49,7 +49,7 @@ Click `Add file`, `Upload files`.
           title=  "propose-pr.png"
           width=  "">
     </p>
-1. In the pull request, choose a reviewer. Any @icub-tech-iit/silo-mech member will do.
+1. In the pull request, choose a reviewer. Any @icub-tech-iit/silo-mech member will do. Also, please check that the pull request is targeting the master branch of the official `cad-libraries` repo (aka the upstream repo).
 1. If you are the reviewer, check that the mandatory fields are filled in and have realistic values - order of magnitude.
 1. Merge or close pull request depending on the discussion with the reviewer.
 
