@@ -2,6 +2,7 @@
 - [Assigned vs Computed mass properties](#assigned-vs-computed-mass-properties)
 - [Borrow a Creo license for offline usage](#borrow-a-creo-license-for-offline-usage)
 - [Create a new material for shared library](#create-a-new-material-for-shared-library)
+- [Save file with Commercial license](#save-file-with-commercial-license)
 
 # Assigned vs Computed mass properties
 In Creo generally you can check the mass properties of an assembly or a part using the function `Analysis > Mass Properties`.
