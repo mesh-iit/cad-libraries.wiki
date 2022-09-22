@@ -36,7 +36,7 @@ If the assembly contains **at least one part** that has `Assigned` mass properti
           width=  "">
     </p>
 1. Choose an easy-to-reach local path to temporarily store your material file. Desktop recommended. Please keep the name you decided during the Material Definition phase.
-1. In GitHub, go to your own fork of `cad-libraries`, then navigate `/config/materials`. (If you never forked `cad-libraries` before, this is a good chance to do so!)
+1. In GitHub, go to your own fork of `cad-libraries`, then navigate `/config/materials`. (If you never forked `cad‑libraries` before, this is a good chance to do so!)
 Click `Add file`, `Upload files`.
     <p align="center">
     <img  src=    "./pictures/upload-files.png"
