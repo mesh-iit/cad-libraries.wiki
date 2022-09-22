@@ -844,4 +844,4 @@ When working with external collaborators, especially with surface-based 3D model
 - Surface-based 3D models define the maximum volume (i.e. the internal skin) of the robot covers.  
 - `OPTIONAL`: Solid 3D models that define the desired results (only for reference).  
 
-The IIT internal designers shall then design solid covers based on the provided surfaces.  
+The IIT internal designers shall then design solid covers based on the provided surfaces. The surfaces can be imported in the parts using an import feature. The import feature in this case must be unique and must be the first feature of the model tree.
