@@ -1,3 +1,28 @@
+# Table Of Contents
+- [Introduction](#introduction)
+  * [Main steps and tools](#main-steps-and-tools)
+  * [Assumptions regarding the base CAD model](#assumptions-regarding-the-base-cad-model)
+  * [Differences between sub-assemblies and link geometries](#differences-between-sub-assemblies-and-link-geometries)
+- [Preliminary concepts](#preliminary-concepts)
+  * [Simplified Representations](#simplified-representations)
+  * [Additional datums](#additional-datums)
+    + [Modular approach](#modular-approach)
+    + [Sensors frames (SF)](#sensors-frames--sf-)
+- [Procedure](#procedure)
+  * [Preliminary Operations](#preliminary-operations)
+  * [Define the Simplified Representations](#define-the-simplified-representations)
+    + [Add datums](#add-datums)
+    + [Add Sensor Frames](#add-sensor-frames)
+  * [Generate the ShrinkWrap](#generate-the-shrinkwrap)
+  * [Create the Creo  Mechanism model](#create-the-creo--mechanism-model)
+  * [Check the mass properties of the final assembly](#check-the-mass-properties-of-the-final-assembly)
+- [From CREO Mechanism to URDF](#from-creo-mechanism-to-urdf)
+  * [Generate the XML](#generate-the-xml)
+    + [Dependencies](#dependencies)
+    + [Steps to follow to Generate the xml file](#steps-to-follow-to-generate-the-xml-file)
+  * [Decrease the size of the meshes](#decrease-the-size-of-the-meshes)
+  * [Generate the URDF](#generate-the-urdf)
+
 # Introduction
 The CAD model of a robot is too complex to directly obtain a URDF from it and is divided into sub-assemblies following the assemblies logic and sequence, so does not respect the division into "links". It's necessary to obtain a model that is:
 
@@ -10,7 +35,7 @@ The CAD model of a robot is too complex to directly obtain a URDF from it and is
 The main workflow to obtain a URDF file starting from a CAD model is as follows:
 `CAD (Creo) → SimMechanics (MathWorks) → URDF`
 
-Hereafter a quick overview of the process main concepts, with reference links to the official documentation:
+Hereafter is a quick overview of the process's main concepts, with reference links to the official documentation:
 
 - [datums and frames](http://support.ptc.com/help/creo/creo_pma/usascii/index.html#page/detail%2FAbout_Using_Reference_Datums.html%23)
 - [simplified representations](http://support.ptc.com/help/creo/creo_pma/usascii/index.html#page/assembly/asm/asm_two_sub/About_Creating_Simplified_Representations.html)
@@ -23,7 +48,7 @@ Hereafter a quick overview of the process main concepts, with reference links to
 The workflow described in this page is based on several assumptions regarding the source CAD model that is used to generate the simulation model. The main one is that the robot subassembly tree reflects the assembly structure. This, in turn, often results in sub-assemblies that comprise parts of different links.
 
 ## Differences between sub-assemblies and link geometries
-A Creo assembly is not assembled with "mechanism" constraints because it would be too complex to manage and would require too much hardware resources. Moreover, the CAD model has to respect the robot's sub-assemblies mounting sequence and logic, and this implies that the subdivision in sub-assemblies does not correspond to the subdivision in link geometries.
+A Creo assembly is not assembled with "mechanism" constraints because it would be too complex to manage and would require too many hardware resources. Moreover, the CAD model has to respect the robot's sub-assemblies mounting sequence and logic, and this implies that the subdivision in sub-assemblies does not correspond to the subdivision in link geometries.
 
 # Preliminary concepts
 In the following sections, we define the guidelines to generate a Mechanism model compliant with the iCub Tech Facility standards.
@@ -35,9 +60,9 @@ The first part of the process consists of generating link geometries. This is do
 
 To do this, the Creo Parametric feature of simplified representations is employed. In particular, every link will be represented by a corresponding simplified representation.
 
-In selecting components, pay attention to not forget any part belonging to the link. As detailed in the following procedure, a best practice is to **include all the assemblies** containing at least one link part, and subsequently **exclude all the parts** not belonging to the link.
+In selecting components, pay attention to not forgetting any part belonging to the link. As detailed in the following procedure, a best practice is to **include all the assemblies** containing at least one link part, and subsequently **exclude all the parts** not belonging to the link.
 
-There are some components whose corresponding parts contain a joint within. As for example, the bearings and the harmonic drives.
+There are some components whose corresponding parts contain a joint within. For example, the bearings and the harmonic drives.
 ![image info](./pictures/77440664-d9ac2800-6de8-11ea-8779-9cf96196d9fd.JPG)
 
 
@@ -73,49 +98,49 @@ N.B.
 link frames could be created at the "local top-level" (i.e. upper body, right arm, legs....)
 
 ### Modular approach
-Since there are anatomical parts that can belong to different robots ( e.g. the head) we can consider them as a stand-alone robot.  For example, lets consider the head:
+Since there are anatomical parts that can belong to different robots ( e.g. the head) we can consider them a stand-alone robot.  For example, let's consider the head:
 * Has its own `root_link` from which it starts its own model tree
 * Simp rep for head's sub-links are in the head assembly (not in the whole robot assembly)
 * Both the parts contain a frame named `parentlink_childlink_interface_csys` (e.g. CHEST_NECK_INTERFACE_CSYS)
 * They will be mounted in the mechanism with a frame-frame `User defined` - `Fully constrained` joint
 
 ### Sensors frames (SF)
-Concerning the frames used to define the sensors position and orientation we can have:
+Concerning the frames used to define the sensor's position and orientation we can have:
    - The measurement frame of the accelerometers.
    - The measurement frame of the gyroscopes.
    - The measurement frame of the IMUs.
    - The measurement frame of the 6-axis Force Torque sensors.
-   - The measurement frame of the center of the skin triangles.
+   - The measurement frame of the centre of the skin triangles.
 
-These SF must be created at the _sensor lowest possible level_ to avoid duplicated names. This is fundamental because when we'll generate the SimMechanics model Creo needs to know which frame to export. The _sensor lowest possible level_ is defined as follows:
-> it is the lowest possible level that allows avoiding to have duplicated values.
+These SF must be created at the _sensor's lowest possible level_ to avoid duplicated names. This is fundamental because when we'll generate the SimMechanics model Creo needs to know which frame to export. The _sensor's lowest possible level_ is defined as follows:
+> it is the lowest possible level that allows for avoiding to have duplicated values.
 
 Eventually, it is really important to define a proper nomenclature for the SF, in order to easily retrieve them during the Shrinkwrap generation step (see below in the "How To Generate a Shrinkwrap" section).
 
 # Procedure
-Let's see from an operative point of view all necessary steps to create the Creo Mechanism model and to generate the SimMechanics model.
+Let's see from an operative point of view all the necessary steps to create the Creo Mechanism model and to generate the SimMechanics model.
 
 ## Preliminary Operations
 Before proceeding, it is necessary to perform some preliminary operations:
 
 1. Check the robot mass, verify the correctness of density and material parameters of all the sub-components and possibly main sub-assemblies;
-1. Prepare a document that describes link and joints naming. As an example, these are the standards already defined for the iCub robot in [iCub_Model_naming_conventions](http://wiki.icub.org/wiki/ICub_Model_naming_conventions).
+1. Prepare a document that describes link and joint naming. As an example, these are the standards already defined for the iCub robot in [iCub_Model_naming_conventions](http://wiki.icub.org/wiki/ICub_Model_naming_conventions).
 1. Identify all the links that contain six-axis force-torque sensors. These links shall be split at the sensor measurement frame in two parts and shall be assembled in the Creo Mechanism model using a fixed joint. As an example, the following picture shows the location of the sensor measurement frame and the resulting link division.
 ![image info](./pictures/79969936-78807e80-8492-11ea-9da5-b8aaa9f1591e.jpg)
 4. Prepare a document that describes the name and location of all the additional sensors.
 
 ## Define the Simplified Representations
-1. Open the **top-level assembly** and create a new simplified representation (Simp Rep) to group parts.  Name the simplified representation as: `SIM` _ `robot name` _ `name of the link that it represents`.
+1. Open the **top-level assembly** and create a new simplified representation (Simp Rep) to group parts.  Name the simplified representation as: `SIM` _ `robot name` _ `name of the link that it represents.
 
 ![image info](./pictures/79769880-f62a7a00-832c-11ea-91b8-c09e7c3ec0ff.JPG)
 
-2. Set the main assembly in "master rep" state, to ensure not to forget any of the parts.
+2. Set the main assembly in the "master rep" state, to ensure not to forget any of the parts.
 
 ![image info](./pictures/79768968-cd55b500-832b-11ea-9584-3883e05289cf.JPG)
 
-3. In the `Model Graphics` window set as "visible" all components in the "active" state.
+3. In the `Model Graphics` window set as "visible" all components are in the "active" state.
 4. Select all the components that belong to the link, and exclude all the parts that do not belong to the link.
-Pay attention to include all the parts, including screws!
+Pay attention to including all the parts, including screws!
 
 
 ### Add datums
