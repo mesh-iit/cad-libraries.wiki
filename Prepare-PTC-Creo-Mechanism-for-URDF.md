@@ -132,7 +132,7 @@ Before proceeding, it is necessary to perform some preliminary operations:
 ## Define the Simplified Representations
 1. Open the **top-level assembly** and create a new simplified representation (Simp Rep) to group parts.  Name the simplified representation as: `SIM` _ `robot name` _ `name of the link that it represents.
 
-![image info](./pictures/79769880-f62a7a00-832c-11ea-91b8-c09e7c3ec0ff.JPG)
+![image](https://user-images.githubusercontent.com/15085666/204835392-067d7147-5037-452f-9a87-310f20b2a7cf.png)
 
 2. Set the main assembly in the "master rep" state, to ensure not to forget any of the parts.
 
