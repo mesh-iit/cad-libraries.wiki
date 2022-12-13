@@ -174,7 +174,7 @@ Here below the steps that are necessary to complete the task:
 1. Select the **references** (e.g. axis, planes, ...) (see [the rules](https://github.com/dic-iit/element_ironcub-design/wiki/ShrinkWrap-&-Creo-Mechanism-Rules) in the joints that have been decided and defined in the aforementioned passages with the "Include Datum References" > "Select Datum" option to assemble the robot mechanism afterwards.
 1. Give it the same name as the SimpRep
 
-![image info](./pictures/77480275-ad60cd80-6e21-11ea-9a43-643b4153130c.jpg)
+![image](https://user-images.githubusercontent.com/15085666/207462731-29c84043-324d-44dd-b739-9bf0085a44ad.png)
 
 8. To include the correct datum references is really useful the "find" tool, after having properly named frames and references as previously described.
 Hereafter we can see an example
@@ -200,11 +200,11 @@ We want to include in the shrinkwrap the frames of the MTB boards.
 12. Select the **accuracy** (suggested value is fine).
 12. Save it in `cad-mechanics\projects\simulation_model`
 13. For each link in the link list, we have to repeat the aforementioned procedure.
-14. Avoid using mirror geometry but double-check that symmetric assemblies (left forearm and right forearm as for example) have same masses and inertial values!
+14. Avoid using mirror geometry but double-check that symmetric assemblies (left forearm and right forearm for example) have the same masses and inertial values!
 
 ## Create the Creo  Mechanism model
 Create a new simulation mechanism and assemble the robot using the shrunk parts. Pay attention to assembling it as the original one.
-* root link has to be the first part in the assembly.
+* root link has to be the first part of the assembly.
 * link should be assembled using the datums we created (axis, transition plane, reference plane).
 * joints have to be set in zero position.
 * FT sensors have to be considered as joints, the FT sensor as a whole belongs to one of the links and is connected to the other with a frame-frame `User defined` - `Fully constrained` joint.
