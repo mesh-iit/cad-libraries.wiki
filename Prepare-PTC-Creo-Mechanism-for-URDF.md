@@ -12,7 +12,8 @@
   * [Preliminary Operations](#preliminary-operations)
   * [Define the Simplified Representations](#define-the-simplified-representations)
     + [Add datums](#add-datums)
-    + [Add Sensor Frames](#add-sensor-frames)
+    + [Add sensor frames](#add-sensor-frames)
+	+ [Add skin frames](#add-skin-frames)
   * [Generate the ShrinkWrap](#generate-the-shrinkwrap)
   * [Create the Creo  Mechanism model](#create-the-creo--mechanism-model)
   * [Check the mass properties of the final assembly](#check-the-mass-properties-of-the-final-assembly)
@@ -148,7 +149,7 @@ Pay attention to including all the parts, including screws!
 1. Open the proper simplified representation to add datums. Remember, they are related to **joints**.
 1. Add datums we created [here](https://github.com/icub-tech-iit/cad-mechanics-public/wiki/Creo-mechanism-to-URDF#additional-datums) related to the parent joint, child(ren) joint(s) and the link frame
 
-### Add Sensor Frames
+### Add sensor frames
 1. Open the main assembly.
 1. Open the proper simplified representation to add frames. Remember, they are related to **links**.
 1. Add frames with the proper nomenclature by adding a prefix related to the frame.
@@ -163,6 +164,32 @@ Possible `sensor name`s:
 - `SKIN` - skin triangle centre. In this case, each coordinate frame shall be oriented with the z-axis normal to the skin surface (pointing outward) and x oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
 
 ![image info](./pictures/79837617-05074000-83b2-11ea-86fa-44320997dad6.JPG)
+
+### Add skin frames [WIP]
+
+The following details the procedure to generate a model representing the skin topology.
+
+#### Skin triangles
+The skin is a distributed pressure sensor composed by a flexible PCB covered by a soft tissue. On the robot the skin is organized in patches, which represent a collection of PCB triangles physically and electrically connected. Each triangle is equipped with a controller, positioned in the triangle centre, and 12 tactile sensors, called taxels.
+The goal of this procedure is to obtain the position of the taxels with respect to the coordinate frame of the skin-covered link.
+The process consists of two phases. During the first phase the position of the triangle centres is extracted from the CAD model and written in a URDF file.
+In the second phase the knowledge of the centres position is exploited to compute the position of each taxel.
+
+**Include triangle centres in the URDF**
+The easiest way to represent the position of the triangle centres is by using a coordinate frame. Considering that the URDF robot description format doesn't allow to define multiple frames within a single link, the centre of each PCB triangle is represented in the URDF model as a dummy link fixed to the skin-covered link.
+For this purpose in the CAD model of the robot it is necessary to add one coordinate frame for each skin triangle centre.
+The following convention shall be used when defining the coordinate frames:
+- Each coordinate frame shall be labelled accordingly to the following standard:
+ - SCSYS _ L/R (if side dependent) _ BODY PART (e.g. torso, upperarm, forearm) _ SKIN _ "triangle number" (ask to electronic department);
+- Each coordinate frame shall be oriented with the `Z` axis normal to the skin surface (pointing outward) and `X` oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
+- The best level in the assembly tree to add the coordinate frame is the lowest (i.e. most nested) assembly.
+
+**Compute the taxels position**
+By fitting the 2D patch geometry (with taxel position information with respect to triangle centre) with the position of the triangle centres expressed in 3D it is possible to compute the position of each taxel with respect to the limb.
+This computation is performed by the script https://github.com/robotology-playground/icub-model-generator/blob/master/simmechanics/scripts/generate_taxels_3d_positions.py .
+
+#### Skin taxels
+TBD
 
 ## Generate the ShrinkWrap
 Here below the steps that are necessary to complete the task:
