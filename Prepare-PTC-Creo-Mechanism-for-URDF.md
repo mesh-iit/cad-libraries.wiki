@@ -161,7 +161,7 @@ Possible `sensor name`s:
 - `DEPTH` - depth sensor
 - `RGB` - classical RGB camera
 - `ACC` - accelerometer
-- `SKIN` - skin triangle centre. In this case, each coordinate frame shall be oriented with the z-axis normal to the skin surface (pointing outward) and x oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
+- `SKIN` - skin, see the dedicated section
 
 ![image info](./pictures/79837617-05074000-83b2-11ea-86fa-44320997dad6.JPG)
 
