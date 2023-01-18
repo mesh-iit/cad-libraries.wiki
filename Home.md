@@ -28,7 +28,7 @@ Welcome to the cad-libraries wiki!
 
 
 
-# Favorite commercial parts for design
+# common commercial parts used from iCub Tech
 [Favorite screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Favorite-Screws)  <br>
 [Favorite Hexalobular screws](https://github.com/icub-tech-iit/cad-libraries/wiki/Hexalobular-screws-(Torx)) - 
 [( Exalobular screws dimensions )](https://github.com/icub-tech-iit/cad-libraries/wiki/Hexalobular-screws-dimensions) <br>
@@ -39,7 +39,7 @@ Favorite set-screws <br>
 
 # Materials and finishing/treatments
 [common materials used from iCub Tech] <br>
-[treatment list](https://github.com/icub-tech-iit/cad-libraries/wiki/Treatments-list) <br>
+[common treatment used from iCub Tech](https://github.com/icub-tech-iit/cad-libraries/wiki/Treatments-list) <br>
 
 # Lists
 [[ECAD - Plug-connectors combination]]
