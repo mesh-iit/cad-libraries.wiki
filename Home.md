@@ -39,7 +39,7 @@ Favorite set-screws <br>
 
 # Materials and finishing/treatments
 [common materials used from iCub Tech] <br>
-[treatment list]
+[treatment list](https://github.com/icub-tech-iit/cad-libraries/wiki/Treatments-list) <br>
 
 # Lists
 [[ECAD - Plug-connectors combination]]
