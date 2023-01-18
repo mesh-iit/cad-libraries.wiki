@@ -37,5 +37,9 @@ Favorite washer <br>
 Favorite set-screws <br>
 [[Favorite insert for plastic]] <br>
 
+# Materials and finishing/treatments
+[common materials used from iCub Tech]
+[treatment list]
+
 # Lists
 [[ECAD - Plug-connectors combination]]
