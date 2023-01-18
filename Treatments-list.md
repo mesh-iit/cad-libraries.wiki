@@ -1,4 +1,4 @@
-PRELIMINARY -------- Work in progress
+PRELIMINARY -------- Work in progress (see [issue related](https://github.com/icub-tech-iit/cad-mechanics/issues/200#zh-event-108282797) )
 
 # Treatment
 
