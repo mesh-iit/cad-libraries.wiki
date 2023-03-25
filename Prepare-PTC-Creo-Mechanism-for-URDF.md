@@ -1,4 +1,7 @@
+
+
 # Table Of Contents
+- [Warning](#warning)
 - [Introduction](#introduction)
   * [Main steps and tools](#main-steps-and-tools)
   * [Assumptions regarding the base CAD model](#assumptions-regarding-the-base-cad-model)
@@ -23,6 +26,10 @@
     + [Steps to follow to Generate the xml file](#steps-to-follow-to-generate-the-xml-file)
   * [Decrease the size of the meshes](#decrease-the-size-of-the-meshes)
   * [Generate the URDF](#generate-the-urdf)
+
+# Warning
+
+**Warning: the following procedure works only with MATLAB <= R2017b and Creo <= 8.**
 
 # Introduction
 The CAD model of a robot is too complex to directly obtain a URDF from it and is divided into sub-assemblies following the assemblies logic and sequence, so does not respect the division into "links". It's necessary to obtain a model that is:
