@@ -1,6 +1,3 @@
-# Libraries rules - commercial
-
-Here all commercial parts
 
 # Family tables details
 
