@@ -36,6 +36,7 @@ Favorite hexagon nuts <br>
 Favorite washer <br>
 Favorite set-screws <br>
 [[Favorite insert for plastic]] <br>
+[[Bearings]] <br>
 
 # Materials and finishing/treatments
 [common materials used from iCub Tech] <br>
