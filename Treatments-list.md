@@ -31,3 +31,9 @@ Anodizing to produce a coating where high wear resistance or microhardness is it
 Is a very hard, high-performance type of anodizing used in the military
 see following doc. for details: 
 [MIL-A-8625F.pdf](https://github.com/icub-tech-iit/cad-libraries/files/10447888/MIL-A-8625F.pdf)
+
+### Colours
+
+![image](https://user-images.githubusercontent.com/53296021/230034547-96f4b7a5-fe5a-4273-9330-e77a660ab873.png)
+
+
