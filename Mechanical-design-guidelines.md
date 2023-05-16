@@ -423,7 +423,7 @@ Mechanical cables, tendons, related sheats and the like are elements better deal
 <img src="./pictures/rework-flex.png">
 </p>
 
-1. A bulk item representing the starting commercial item. Usually, this part can be found in `cad-libraries`, if not read _NOTE 1_. You are given the possibility to input the needed length when using `Assemble` and then with `Edit Definition`. Keep an eye on the corresponding measure of unit in WinGST, very often it is _meters_. This item shall appear in the BOM of the reworked component.
+1. A bulk item representing the starting commercial item. Usually, this part can be found in `cad-libraries`; if not, read _NOTE 1_. You are given the possibility to input the needed length when using `Assemble` and then with `Edit Definition`. Keep an eye on the corresponding measure of unit in WinGST, very often it is _meters_. This item shall appear in the BOM of the reworked component.
 2. An embedded part, which serves for graphical purpose and weight. Embedded parts have no corresponding file since they are saved along with the assembly itself. Assembled by Default, you can name it as you like. This part shall **not** appear in the BOM of the reworked component, just be aware to leave the corresponding box unticked when generating the list.
 
 <p align="center">
