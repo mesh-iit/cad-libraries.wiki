@@ -32,6 +32,7 @@
       - [Reworked commercial component](#reworked-commercial-component)
       - [Simultaneous minor modification of a reworked component and custom parts](#simultaneous-minor-modification-of-a-reworked-component-and-custom-parts)
       - [Modification of a cast part](#modification-of-a-cast-part)
+      - [Length-based flexible elements](#length-based-flexible-elements)
     + [Sheet-metal assembly with commercial inserts (e.g. PEM)](#sheet-metal-assembly-with-commercial-inserts--eg-pem-)
     + [Sheet-metal assembly with custom inserts](#sheet-metal-assembly-with-custom-inserts)
     + [Cover with helicoils and threaded holes](#cover-with-helicoils-and-threaded-holes)
@@ -414,6 +415,27 @@ The reworking operations shall be documented at the assembly level, while the ba
 |--- |--- |--- |
 |`RC_IIT_022_R_005` (assembly)|`REWK`|Send drawings to the supplier|
 |> `RC_IIT_022_P_005` (freeform part)|`PLAS`|Have the custom component manufactured|
+
+#### Length-based flexible elements
+Mechanical cables, tendons, related sheats and the like are elements better dealt with as reworked components. Usually, the rework operation consists in cutting a piece of a standard commercial item like a wire coil, for example. This cut is easily quantified by a length value. For this reason, this type of rework shall contain two elements:
+
+<p align="center">
+<img src="./pictures/rework-flex.png">
+</p>
+
+1. A bulk item representing the starting commercial item. Usually, this part can be found in `cad-libraries`, if not read _NOTE 1_. You are given the possibility to input the needed length when using `Assemble` and then with `Edit Definition`. Keep an eye on the corresponding measure of unit in WinGST, very often it is _meters_. This item shall appear in the BOM of the reworked component.
+2. An embedded part, which serves for graphical purpose and weight. Embedded parts have no corresponding file since they are saved along with the assembly itself. Assembled by Default, you can name it as you like. This part shall **not** appear in the BOM of the reworked component, just be aware to leave the corresponding box unticked when generating the list.
+
+<p align="center">
+<img height="420" src="./pictures/embedded-comp-bom.png">
+</p>
+
+
+For complex geometries, it is recommended to assemble also the reworked component by default and model the embedded part with external references on the upper assembly.  
+Be aware that, despite this duality in the representation, the reworked object is one and the same.
+
+> _NOTE 1:_ If the bulk item is not available, create it following the [issue template](https://github.com/icub-tech-iit/cad-libraries/issues/new?assignees=&labels=libraries-request+-+GENERIC&projects=&template=new-generic-component.md&title=%5Bmanufacturer%5D+-+%5Bpart+number%5D+-+%5Bshort+description%5D). Be sure it matches the properties in WinGST.  
+_NOTE 2:_ Some items, like tendon sheats, are cut in length but managed as pieces in WinGST. In this case the length shall be pointed out in a drawing, see `IC_021_R_011` for reference.
 
 ### Sheet-metal assembly with commercial inserts (e.g. PEM)
 
@@ -818,6 +840,8 @@ It is recommended to:
 It is mandatory to add a general note in the drawing which declares the _manufacturer_ and the _part number_ the custom piece is reworked from.
 For example:
 > - Rework from commercial bar: SIT, HTD BAR14-3M/AL
+
+Alternatively, it is possible to use a BOM table.
 
 ### Drawing conventions for mirrored parts
 
