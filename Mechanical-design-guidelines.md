@@ -424,7 +424,7 @@ Mechanical cables, tendons, related sheaths and the like are elements better dea
 </p>
 
 1. A bulk item representing the starting commercial item. Usually, this part can be found in `cad-libraries`; if not, read _NOTE 1_. You are given the possibility to input the needed length when using `Assemble` and then with `Edit Definition`. Keep an eye on the corresponding measure of unit in WinGST, very often it is _meters_. This item shall appear in the BOM of the reworked component.
-2. An embedded part, which serves for graphical purpose and weight. Embedded parts in Creo have no corresponding file since they are saved along with the assembly itself. Assembled by Default, you can name it as you like. This part shall **not** appear in the BOM of the reworked component, just be aware to leave the corresponding box unticked when generating the list. If you need more guidance about embedded components in Creo, read _NOTE 3_.
+2. An embedded part, which serves for graphical purpose and weight. Embedded parts in Creo have no corresponding file since they are saved along with the assembly itself, more guidance on this feature in _NOTE 3_. Assembled by Default, you can name it as you like. This part shall **not** appear in the BOM of the reworked component, just be aware to leave the corresponding box unticked when generating the list.
 
 <p align="center">
 <img height="420" src="./pictures/embedded-comp-bom.png">
