@@ -417,14 +417,14 @@ The reworking operations shall be documented at the assembly level, while the ba
 |> `RC_IIT_022_P_005` (freeform part)|`PLAS`|Have the custom component manufactured|
 
 #### Length-based flexible elements
-Mechanical cables, tendons, related sheats and the like are elements better dealt with as reworked components. Usually, the rework operation consists in cutting a piece of a standard commercial item like a wire coil, for example. This cut is easily quantified by a length value. For this reason, this type of rework shall contain two elements:
+Mechanical cables, tendons, related sheaths and the like are elements better dealt with as reworked components. Usually, the rework operation consists in cutting a piece of a standard commercial item like a wire coil, for example. This cut is easily quantified by a length value. For this reason, this type of rework shall contain two elements:
 
 <p align="center">
 <img src="./pictures/rework-flex.png">
 </p>
 
-1. A bulk item representing the starting commercial item. Usually, this part can be found in `cad-libraries`; if not, read _NOTE 1_. You are given the possibility to input the needed length when using `Assemble` and then with `Edit Definition`. Keep an eye on the corresponding measure of unit in WinGST, very often it is _meters_. This item shall appear in the BOM of the reworked component.
-2. An embedded part, which serves for graphical purpose and weight. Embedded parts have no corresponding file since they are saved along with the assembly itself. Assembled by Default, you can name it as you like. This part shall **not** appear in the BOM of the reworked component, just be aware to leave the corresponding box unticked when generating the list.
+1. A bulk item representing the starting commercial item. Usually, this part can be found in `cad-libraries`; if not, read _NOTE 1_. You are given the possibility to input the needed length when using `Assemble` and then with `Edit Definition`. Keep an eye on the corresponding measure of unit in WinGST, very often it is _meters_. This item shall appear in the BOM of the reworked component.
+2. An embedded part, which serves for graphical purpose and weight. Embedded parts in Creo have no corresponding file since they are saved along with the assembly itself. Assembled by Default, you can name it as you like. This part shall **not** appear in the BOM of the reworked component, just be aware to leave the corresponding box unticked when generating the list. If you need more guidance about embedded components in Creo, read _NOTE 3_.
 
 <p align="center">
 <img height="420" src="./pictures/embedded-comp-bom.png">
@@ -435,7 +435,8 @@ For complex geometries, it is recommended to assemble also the reworked componen
 Be aware that, despite this duality in the representation, the reworked object is one and the same.
 
 > _NOTE 1:_ If the bulk item is not available, create it following the [issue template](https://github.com/icub-tech-iit/cad-libraries/issues/new?assignees=&labels=libraries-request+-+GENERIC&projects=&template=new-generic-component.md&title=%5Bmanufacturer%5D+-+%5Bpart+number%5D+-+%5Bshort+description%5D). Be sure it matches the properties in WinGST.  
-_NOTE 2:_ Some items, like tendon sheats, are cut in length but managed as pieces in WinGST. In this case the length shall be pointed out in a drawing, see `IC_021_R_011` for reference.
+_NOTE 2:_ Some items, like tendon sheaths, are cut in length but managed as pieces in WinGST. In this case the length shall be pointed out in a drawing, see `IC_021_R_011` for reference.  
+_NOTE 3:_ See Creo Help sections [Working with Embedded Components](https://support.ptc.com/help/creo/creo_pma/r9.0/usascii/index.html#page/assembly/asm/Working_with_Embedded_Components.html#) and [Creating an Embedded Component in an Assembly](https://support.ptc.com/help/creo/creo_pma/r9.0/usascii/index.html#page/assembly/asm/creating_embedded_component_in_an_assembly.html#).
 
 ### Sheet-metal assembly with commercial inserts (e.g. PEM)
 
