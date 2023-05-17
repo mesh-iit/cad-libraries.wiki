@@ -508,18 +508,18 @@ The revision index sequence will therefore be something like A1, A2, A3, ..., A9
 
 ### New part code vs. advancing the part revision number
 
-During the design process, Engineers regularly have to decide on whether a new part or change meets the Form, Fit and Functional requirements. This methodology concerns both design and BOM components. In order to determine whether to create a new part number or revise before any modification, the Engineer should consider the Form, Fit and Functional (FFF) requirements:
+During the design process, engineers regularly have to decide on whether a new part or change meets the `Form, Fit and Functional` requirements. This methodology concerns both design and BOM components. In order to determine whether to create a new part number or revise before any modification, the engineer should consider the Form, Fit and Functional (FFF) requirements:
 - Form is the shape, size, dimensions, mass or other visual parameters which uniquely characterise an item. This defines the “look” of the part or item. Sometimes weight, balance and centre of mass are considerations in ‘form.’
 - Fit is the ability of an item to physically interface with all other components. This also includes tolerances modifications.
 - Function refers to the action or actions that an object has been designed to perform.
 
 When an engineer assesses the proposed change of a component, they should consider how the change will affect the component. Based on the consideration relative to FFF, the engineer can:
 
-- Create a new component with a new Part Number: 
-  - If Form, Fit or Function is affected by the proposed change of the component then the component is not interchangeable therefore a new component should be created. This may be an evolution or derivation of an existing component but should use a new Part Number. New Part Numbers should also be assigned to higher up assemblies up to the point where interchangeability is re-established.
+- Create a new component with a new part number (ALIAS):
+  - If Form, Fit or Function is affected by the proposed change of the component then the component is not interchangeable therefore a new component should be created. This may be an evolution or derivation of an existing component but should use a new Alias. 
 
 - Revise the component: 
-  - If the proposed changes do not affect Form, Fit or Function, then it is typically sufficient to revise that component where the Part Number would not change.
+  - If the proposed changes do not affect Form, Fit or Function, then it is typically sufficient to revise that component where the Alias would not change.
   - For example a change to improve manufacturability or correcting a defect would probably warrant a revision.
   - Any new revision must be compatible with all of its previous revision.
 
