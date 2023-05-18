@@ -504,7 +504,7 @@ For materials we use the following standards:
 As for the parts and assemblies, everyone has to comply with the agreed revision management protocol.  
 Whenever a part or assembly is modified the revision index shall be incremented.  
 The revision index is an alphanumeric code composed of a capital letter (A-Z) and a natural number from 1 to 9.  
-The revision index sequence will therefore be something like A1, A2, A3, ..., A9, B1, B2, ... etc
+The revision index sequence will therefore be something like `0`, `A1`, `A2`, `A3`, ..., `A9`, `B1`, `B2`, ... etc
 
 ### New part code vs. advancing the part revision number
 
