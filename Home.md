@@ -23,7 +23,6 @@ Welcome to the cad-libraries wiki!
 
 ### Tips and tricks
 [[How to search a component in Wingst]] <br>
-[ ECAD parts in PADS ,how are created from elect. team](https://github.com/icub-tech-iit/electronics-legacy/wiki/How-to-create-a-new-PART)
 
 
 
