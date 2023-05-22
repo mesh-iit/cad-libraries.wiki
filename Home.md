@@ -5,7 +5,6 @@ Welcome to the cad-libraries wiki!
 ### General
 [[Clone the repository]] <br>
 [[Configure PTC Creo with cad-libraries]] <br>
-[[Download PTC tools]] <br>
 
 ### Mechanical Design 
 [[Mechanical Design Guidelines]] <br> 
