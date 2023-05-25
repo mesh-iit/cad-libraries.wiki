@@ -135,10 +135,12 @@ The active codes and assemblies are listed on the main assemblies list page. Whe
 Currently used type identifiers (`CC` part of the code) are:
 
 * `P` for parts
+* `m` for mirror parts (TBD)
 * `G` for sub-assemblies
 * `A` for top-level assemblies
 * `R` for reworked components (see section)
-* `SK` for skeleton models
+* `SK` for skeleton model
+
 
 #### Optional string coding (`EEE`)
 These last characters are occasionally used mainly to quickly identify the main robot sub-assemblies. They are useful but not mandatory and should be used only for really high-level functional sub-assemblies (head, lower body, upper body...).
