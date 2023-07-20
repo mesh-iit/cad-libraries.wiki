@@ -32,7 +32,7 @@ Favorite set-screws <br>
 [[Bearings]] <br>
 
 # Materials and finishing/treatments
-[common materials used from iCub Tech] <br>
+[[common materials used from iCub Tech]] <br>
 [common treatment used from iCub Tech](https://github.com/icub-tech-iit/cad-libraries/wiki/Treatments-list) <br>
 
 # Lists
