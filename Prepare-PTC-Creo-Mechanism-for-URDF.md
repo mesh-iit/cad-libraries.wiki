@@ -133,11 +133,11 @@ Before proceeding, it is necessary to perform some preliminary operations:
 
 1. Check the robot mass, verify the correctness of density and material parameters of all the sub-components and possibly main sub-assemblies;
 1. Prepare a document that describes link and joint naming. As an example, these are the standards already defined for the iCub robot in [iCub_Model_naming_conventions](http://wiki.icub.org/wiki/ICub_Model_naming_conventions).
-1. Identify all the links that contain six-axis force-torque sensors. These links shall be split at the sensor measurement frame into two parts and shall be assembled in the Creo Mechanism model using a fixed joint. As an example, the following picture shows the location of the sensor measurement frame and the resulting link division [^1].
+1. Identify all the links that contain six-axis force-torque sensors. These links shall be split at the sensor measurement frame into two parts and shall be assembled in the Creo Mechanism model using a fixed joint. As an example, the following picture shows the location of the sensor measurement frame and the resulting link division.
 ![image info](./pictures/79969936-78807e80-8492-11ea-9da5-b8aaa9f1591e.jpg)
+> NOTE: 
+> Due to a limitation of the SDF format used in the Gazebo open robotic simulation environment, the FT sensor frame origin must be centred with the origin of the child link frame of the joint to which the FT sensor is attached. This recommendation regards only the position of the FT sensor frame, but its orientation follows the rules described [here](https://icub-tech-iit.github.io/documentation/icub_kinematics/icub-forward-kinematics/icub-forward-kinematics/).
 4. Prepare a document that describes the name and location of all the additional sensors.
-
-[^1]: Due to a limitation of the SDF format used in the Gazebo open robotic simulation environment, the FT sensor frame origin must be centred with the origin of the child link frame of the joint to which the FT sensor is attached. This recommendation regards only the position of the FT sensor frame, but its orientation follows the rules described [here](https://icub-tech-iit.github.io/documentation/icub_kinematics/icub-forward-kinematics/icub-forward-kinematics/).
 
 ## Define the Simplified Representations
 1. Open the **top-level assembly** and create a new simplified representation (Simp Rep) to group parts.  Name the simplified representation as: `SIM` _ `robot name` _ `name of the link that it represents.
