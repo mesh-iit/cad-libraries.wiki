@@ -133,7 +133,7 @@ Before proceeding, it is necessary to perform some preliminary operations:
 
 1. Check the robot mass, verify the correctness of density and material parameters of all the sub-components and possibly main sub-assemblies;
 1. Prepare a document that describes link and joint naming. As an example, these are the standards already defined for the iCub robot in [iCub_Model_naming_conventions](http://wiki.icub.org/wiki/ICub_Model_naming_conventions).
-1. Identify all the links that contain six-axis force-torque sensors. These links shall be split at the sensor measurement frame into two parts and shall be assembled in the Creo Mechanism model using a fixed joint. As an example, the following picture shows the location of the sensor measurement frame and the resulting link division[^1].
+1. Identify all the links that contain six-axis force-torque sensors. These links shall be split at the sensor measurement frame into two parts and shall be assembled in the Creo Mechanism model using a fixed joint. As an example, the following picture shows the location of the sensor measurement frame and the resulting link division [^1].
 ![image info](./pictures/79969936-78807e80-8492-11ea-9da5-b8aaa9f1591e.jpg)
 4. Prepare a document that describes the name and location of all the additional sensors.
 
@@ -179,17 +179,17 @@ WIP
 The following details the procedure to generate a model representing the skin topology.
 
 #### Skin triangles  
-The skin is a distributed pressure sensor composed by a flexible PCB covered by a soft tissue. On the robot the skin is organized in patches, which represent a collection of PCB triangles physically and electrically connected. Each triangle is equipped with a controller, positioned in the triangle centre, and 12 tactile sensors, called taxels.
+The skin is a distributed pressure sensor composed of a flexible PCB covered by soft tissue. On the robot, the skin is organized in patches, which represent a collection of PCB triangles physically and electrically connected. Each triangle is equipped with a controller, positioned in the triangle centre, and 12 tactile sensors, called taxels.
 The goal of this procedure is to obtain the position of the taxels with respect to the coordinate frame of the skin-covered link.
-The process consists of two phases. During the first phase the position of the triangle centres is extracted from the CAD model and written in a URDF file.
-In the second phase the knowledge of the centres position is exploited to compute the position of each taxel.
+The process consists of two phases. During the first phase, the position of the triangle centres is extracted from the CAD model and written in a URDF file.
+In the second phase, the knowledge of the centres' position is exploited to compute the position of each taxel.
 
 **Include triangle centres in the URDF**  
 The easiest way to represent the position of the triangle centres is by using a coordinate frame. Considering that the URDF robot description format doesn't allow to define multiple frames within a single link, the centre of each PCB triangle is represented in the URDF model as a dummy link fixed to the skin-covered link.
-For this purpose in the CAD model of the robot it is necessary to add one coordinate frame for each skin triangle centre.
+For this purpose in the CAD model of the robot, it is necessary to add one coordinate frame for each skin triangle centre.
 The following convention shall be used when defining the coordinate frames:
 - Each coordinate frame shall be labelled accordingly to the following standard:
- - SCSYS _ L/R (if side dependent) _ BODY PART (e.g. torso, upperarm, forearm) _ SKIN _ "triangle number" (ask to electronic department);
+ - SCSYS _ L/R (if side dependent) _ BODY PART (e.g. torso, upper arm, forearm) _ SKIN _ "triangle number" (ask to electronic department);
 - Each coordinate frame shall be oriented with the `Z` axis normal to the skin surface (pointing outward) and `X` oriented along the main dimension of the skin-covered link (direction is arbitrary, but shall be consistent);
 - The best level in the assembly tree to add the coordinate frame is the lowest (i.e. most nested) assembly.
 
