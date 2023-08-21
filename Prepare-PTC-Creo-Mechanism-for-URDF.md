@@ -32,7 +32,7 @@
 **Warning: the following procedure works only with MATLAB <= R2017b and Creo <= 8.**
 
 # Introduction
-The CAD model of a robot is too complex to directly obtain a URDF from it and is divided into sub-assemblies following the assemblies logic and sequence, so does not respect the division into "links". It's necessary to obtain a model that is:
+The CAD model of a robot is too complex to directly obtain a URDF from it and is divided into sub-assemblies following the assemblies' logic and sequence, so does not respect the division into "links". It's necessary to obtain a model that is:
 
 - geometrically simplified
 - differently assembled
@@ -56,7 +56,7 @@ Hereafter is a quick overview of the process's main concepts, with reference lin
 The workflow described in this page is based on several assumptions regarding the source CAD model that is used to generate the simulation model. The main one is that the robot subassembly tree reflects the assembly structure. This, in turn, often results in sub-assemblies that comprise parts of different links.
 
 ## Differences between sub-assemblies and link geometries
-A Creo assembly is not assembled with "mechanism" constraints because it would be too complex to manage and would require too many hardware resources. Moreover, the CAD model has to respect the robot's sub-assemblies mounting sequence and logic, and this implies that the subdivision in sub-assemblies does not correspond to the subdivision in link geometries.
+A Creo assembly is not assembled with "mechanism" constraints because it would be too complex to manage and would require too many hardware resources. Moreover, the CAD model has to respect the robot's sub-assemblies' mounting sequence and logic, and this implies that the subdivision in sub-assemblies does not correspond to the subdivision in link geometries.
 
 # Preliminary concepts
 In the following sections, we define the guidelines to generate a Mechanism model compliant with the iCub Tech Facility standards.
@@ -121,7 +121,7 @@ Concerning the frames used to define the sensor's position and orientation we ca
    - The measurement frame of the centre of the skin triangles.
 
 These SF must be created at the _sensor's lowest possible level_ to avoid duplicated names. This is fundamental because when we'll generate the SimMechanics model Creo needs to know which frame to export. The _sensor's lowest possible level_ is defined as follows:
-> it is the lowest possible level that allows for avoiding to have duplicated values.
+> It is the lowest possible level that allows for avoiding to have duplicated values.
 
 Eventually, it is really important to define a proper nomenclature for the SF, in order to easily retrieve them during the Shrinkwrap generation step (see below in the "How To Generate a Shrinkwrap" section).
 
@@ -135,6 +135,8 @@ Before proceeding, it is necessary to perform some preliminary operations:
 1. Prepare a document that describes link and joint naming. As an example, these are the standards already defined for the iCub robot in [iCub_Model_naming_conventions](http://wiki.icub.org/wiki/ICub_Model_naming_conventions).
 1. Identify all the links that contain six-axis force-torque sensors. These links shall be split at the sensor measurement frame in two parts and shall be assembled in the Creo Mechanism model using a fixed joint. As an example, the following picture shows the location of the sensor measurement frame and the resulting link division.
 ![image info](./pictures/79969936-78807e80-8492-11ea-9da5-b8aaa9f1591e.jpg)
+>**Note**
+>Due to a limitation of the SDF format used in the Gazebo open robotic simulation environment, the FT sensor frame origin must be centred with the origin of the child link frame of the joint to which the FT sensor is attached. This recommendation regards only the position of the FT sensor frame, but its orientation follows the rules described [here](https://icub-tech-iit.github.io/documentation/icub_kinematics/icub-forward-kinematics/icub-forward-kinematics/).
 4. Prepare a document that describes the name and location of all the additional sensors.
 
 ## Define the Simplified Representations
