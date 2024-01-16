@@ -663,7 +663,7 @@ In order to create an annotation feature:
     </p>
 
 > **Notes:**
-> -  Since annotation features are elements of the Model Tree, they must be placed according to the assembly sequence.  
+> -  Since annotation features are elements of the Model Tree, they must be placed according to the assembly sequence. In particular, sometimes a best practice is to have the annotation feature appeare before the component it refers to (e.g. "use thread locker" for screws). 
 > -  It is recommended to rename each feature with a meaningful label, e.g. *USE_THREAD_LOCKER_1*.
 > -  Each annotation feature can potentially host multiple notes, however it is advisable to use just one note per annotation feature for most cases.
 
