@@ -38,4 +38,16 @@ This part is exactly the part you will have to go and assemble on the robot.
 
 ![final](https://user-images.githubusercontent.com/53296021/190187862-f5895fef-8d71-4576-b419-c09a1186e3ab.JPG)
 
+8. Assign the mass of the assembly to the envelope.
+    - First, save the mass of the PCA assembly to an external file, following the [official Creo help webpage](https://support.ptc.com/help/creo/creo_pma/r10.0/chinese_tw/index.html#page/simulate/simulate/guide_assgn_massprops.html) under the section _Subassembly_, if needed. It is suggested to leave the default name and location unchanged.
+    - Then, with the envelope part active, follow the commands `File, Prepare, Model Properties, Mass properties (change)`.
+    - Switch the drop down menu to _Fully assigned_, browse your file - unless the defaul name was too long, it should be detected automatically - and the clic `OK`.
+
+<p align="center">
+  <img  src=    "./pictures/assign_mass_prop.png"
+        width=  "">
+</p>
+
+
+
 
