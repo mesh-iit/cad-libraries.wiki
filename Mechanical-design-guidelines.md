@@ -687,7 +687,7 @@ _tool comm, SKF 618/4, outer ring interf._
 - The tool category (i.e. TIPO) follows the standard rules (CUST, PLAS, etc).
 
 4. Check the material and mass properties of the tool.
-1. Add a reference to the tool in the assembly where it is used, following the `Assembling Notes` guidelines.
+1. Add a reference to the tool in the assembly where it is used, following the `Assembling Notes` guidelines (Annotation feature).
 1. Prepare the tool production documentation.
 1. Add a label to the tool.
 	- For 3D printed tools it is mandatory to add the Alias on the part itself (and revision).
