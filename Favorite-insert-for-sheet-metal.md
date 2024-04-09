@@ -4,12 +4,13 @@ WORK in PROGRESS !!!!
 
 ### Aluminium sheet:
 
-- PEM
-- PEM
+- PEM CLA (thk 1-1.4)
+- PEM CLS (thk 0.8-1.4)
+- PEM 
 
 ### Stainless steel sheet
 
-- PEM
+- PEM SP
 - PEM
 
 ### List of parts in CAD-Libraries
