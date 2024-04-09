@@ -28,6 +28,7 @@ Welcome to the cad-libraries wiki!
 Favorite hexagon nuts <br>
 Favorite washer <br>
 Favorite set-screws <br>
+[[Favorite insert for sheet metal]] <br>
 [[Favorite insert for plastic]] <br>
 [[Bearings]] <br>
 
