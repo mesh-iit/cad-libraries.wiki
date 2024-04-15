@@ -30,6 +30,7 @@ Favorite washer <br>
 Favorite set-screws <br>
 [[Favorite insert for sheet metal]] <br>
 [[Favorite insert for plastic]] <br>
+[[Favorite rivets]] <br>
 [[Bearings]] <br>
 
 # Materials and finishing/treatments
