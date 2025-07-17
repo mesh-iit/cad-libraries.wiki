@@ -60,7 +60,15 @@
 - [External Collaborations](#external-collaborations)
 
 # CAD system
-The mechanical design and documentation of the projects of the iCub Facility shall be performed with Creo Parametric by PTC.
+The mechanical design and documentation of the projects of the iCub-Tech Facility shall be performed with Creo Parametric by PTC. Ask the office for the current Creo version in use.
+
+# Configuration, Libraries and standard files
+The PTC Creo [Start In](https://www.ptc.com/en/support/article/CS23977) folder must be set to the location where the [`cad-libraries`](https://github.com/icub-tech-iit/cad-libraries) repository has been cloned. This ensures that the correct `search_path.pro` and `config.pro` files are used. More specifically:
+
+- The [`libraries`](https://github.com/icub-tech-iit/cad-libraries/tree/master/libraries) folder contains the CAD models of all commercial components used in our assemblies, including electronics, fasteners, motors, and gears.
+- The [`materials`](https://github.com/icub-tech-iit/cad-libraries/tree/master/config/materials) folder contains the material definitions that can be applied to CAD models.
+- The [`proe_drawing_formats`](https://github.com/icub-tech-iit/cad-libraries/tree/master/config/proe_drawing_formats) folder stores the drawing frames used for technical documentation.
+- The [`standard_files`](https://github.com/icub-tech-iit/cad-libraries/tree/master/config/standard_files) folder contains the default `Start Parts` and `Assembly Templates` that must be used to generate all CAD models.
 
 # Component coding
 This section describes the mechanical CAD components coding standard for the iCub Facility projects.
