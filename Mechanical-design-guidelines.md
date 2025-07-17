@@ -77,7 +77,7 @@ This section describes the mechanical CAD components coding standard for the iCu
 This coding scheme shall be used in all the design and development activities of the project as it is mandatory to maintain file traceability.
 The coding allows the definition of a unique alphanumeric code for each file produced in the design process from part files to assembly drawings.
 Proper coding is also mandatory to avoid issues with the department's ERP software (WinGST), which relies on the consistency of component coding.
-There are two types of items: custom components or assemblies and commercially available components.
+There are two types of items: `custom` components or assemblies and `commercial` available components.
 These two types of items require two types of coding that are described hereafter.
 
 ### Code length
