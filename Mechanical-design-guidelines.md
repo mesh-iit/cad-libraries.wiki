@@ -70,6 +70,8 @@ The PTC Creo [Start In](https://www.ptc.com/en/support/article/CS23977) folder m
 - The [`proe_drawing_formats`](https://github.com/icub-tech-iit/cad-libraries/tree/master/config/proe_drawing_formats) folder stores the drawing frames used for technical documentation.
 - The [`standard_files`](https://github.com/icub-tech-iit/cad-libraries/tree/master/config/standard_files) folder contains the default `Start Parts` and `Assembly Templates` that must be used to generate all CAD models.
 
+Additional information is provided in the following sections.
+
 # Component coding
 This section describes the mechanical CAD components coding standard for the iCub Facility projects.
 This coding scheme shall be used in all the design and development activities of the project as it is mandatory to maintain file traceability.
