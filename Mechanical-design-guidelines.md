@@ -135,7 +135,7 @@ The active codes and assemblies are listed on the main assemblies list page. Whe
 Currently used type identifiers (`CC` part of the code) are:
 
 * `P` for parts
-* `M` for mirror parts (TBD)
+* `M` for mirrored parts (TBD)
 * `G` for sub-assemblies
 * `A` for top-level assemblies
 * `R` for reworked components (see section)
