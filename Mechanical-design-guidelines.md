@@ -106,6 +106,7 @@ In this case, there are two options:
 - We use a short name for the manufacturer.
   - List of shorted manufacturers:
     - Harmonic Drive -> `H-DRIVE`
+    - Kollmorgen     -> `KMORGEN`
 
 Further information regarding the product code shall be integrated into the part description, and/or within the ERP/PLM software being used for the production of components.
 
