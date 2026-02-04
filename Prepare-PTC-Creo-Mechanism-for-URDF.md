@@ -20,12 +20,12 @@
   * [Generate the ShrinkWrap](#generate-the-shrinkwrap)
   * [Create the Creo  Mechanism model](#create-the-creo--mechanism-model)
   * [Check the mass properties of the final assembly](#check-the-mass-properties-of-the-final-assembly)
+  * [Decrease the size of the meshes](#decrease-the-size-of-the-meshes)
+  * [Generate the URDF](#generate-the-urdf)
 - [From CREO Mechanism to URDF](#from-creo-mechanism-to-urdf)
   * [Generate the XML](#generate-the-xml)
     + [Dependencies](#dependencies)
     + [Steps to follow to Generate the xml file](#steps-to-follow-to-generate-the-xml-file)
-  * [Decrease the size of the meshes](#decrease-the-size-of-the-meshes)
-  * [Generate the URDF](#generate-the-urdf)
 
 # Introduction
 The CAD model of a robot is too complex to directly obtain a URDF from it and is divided into sub-assemblies following the assemblies' logic and sequence, so does not respect the division into "links". It's necessary to obtain a model that is:
