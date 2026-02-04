@@ -272,7 +272,7 @@ Alternatively, the Creo Mechanism model (sim) can be exported with Simscape Mult
 After having obtained the CAD assembly file, we need to follow these steps:
 
 1. Generate the XML SimMechanics model
-1. Decrease the size of the meshes (if necessary, namely less than ~ 1 Mb in size, see [this section](https://github.com/icub-tech-iit/cad-libraries/wiki/Prepare-PTC-Creo-Mechanism-for-URDF/_edit#decrease-the-size-of-the-meshes-optional))
+1. Decrease the size of the meshes (if necessary, namely less than ~ 1 Mb in size, see [this section](https://github.com/icub-tech-iit/cad-libraries/wiki/Prepare-PTC-Creo-Mechanism-for-URDF#decrease-the-size-of-the-meshes-optional))
 
 ## Generate the XML
 - Input: CAD assembly files (the Creo Mechanism model created in the previous section)
