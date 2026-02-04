@@ -24,7 +24,6 @@
   * [Generate the URDF](#generate-the-urdf)
 - [From CREO Mechanism to URDF](#from-creo-mechanism-to-urdf)
   * [Generate the XML](#generate-the-xml)
-    + [Dependencies](#dependencies)
     + [Steps to follow to Generate the xml file](#steps-to-follow-to-generate-the-xml-file)
 
 # Introduction
