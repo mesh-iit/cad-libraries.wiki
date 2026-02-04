@@ -19,7 +19,7 @@
   * [Generate the ShrinkWrap](#generate-the-shrinkwrap)
   * [Create the Creo  Mechanism model](#create-the-creo--mechanism-model)
   * [Check the mass properties of the final assembly](#check-the-mass-properties-of-the-final-assembly)
-  * [Decrease the size of the meshes (optional)](#decrease-the-size-of-the-meshes)
+  * [Decrease the size of the meshes (optional)](#decrease-the-size-of-the-meshes-optional)
   * [Generate the URDF](#generate-the-urdf)
 - [From CREO Mechanism to URDF (alternative)](#from-creo-mechanism-to-urdf)
   * [Generate the XML](#generate-the-xml)
