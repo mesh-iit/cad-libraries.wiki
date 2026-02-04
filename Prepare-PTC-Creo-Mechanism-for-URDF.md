@@ -37,7 +37,7 @@ The CAD model of a robot is too complex to directly obtain a URDF from it and is
 
 ## Main steps and tools
 The main workflow to obtain a URDF file starting from a CAD model is as follows:
-`CAD (Creo) → SimMechanics (MathWorks) → URDF`
+`CAD (Creo) → CREO2URDF`
 
 Hereafter is a quick overview of the process's main concepts, with reference links to the official documentation:
 
@@ -234,7 +234,7 @@ We want to include in the shrinkwrap the frames of the MTB boards.
 13. For each link in the link list, we have to repeat the aforementioned procedure.
 14. Avoid using mirror geometry but double-check that symmetric assemblies (left forearm and right forearm for example) have the same masses and inertial values!
 
-## Create the Creo  Mechanism model
+## Create the Creo Mechanism model
 Create a new simulation mechanism and assemble the robot using the shrunk parts. Pay attention to assembling it as the original one.
 * root link has to be the first part of the assembly.
 * link should be assembled using the datums we created (axis, transition plane, reference plane).
@@ -247,22 +247,36 @@ Create a new simulation mechanism and assemble the robot using the shrunk parts.
 Refer to [this page](https://github.com/icub-tech-iit/cad-libraries/wiki/PTC-Creo-Guidelines#assigned-vs-computed-mass-properties) to correctly check the mass properties of each part and of the final assembly.
 Consider using the correct parameter also when computing the mass properties during the shrinkwrap generation.
 
-# From CREO Mechanism to URDF
+## Decrease the size of the meshes (optional)
+If the weight of the meshes is relevant, it's possible to reduce their size using [MeshLab](http://www.meshlab.net/). [Here](http://www.meshlab.net/)\
+[Here](https://www.youtube.com/watch?v=PWM6EGVVNQU) a YouTube Tutorial.
+1. Import the single mesh
+1. Select Remeshing, Simplification and Reconstruction\Simplification: Quadratic Edge Collapse Decimation
+
+![image info](./pictures/63425160-3937f480-c410-11e9-9483-0e8e3e5b425d.png)
+
+3. Press apply and the number of faces will be reduced to one half
+
+![image info](./pictures/63425357-9d5ab880-c410-11e9-8f9b-d366766fecef.png)
+
+4. When the desired reduction is achieved, save the new mesh
+
+## Generate the URDF
+In order to convert the Creo Mechanism model (sim) to URDF refer to this guide:
+- https://github.com/icub-tech-iit/creo2urdf#usage
+______________________________
+
+# Simscape Multibody link (alternative)
+
+Alternatively, the Creo Mechanism model (sim) can be exported with Simscape Multibody link when generating models for Simulink, for example.
 After having obtained the CAD assembly file, we need to follow these steps:
 
 1. Generate the XML SimMechanics model
-1. Decrease the size of the meshes (if necessary, namely less than ~ 1 Mb in size)
-1. Create the URDF
+1. Decrease the size of the meshes (if necessary, namely less than ~ 1 Mb in size, see [this section](https://github.com/icub-tech-iit/cad-libraries/wiki/Prepare-PTC-Creo-Mechanism-for-URDF/_edit#decrease-the-size-of-the-meshes-optional))
 
 ## Generate the XML
 - Input: CAD assembly files (the Creo Mechanism model created in the previous section)
 - Output: XML model description file and .stl mesh files
-
-### Dependencies
-- Matlab [version <= 2017a]
-The version is important because from version 2017b the first-generation CAD exportation has been deprecated
-- Simscape Multibody Link Plug-In [version <= 5.0]
-Follow [this guide](https://it.mathworks.com/help/physmod/smlink/ug/installing-and-linking-simmechanics-link-software.html) for the installation
 
 ### Steps to follow to Generate the xml file
 1. Open the **CREO Mechanism**
@@ -278,24 +292,4 @@ Follow [this guide](https://it.mathworks.com/help/physmod/smlink/ug/installing-a
 4. **Export** the model selecting Tools\Simscape Multibody link\Export\Simscape Multibody First Generation (1G)
 
 ![image info](./pictures/63422090-04c13a00-c40a-11e9-9d1f-70f2546a18d1.png)
-
-## Decrease the size of the meshes
-If the weight of the meshes is relevant, it's possible to reduce their size using [MeshLab](http://www.meshlab.net/). [Here](http://www.meshlab.net/)\
-[Here](https://www.youtube.com/watch?v=PWM6EGVVNQU) a YouTube Tutorial.
-1. Import the single mesh
-1. Select Remeshing, Simplification and Reconstruction\Simplification: Quadratic Edge Collapse Decimation
-
-![image info](./pictures/63425160-3937f480-c410-11e9-9483-0e8e3e5b425d.png)
-
-3. Press apply and the number of faces will be reduced to one half
-
-![image info](./pictures/63425357-9d5ab880-c410-11e9-8f9b-d366766fecef.png)
-
-4. When the desired reduction is achieved, save the new mesh
-
-## Generate the URDF
-To convert from the SimMechanics XML model to the URDF model we exploit the tool [simmechanics-to-urdf](https://github.com/robotology-playground/simmechanics-to-urdf), authored by Silvio Traversaro.
-
-Input: SimMechanics XML model.
-Optional inputs: .csv file with joint and actuator specifications, yaml configuration file.
-Output: URDF XML file.
+__________________________________
