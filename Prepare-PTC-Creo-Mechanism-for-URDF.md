@@ -1,7 +1,6 @@
 
 
 # Table Of Contents
-- [Warning](#warning)
 - [Introduction](#introduction)
   * [Main steps and tools](#main-steps-and-tools)
   * [Assumptions regarding the base CAD model](#assumptions-regarding-the-base-cad-model)
