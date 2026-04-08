@@ -6,11 +6,13 @@ Welcome to the cad-libraries wiki!
 [[Clone the repository]] <br>
 [[Configure PTC Creo with cad-libraries]] <br>
 
+
 ### Mechanical Design 
 [[Mechanical Design Guidelines]] <br> 
 [[Using the scripts]] <br> 
 [[Prepare PTC Creo Mechanism for URDF]] <br> 
 [[PTC Creo Guidelines]] <br>
+[[Install and configure PTC Creo Parametric]] (iit internal staff only) <br>
 
 ### Electronic board design
 [[Mechatronic design cheat sheet]] <br>
