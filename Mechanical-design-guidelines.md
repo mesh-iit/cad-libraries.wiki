@@ -388,6 +388,27 @@ Nut: `COSM`
 
 **NOTE**: For distinct supplier codes, use `TRAS` for all components.
 
+#### Categories for ball joints
+
+It is convenient to separate the ball from its housing for this kind of component, so that it is possible to assemble it with a ball joint for Creo Mechanism, for example.
+Housing: `BEAR`
+Ball: `COSM`
+
+**NOTE**: The alias of the ball shall be the same of the housing with `_B` added at the end. See `DIN-ISO12240-1_E_4` for reference.
+
+#### Categories for minor components sold as a part of a kit
+When purchasing an item, sometimes minor, separate items come together with it. We can think of them being part of a kit.
+
+Main item: assign the most appropriate category
+Minor items: `COSM`
+
+**NOTE**: The alias of the minor component(s) shall recall the more important one's with `_<minor-item>` added at the end. The description shall follow a similar pattern mentioning "<minor-item> part of the kit". See the heatsink `CONNECTTECH_XHG325` and related image below for reference.
+
+
+<p align="center">
+  <img width="1000" alt="immagine" src="https://github.com/user-attachments/assets/f01d5632-a0f3-45d3-ad36-b099a6fb3efc" />
+</p>
+
 ### Reworked components
 
 Special care shall be taken for what concerns the assignment of categories to components to be reworked or modified.  
