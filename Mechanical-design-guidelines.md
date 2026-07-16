@@ -771,6 +771,29 @@ All drawings shall employ the EU projection system.
 
 The code of a part/assembly and the code of its drawing shall be identical.
 
+### Dates in drawings
+Every date that appears in a drawing shall have the format `gg-Mon-yy`, where:
+- `gg` is the day;
+- `Mon` is the abbreviated month in letters (the first letter shall be Capital);
+- `yy` is the year, last two digits only.
+
+Take `16-Jul-20` as an example. Please use only hyphens (`-`) as separators. Here is a table with all the allowable values for the abbreviated month:
+
+| Month | Abbreviation |
+|-----------|--------------|
+| January | Jan |
+| February | Feb |
+| March | Mar |
+| April | Apr |
+| May | May |
+| June | Jun |
+| July | Jul |
+| August | Aug |
+| September | Sep |
+| October | Oct |
+| November | Nov |
+| December | Dec |
+
 ### Drawings templates
 
 Templates for drawings (sizes A0 to A4) are stored in this [repository folder](https://github.com/icub-tech-iit/cad-mechanics/tree/master/config/proe_drawing_formats).  
