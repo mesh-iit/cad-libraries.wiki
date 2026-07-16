@@ -777,7 +777,7 @@ Every date that appears in a drawing shall have the format `gg-Mon-yy`, where:
 - `Mon` is the abbreviated month in letters (the first letter shall be Capital);
 - `yy` is the year, last two digits only.
 
-Take `16-Jul-20` as an example. Please use only hyphens (`-`) as separators. Here is a table with all the allowable values for the abbreviated month:
+Take `16-Jul-20` as an example. Please use only hyphens (`-`) as separators. Here is a table with all the allowable values for the abbreviated months:
 
 | Month | Abbreviation |
 |-----------|--------------|
