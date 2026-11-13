@@ -110,6 +110,24 @@ In this case, there are two options:
 
 Further information regarding the product code shall be integrated into the part description, and/or within the ERP/PLM software being used for the production of components.
 
+### Description for commercial parts
+For mechanical parts especially, it is advised to use the following structure whenever possible:
+
+`[General description], [measures], [optional: material], [optional: other features]`
+
+- About _General description_. If a ISO or DIN norm is available, it should be put here.
+  - e.g.: `Parellel Key DIN6885A`.
+- About _measures_. If a standard is available, use it; otherwise, use `[Dimension]=[Value]`. `mm` it is best omitted whenever the unit is millimeters. Avoid inserting unnecessary spaces between values and `x` or `=` or units. This makes it easier to search for items by description in the database. Use dot (`.`) as decimal separator. 
+  - e.g.: `M3x10` for screws.
+  - e.g.: `16.5x1.5` for o-rings.
+  - e.g.: `7x11x2.5` for rolling-element bearings.
+  - e.g.: `d1=2.5 d2=4 d3=6.5 b1=3 b2=0.75` for flanged bearings made by Igus.
+- About _optional: material_. It may be omitted when the material is obvious or does not create ambiguity whatsoever.
+  - e.g.: can be omitted for regular carbon-steel rolling-element bearings (for stainless steel it should be specified, instead).
+  - e.g.: can be omitted for Harmonic drive gearboxes.
+- About _optional: other features_. Insert here other possible distinguishing features.
+  - e.g.: `double shielded` for bearings.
+
 ### Custom parts and assemblies coding
 All custom components and assemblies shall be coded as follows:
 
