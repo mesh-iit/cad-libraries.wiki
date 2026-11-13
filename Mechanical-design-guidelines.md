@@ -129,6 +129,8 @@ For mechanical parts especially, it is advised to use the following structure wh
 - About _optional: other features_. Insert here other possible distinguishing features.
   - e.g.: `double shielded` for bearings.
 
+e.g.: `Parellel Key DIN6885A, 6x6x28, stainless steel`.
+
 ### Custom parts and assemblies coding
 All custom components and assemblies shall be coded as follows:
 
