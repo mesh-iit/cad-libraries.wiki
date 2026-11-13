@@ -4,6 +4,7 @@
     + [Commercial components coding standard](#commercial-components-coding-standard)
       - [Technical standards](#technical-standards)
     + [Components with long codes](#components-with-long-codes)
+    + [Description for commercial parts](#description-for-commercial-parts)
     + [Custom parts and assemblies coding](#custom-parts-and-assemblies-coding)
       - [Project identifier (`AAA`)](#project-identifier---aaa--)
       - [Assembly identifier (`BBB`)](#assembly-identifier---bbb--)
