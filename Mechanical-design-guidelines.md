@@ -118,6 +118,7 @@ For mechanical parts especially, it is advised to use the following structure wh
 
 - About _General description_. If a ISO or DIN norm is available, it should be put here. Avoid spaces between letters and numbers in the norm, as in `ISO2338B`.
   - e.g.: `Parellel Key DIN6885A`.
+  - for rolling bearings, refer to descriptions used in https://www.skf.com/group.
 - About _measures_. If a standard is available, use it; otherwise, use `[Dimension]=[Value]`. `mm` it is best omitted whenever the unit is millimeters. Avoid inserting unnecessary spaces between values and `x` or `=` or units. This makes it easier to search for items by description in the database. Use dot (`.`) as decimal separator. 
   - e.g.: `M3x10` for screws.
   - e.g.: `16.5x1.5` for o-rings.
