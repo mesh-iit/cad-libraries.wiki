@@ -128,7 +128,7 @@ For mechanical parts especially, it is advised to use the following structure wh
   - e.g.: can be omitted for regular carbon-steel rolling-element bearings (for stainless steel it should be specified, instead).
   - e.g.: can be omitted for Harmonic drive gearboxes.
 - About _optional: other features_. Insert here other possible distinguishing features.
-  - e.g.: `double shielded` for bearings.
+  - e.g.: shield on both sides` for bearings.
 
 e.g.: `Parellel Key DIN6885A, 6x6x28, stainless steel`.
 
